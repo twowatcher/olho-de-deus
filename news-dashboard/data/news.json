@@ -1,6 +1,393 @@
 {
-  "updatedAt": "2026-11-28T22:45:38.925888+00:00",
+  "updatedAt": "2026-11-29T03:42:58.945987+00:00",
   "items": [
+    {
+      "title": "As notícias das 3h",
+      "url": "https://observador.pt/programas/noticiario/as-noticias-das-3h-2510/",
+      "source": "Observador",
+      "region": "Portugal",
+      "publishedAt": "2026-11-29T03:14:30+00:00",
+      "summary": "As notícias na Rádio Observador. Aconteça o que acontecer.",
+      "category": "Mundo"
+    },
+    {
+      "title": "3h ISP: Ministra da Energia preocupada com alterações aprovadas",
+      "url": "https://www.rtp.pt/noticias/noticiario-antena1/3h-isp-ministra-da-energia-preocupada-com-alteracoes-aprovadas_a1_1782316",
+      "source": "RTP Notícias",
+      "region": "Portugal",
+      "publishedAt": "2026-11-29T03:12:02+00:00",
+      "summary": "",
+      "category": "Mundo"
+    },
+    {
+      "title": "VÍDEOS: Chuva de 110 mm deixa prejuízos em Poços de Caldas, MG",
+      "url": "https://g1.globo.com/mg/sul-de-minas/edicao/2026/11/29/videos-chuva-de-110-mm-deixa-prejuizos-em-pocos-de-caldas-mg.ghtml",
+      "source": "G1",
+      "region": "Brasil",
+      "publishedAt": "2026-11-29T03:06:30+00:00",
+      "summary": "",
+      "category": "Clima"
+    },
+    {
+      "title": "Nova cor nas paredes pode mudar a leitura dos ambientes",
+      "url": "https://g1.globo.com/rj/regiao-dos-lagos/especial-publicitario/vilarejo/vilarejo-solucao-em-casa/noticia/2026/11/29/nova-cor-nas-paredes-pode-mudar-a-leitura-dos-ambientes.ghtml",
+      "source": "G1",
+      "region": "Brasil",
+      "publishedAt": "2026-11-29T03:04:00+00:00",
+      "summary": "Mudar a cor das paredes pode transformar a percepção de um ambiente sem interferir em piso, marcenaria ou mobiliário. Como ocupa uma área extensa do campo visual, a pintura influencia contrastes, luminosidade e a forma como os acabamentos ao redor são percebidos. Antes de escolher a cor, vale observar o que continuará ",
+      "category": "Mundo"
+    },
+    {
+      "title": "Macaé instala mais de 11 mil luminárias de LED na iluminação pública",
+      "url": "https://g1.globo.com/rj/regiao-dos-lagos/especial-publicitario/prefeitura-de-macae/capital-de-energia-e-do-orgulho-de-ser-macaense/noticia/2026/11/29/macae-instala-mais-de-11-mil-luminarias-de-led-na-iluminacao-publica.ghtml",
+      "source": "G1",
+      "region": "Brasil",
+      "publishedAt": "2026-11-29T03:02:00+00:00",
+      "summary": "Secretaria de Serviços Públicos prevê a instalação de 30.785 luminárias de LED em todo o município Arquivo Secom A Prefeitura de Macaé, por meio da Secretaria de Serviços Públicos, já instalou 11.359 luminárias de LED e 9.251 braços de iluminação desde o início do projeto de modernização, em agosto. A iniciativa prevê ",
+      "category": "Mundo"
+    },
+    {
+      "title": "Espanha vai às urnas com eleições acirradas, protestos e 'inspiração' no Brasil",
+      "url": "https://g1.globo.com/mundo/noticia/2026/11/29/espanha-vai-as-urnas-com-eleicoes-acirradas-protestos-e-inspiracao-no-brasil.ghtml",
+      "source": "G1",
+      "region": "Brasil",
+      "publishedAt": "2026-11-29T03:00:01+00:00",
+      "summary": "Primeiro-ministro da Espanha convoca eleições antecipadas para 29 de novembro A Espanha vai às urnas neste domingo (29) para renovar o Parlamento e definir, na prática, quem será o chefe de governo pelos próximos cinco anos. A votação acontece após uma série de protestos e uma campanha marcada por reviravoltas e até pe",
+      "category": "Política"
+    },
+    {
+      "title": "Mega-Sena 3092 pode pagar R$ 82 milhões neste domingo; g1 transmite ao vivo",
+      "url": "https://g1.globo.com/loterias/mega-sena/noticia/2026/11/29/mega-sena-3092-pode-pagar-r-82-milhoes-neste-domingo-g1-transmite-ao-vivo.ghtml",
+      "source": "G1",
+      "region": "Brasil",
+      "publishedAt": "2026-11-29T03:00:01+00:00",
+      "summary": "Como funciona a Mega-Sena? O concurso 3.092 da Mega-Sena pode pagar um prêmio de R$ 82 milhões para os apostadores que acertarem as seis dezenas. O sorteio ocorre às 11h deste domingo (29), em São Paulo. 📱Favorite o g1 no Google e acompanhe as principais notícias do dia Clique aqui para seguir o canal de Loterias do g1",
+      "category": "Mundo"
+    },
+    {
+      "title": "Tragédia da Chapecoense: famílias aguardam por indenizações 10 anos após acidente que matou 71 pessoas",
+      "url": "https://g1.globo.com/sc/santa-catarina/noticia/2026/11/29/tragedia-chapecoense-10-anos-familias-aguardam-indenizacoes.ghtml",
+      "source": "G1",
+      "region": "Brasil",
+      "publishedAt": "2026-11-29T03:00:00+00:00",
+      "summary": "Tragédia da Chapecoense completa 10 anos com famílias ainda à espera de indenizações Exatos 10 anos depois do acidente aéreo que matou 71 pessoas no voo da LaMia que transportava a delegação da Chapecoense, familiares das vítimas ainda enfrentam uma batalha por indenizações. Além da dor da perda naquela madrugada de 29",
+      "category": "Mundo"
+    },
+    {
+      "title": "Reforma do Judiciário: mudança dependerá de acordo entre Lula e novo Congresso, dizem especialistas",
+      "url": "https://g1.globo.com/politica/noticia/2026/11/29/reforma-do-judiciario-mudanca-dependera-de-acordo-entre-lula-e-novo-congresso-dizem-especialistas.ghtml",
+      "source": "G1",
+      "region": "Brasil",
+      "publishedAt": "2026-11-29T03:00:00+00:00",
+      "summary": "A Justiça, escultura localizada em frente ao palácio do Supremo Tribunal Federal (STF) Gustavo Moreno/STF Uma nova reforma do Judiciário deve entrar na agenda do novo governo Lula. A implementação das mudanças, porém, dependerá de um cenário político complexo. Diante de um Congresso fortemente oposicionista a partir de",
+      "category": "Política"
+    },
+    {
+      "title": "Espanha: temor com imigração pode levar extrema direita ao governo pela 1ª vez desde a ditadura de Franco",
+      "url": "https://g1.globo.com/mundo/noticia/2026/11/29/espanha-temor-com-imigracao-pode-levar-extrema-direita-ao-governo-pela-1a-vez-desde-a-ditadura-de-franco.ghtml",
+      "source": "G1",
+      "region": "Brasil",
+      "publishedAt": "2026-11-29T03:00:00+00:00",
+      "summary": "Foto de 10 de junho de 1971 mostra o então príncipe Juan Carlos ao lado do ditador Francisco Franco AFP A Espanha vai às urnas no próximo domingo (29) em uma eleição parlamentar que pode levar a extrema direita ao poder pela primeira vez desde a morte de Francisco Franco, em 1975, e a transição do país para a democraci",
+      "category": "Política"
+    },
+    {
+      "title": "Trama golpista: Decisão do STF sobre Lei da Dosimetria pode beneficiar 455 condenados por crimes graves",
+      "url": "https://g1.globo.com/politica/noticia/2026/11/29/trama-golpista-decisao-do-stf-sobre-lei-da-dosimetria-pode-beneficiar-455-condenados-por-crimes-graves.ghtml",
+      "source": "G1",
+      "region": "Brasil",
+      "publishedAt": "2026-11-29T03:00:00+00:00",
+      "summary": "O Supremo Tribunal Federal (STF) deve começar a julgar na sexta-feira (4) a validade da Lei da Dosimetria, que pode abrir caminho para a redução das penas do ex-presidente Jair Bolsonaro e de condenados pelos ataques de 8 de janeiro de 2023. Ministros avaliam de forma reservada que a tendência é que a norma seja confir",
+      "category": "Política"
+    },
+    {
+      "title": "Congresso tem 150 propostas sobre mudanças do judiciário",
+      "url": "https://g1.globo.com/politica/noticia/2026/11/29/congresso-pecs-judiciario-levantamento.ghtml",
+      "source": "G1",
+      "region": "Brasil",
+      "publishedAt": "2026-11-29T03:00:00+00:00",
+      "summary": "Cúpula do Senado Federal e prédio do Congresso Nacional durante o amanhecer. Pedro França/Agência Senado O Congresso Nacional tem em tramitação pelo menos 150 propostas de emenda à Constituição (PECs) que preveem mudanças no Judiciário, segundo levantamento do g1. Desse total, 107 estão na Câmara dos Deputados e 43 no ",
+      "category": "Política"
+    },
+    {
+      "title": "Cobrança dos apps, falta de seta e pressa: motoboys contam desafios da profissão em especial da RBS TV",
+      "url": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/11/29/motoboys-desafios-profissao-especial-rbs-tv.ghtml",
+      "source": "G1",
+      "region": "Brasil",
+      "publishedAt": "2026-11-29T03:00:00+00:00",
+      "summary": "Além da Entrega: motoboys contam desafios da profissão em especial da RBS TV A pressa para chegar até o cliente, a cobrança feita pelos aplicativos e a relação com outros motoristas são alguns dos desafios enfrentados por motociclistas que trabalham com entregas. O aumento no número de acidentes envolvendo este grupo é",
+      "category": "Mundo"
+    },
+    {
+      "title": "Cidade onde caiu voo da Chapecoense mudou rotina para sempre após transformar dor da tragédia em amizade eterna",
+      "url": "https://g1.globo.com/sc/santa-catarina/noticia/2026/11/29/como-esta-cidade-onde-caiu-voo-da-chapecoense.ghtml",
+      "source": "G1",
+      "region": "Brasil",
+      "publishedAt": "2026-11-29T03:00:00+00:00",
+      "summary": "Chapecoense, 10 anos depois A pequena localidade de Cerro Gordo, no município de La Unión, na Colômbia, nunca mais foi a mesma depois da madrugada de 29 de novembro de 2016. Naquele dia, o voo 2933 da companhia aérea Lamia, que transportava a delegação da Chapecoense, colidiu contra uma montanha a cerca de 33 quilômetr",
+      "category": "Mundo"
+    },
+    {
+      "title": "2h \"Fazemos\" é o nome do partido fundado por Isaltino Morais",
+      "url": "https://www.rtp.pt/noticias/noticiario-antena1/2h-fazemos-e-o-nome-do-partido-fundado-por-isaltino-morais_a1_1782313",
+      "source": "RTP Notícias",
+      "region": "Portugal",
+      "publishedAt": "2026-11-29T02:39:02+00:00",
+      "summary": "",
+      "category": "Política"
+    },
+    {
+      "title": "2h. PM acusa oposição de ser \"caprichosa\"",
+      "url": "https://observador.pt/programas/noticiario/as-noticias-das-2h-2483/",
+      "source": "Observador",
+      "region": "Portugal",
+      "publishedAt": "2026-11-29T02:15:34+00:00",
+      "summary": "Luís Montenegro afirma que o Governo vai distinguir as normas orçamentais aprovadas pelo PS e Chega. Ainda, André Ventura acusa Isaltino Morais de tentar travar o Chega com partido Fazemos.",
+      "category": "Política"
+    },
+    {
+      "title": "1h. Governo vai verificar normas aprovadas pelo Chega e PS",
+      "url": "https://observador.pt/programas/noticiario/as-noticias-da-1h-2460/",
+      "source": "Observador",
+      "region": "Portugal",
+      "publishedAt": "2026-11-29T01:14:42+00:00",
+      "summary": "Luís Montenegro diz que o país não pode estar preocupado com os \"caprichos\" das oposições. Ainda, manifestação violenta em Tirana, na Albânia, culminou num incêndio num ministério.",
+      "category": "Política"
+    },
+    {
+      "title": "01h Ventura diz que o Fazemos é uma manobra para travar o Chega",
+      "url": "https://www.rtp.pt/noticias/noticiario-antena1/01h-ventura-diz-que-o-fazemos-e-uma-manobra-para-travar-o-chega_a1_1782309",
+      "source": "RTP Notícias",
+      "region": "Portugal",
+      "publishedAt": "2026-11-29T01:14:02+00:00",
+      "summary": "",
+      "category": "Mundo"
+    },
+    {
+      "title": "Indicação de Trabuco cria cenário de estabilidade no país, diz estrategista",
+      "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/indicacao-de-trabuco-cria-cenario-de-estabilidade-no-pais-diz-estrategista/",
+      "source": "CNN Brasil",
+      "region": "Brasil",
+      "publishedAt": "2026-11-29T01:05:25+00:00",
+      "summary": "Executivo do Bradesco vai assumir comando da Fazenda no próximo governo de Lula",
+      "category": "Política"
+    },
+    {
+      "title": "Sergio Janikian é eleito presidente do Corinthians",
+      "url": "https://www.cnnbrasil.com.br/esportes/futebol/corinthians/sergio-janikian-e-eleito-presidente-do-corinthians/",
+      "source": "CNN Brasil",
+      "region": "Brasil",
+      "publishedAt": "2026-11-29T00:51:11+00:00",
+      "summary": "Empresário de 58 anos comandará o clube do Parque São Jorge entre 2027 e 2029",
+      "category": "Política"
+    },
+    {
+      "title": "Entenda a relação de Augusto Lima com Jaques Wagner e PT da Bahia",
+      "url": "https://www.cnnbrasil.com.br/politica/entenda-a-relacao-de-augusto-lima-com-jaques-wagner-e-pt-da-bahia/",
+      "source": "CNN Brasil",
+      "region": "Brasil",
+      "publishedAt": "2026-11-29T00:47:37+00:00",
+      "summary": "Amizade entre empresário e senador começou por volta de 2018, com a criação do CredCesta; PF aponta \"relação próxima\" e pagamento de vantagens indevidas a Jaques em troca de atuação parlamentar favorável ao Master",
+      "category": "Política"
+    },
+    {
+      "title": "Montenegristas procuram-se",
+      "url": "https://observador.pt/opiniao/montenegristas-procuram-se/",
+      "source": "Observador",
+      "region": "Portugal",
+      "publishedAt": "2026-11-29T00:25:10+00:00",
+      "summary": "A votação do OE para 2027 é para Montenegro o momento de viragem que o irrevogável foi para Passos? Não, mas provou que dar Montenegro por politicamente morto é um erro.",
+      "category": "Mundo"
+    },
+    {
+      "title": "A crise política continua",
+      "url": "https://observador.pt/opiniao/a-crise-politica-continua/",
+      "source": "Observador",
+      "region": "Portugal",
+      "publishedAt": "2026-11-29T00:24:31+00:00",
+      "summary": "Na verdade, Seguro está em pânico com a perspectiva de um seu envio do OE2027 para o Tribunal Constitucional provocar uma derrota política do seu PS.",
+      "category": "Mundo"
+    },
+    {
+      "title": "Como vão ser as novas democracias?",
+      "url": "https://observador.pt/opiniao/como-vao-ser-as-novas-democracias/",
+      "source": "Observador",
+      "region": "Portugal",
+      "publishedAt": "2026-11-29T00:23:40+00:00",
+      "summary": "A crise das democracias não significa o regresso do autoritarismo, mas a deturpação dos seus princípios por políticos sem formação adequada e com falta de bom-senso jurídico.",
+      "category": "Mundo"
+    },
+    {
+      "title": "O Churchill da Moncloa e os Quixotes de Lisboa",
+      "url": "https://observador.pt/opiniao/das-aventuras-do-churchill-da-moncloa-e-dos-quixotes-de-lisboa/",
+      "source": "Observador",
+      "region": "Portugal",
+      "publishedAt": "2026-11-29T00:22:45+00:00",
+      "summary": "\"Bem vejo, Sancho, o que os malditos encantadores fizeram. Transformaram o gigante em moinho para me roubarem a glória de o defender.\"",
+      "category": "Mundo"
+    },
+    {
+      "title": "Espanha sem ilusões e sem fantasmas",
+      "url": "https://observador.pt/opiniao/espanha-sem-ilusoes-e-sem-fantasmas/",
+      "source": "Observador",
+      "region": "Portugal",
+      "publishedAt": "2026-11-29T00:21:37+00:00",
+      "summary": "Uma Espanha paralisada internamente terá menos força na UE, onde frequentemente é um aliado importante de Portugal.",
+      "category": "Mundo"
+    },
+    {
+      "title": "00h Netanyahu e Eisenkot podem vir a formar governo rotativo",
+      "url": "https://www.rtp.pt/noticias/noticiario-antena1/00h-netanyahu-e-eisenkot-podem-vir-a-formar-governo-rotativo_a1_1782308",
+      "source": "RTP Notícias",
+      "region": "Portugal",
+      "publishedAt": "2026-11-29T00:20:04+00:00",
+      "summary": "",
+      "category": "Política"
+    },
+    {
+      "title": "O papa que vê o diabo",
+      "url": "https://observador.pt/opiniao/o-papa-que-ve-o-diabo/",
+      "source": "Observador",
+      "region": "Portugal",
+      "publishedAt": "2026-11-29T00:20:00+00:00",
+      "summary": "Não é nada protestante da minha parte mas diria: sigamos o Papa.",
+      "category": "Cultura"
+    },
+    {
+      "title": "00h. Real perde em casa e é ultrapassado pelo Atlético",
+      "url": "https://observador.pt/programas/noticiario/as-noticias-das-00h-2485/",
+      "source": "Observador",
+      "region": "Portugal",
+      "publishedAt": "2026-11-29T00:15:53+00:00",
+      "summary": "O Real Madrid, comandado pelo português José Mourinho, perdeu hoje na receção ao Alavés (2-1), um resultado que atirou os 'merengues' para o último lugar.",
+      "category": "Mundo"
+    },
+    {
+      "title": "A Fraude do Prémio Leya",
+      "url": "https://observador.pt/opiniao/a-fraude-do-premio-leya/",
+      "source": "Observador",
+      "region": "Portugal",
+      "publishedAt": "2026-11-29T00:15:08+00:00",
+      "summary": "Quem esteja minimamente familiarizado com a literatura portuguesa contemporânea, saberá que nos catálogos de grande parte das editoras nacionais não abunda a qualidade.",
+      "category": "Cultura"
+    },
+    {
+      "title": "Quando as máquinas aprenderem a trabalhar em conjunto",
+      "url": "https://observador.pt/opiniao/quando-as-maquinas-aprenderem-a-trabalhar-em-conjunto/",
+      "source": "Observador",
+      "region": "Portugal",
+      "publishedAt": "2026-11-29T00:14:25+00:00",
+      "summary": "A maior rutura económica poderá não acontecer quando as máquinas ultrapassarem a inteligência individual dos seres humanos, mas quando aprenderem a organizar-se melhor do que as nossas instituições.",
+      "category": "Mundo"
+    },
+    {
+      "title": "Carnaval dos Robôs ocorre na orla em Hong Kong permitindo que as pessoas vivam de perto o charme único da inteligência artificial",
+      "url": "https://www.cnnbrasil.com.br/ciencia/carnaval-dos-robos-ocorre-na-orla-em-hong-kong-permitindo-que-as-pessoas-vivam-de-perto-o-charme-unico-da-inteligencia-artificial/",
+      "source": "CNN Brasil",
+      "region": "Brasil",
+      "publishedAt": "2026-11-29T00:03:56+00:00",
+      "summary": "Evento faz parte da Semana da Ciência da IA ​​de Hong Kong 2026 e o ​​Festival de IA para o Futuro",
+      "category": "Ciência & Tech"
+    },
+    {
+      "title": "3 milhões de riais por US$ 1: Moeda do Irã tem mínima histórica com sanções",
+      "url": "https://www.cnnbrasil.com.br/economia/money/mercado/3-milhoes-de-riais-por-us-1-moeda-do-ira-tem-minima-historica-com-sancoes/",
+      "source": "CNN Brasil",
+      "region": "Brasil",
+      "publishedAt": "2026-11-29T00:02:35+00:00",
+      "summary": "País enfrenta um dos seus piores surtos inflacionários das últimas décadas, impulsionado pelo conflito em que está envolvido há nove meses, com um aumento particularmente acentuado nos preços dos alimentos",
+      "category": "Economia"
+    },
+    {
+      "title": "Após terremoto, Los Angeles registra pelo menos 40 tremores secundários",
+      "url": "https://www.cnnbrasil.com.br/internacional/apos-terremoto-los-angeles-registra-pelo-menos-40-tremores-secundarios/",
+      "source": "CNN Brasil",
+      "region": "Brasil",
+      "publishedAt": "2026-11-28T23:36:48+00:00",
+      "summary": "Especialistas explicam que a profundidade do epicentro ajudou a reduzir a intensidade dos abalos na superfície",
+      "category": "Mundo"
+    },
+    {
+      "title": "Partido governista de Taiwan avança em eleições observadas pela China",
+      "url": "https://www.cnnbrasil.com.br/internacional/partido-governista-de-taiwan-avanca-em-eleicoes-observadas-pela-china/",
+      "source": "CNN Brasil",
+      "region": "Brasil",
+      "publishedAt": "2026-11-28T23:21:56+00:00",
+      "summary": "DPP conquista pelo menos nove cidades e condados enquanto oposição mantém a capital Taipé após disputa acirrada",
+      "category": "Política"
+    },
+    {
+      "title": "23h Abel Ferreira, conquista Taça dos Libertadores pelo Palmeiras",
+      "url": "https://www.rtp.pt/noticias/noticiario-antena1/23h-abel-ferreira-conquista-taca-dos-libertadores-pelo-palmeiras_a1_1782306",
+      "source": "RTP Notícias",
+      "region": "Portugal",
+      "publishedAt": "2026-11-28T23:16:03+00:00",
+      "summary": "",
+      "category": "Mundo"
+    },
+    {
+      "title": "Palmeiras conquista pela quarta vez a Libertadores da América",
+      "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-11/palmeiras-conquista-pela-quarta-vez-libertadores-da-america",
+      "source": "Agência Brasil",
+      "region": "Brasil",
+      "publishedAt": "2026-11-28T23:09:00+00:00",
+      "summary": "Com um gol do paraguaio Ramón Sosa, aos 6 minutos do segundo tempo, o Palmeiras superou o Estudiantes de La Plata (Argentina) por 1 a 0 e sagrou-se tetracampeão da Libertadores (1999, 2020, 2021 e 2026). A conquista foi comemorada neste sábado (28), no Estádio Centenário, em Montevidéu, no Uruguai. Quem também brilhou ",
+      "category": "Esportes"
+    },
+    {
+      "title": "Vilarejo espanhol de 500 moradores que esconde um “templo do chocolate” em uma abadia gótica na Espanha — e você pode visitar por 6 euros",
+      "url": "https://www.cnnbrasil.com.br/curiosidades/vilarejo-espanhol-de-500-moradores-que-esconde-um-templo-do-chocolate-em-uma-abadia-gotica-na-espanha-e-voce-pode-visitar-por-6-euros/",
+      "source": "CNN Brasil",
+      "region": "Brasil",
+      "publishedAt": "2026-11-28T23:00:10+00:00",
+      "summary": "Projeto na província de Cuenca resgata a história do cacau na Europa e oferece tours aos sábados, domingos e feriados",
+      "category": "Economia"
+    },
+    {
+      "title": "Bolseiros de investigação avançam com manifestação nacional contra precariedade em janeiro",
+      "url": "https://www.rtp.pt/noticias/pais/bolseiros-de-investigacao-avancam-com-manifestacao-nacional-contra-precariedade-em-janeiro_n1782270",
+      "source": "RTP Notícias",
+      "region": "Portugal",
+      "publishedAt": "2026-11-28T22:52:01+00:00",
+      "summary": "Os bolseiros de investigação científica decidiram hoje em plenário avançar para uma manifestação nacional em janeiro contra os cortes na ciência e a recusa do Governo em transformar bolsas em contratos de trabalho, uma possibilidade prevista na lei.",
+      "category": "Política"
+    },
+    {
+      "title": "Palmeiras enfrentará o Boca Juniors na disputa da Recopa Sul-Americana 2027",
+      "url": "https://www.cnnbrasil.com.br/esportes/futebol/futebol-internacional/palmeiras-enfrentara-o-boca-juniors-na-disputa-da-recopa-sul-americana-2027/",
+      "source": "CNN Brasil",
+      "region": "Brasil",
+      "publishedAt": "2026-11-28T22:49:25+00:00",
+      "summary": "Duelo entre campeões da Libertadores e Sul-Americana ocorre no primeiro semestre de 2027; data será confirmada pela Conmebol",
+      "category": "Mundo"
+    },
+    {
+      "title": "Abel Ferreira: emoção e protestos na final da Libertadores",
+      "url": "https://www.cnnbrasil.com.br/esportes/futebol/palmeiras/abel-ferreira-emocao-e-protestos-na-final-da-libertadores/",
+      "source": "CNN Brasil",
+      "region": "Brasil",
+      "publishedAt": "2026-11-28T22:46:54+00:00",
+      "summary": "Treinador português teve momentos de emoção, reclamação e orientação durante a vitória por 1 a 0 sobre o Estudiantes, em Montevidéu",
+      "category": "Mundo"
+    },
+    {
+      "title": "Real Madrid perde em casa frente ao Alavés",
+      "url": "https://www.rtp.pt/noticias/futebol-internacional/real-madrid-perde-em-casa-frente-ao-alaves_d1782300",
+      "source": "RTP Notícias",
+      "region": "Portugal",
+      "publishedAt": "2026-11-28T22:42:27+00:00",
+      "summary": "O Real Madrid, comandado pelo português José Mourinho, perdeu na receção ao Alavés (2-1), na 14.ª jornada da Liga espanhola de futebol, um resultado que atirou os 'merengues' para o último lugar do pódio.",
+      "category": "Esportes"
+    },
+    {
+      "title": "Flaco López celebra Libertadores com Palmeiras: “Ganhamos como equipe”",
+      "url": "https://www.cnnbrasil.com.br/esportes/futebol/palmeiras/flaco-lopez-celebra-libertadores-com-palmeiras-ganhamos-como-equipe/",
+      "source": "CNN Brasil",
+      "region": "Brasil",
+      "publishedAt": "2026-11-28T22:41:49+00:00",
+      "summary": "Atacante argentino, peça-chave na conquista do inédito título continental, marcou quatro gols e deu quatro assistências em 12 jogos",
+      "category": "Esportes"
+    },
     {
       "title": "Com título do Palmeiras, Brasil supera Argentina em taças da Libertadores",
       "url": "https://www.cnnbrasil.com.br/esportes/futebol/palmeiras/com-titulo-do-palmeiras-brasil-supera-argentina-em-tacas-da-libertadores/",
@@ -9,177 +396,6 @@
       "publishedAt": "2026-11-28T22:38:30+00:00",
       "summary": "Verdão bateu o Estudiantes neste sábado (28), em Montevidéu, conquista que coloca o país no topo com 26 títulos do torneio continental",
       "category": "Mundo"
-    },
-    {
-      "title": "Irã usou Starlink em ataques contra forças dos EUA e deixou Musk furioso, diz jornal",
-      "url": "https://g1.globo.com/mundo/noticia/2026/11/28/ira-usou-starlink-em-ataques-contra-forcas-dos-eua-e-deixou-musk-furioso-diz-jornal.ghtml",
-      "source": "G1",
-      "region": "Brasil",
-      "publishedAt": "2026-11-28T22:36:43+00:00",
-      "summary": "Irã exibe arsenal militar em exposição em Teerã O Irã utilizou a rede de internet via satélite Starlink, controlada pelo bilionário Elon Musk, em operações militares contra forças dos Estados Unidos no Oriente Médio, segundo uma reportagem publicada pelo jornal americano The Washington Post neste sábado (28). A apuraçã",
-      "category": "Ciência & Tech"
-    },
-    {
-      "title": "Homem morre após acidente entre carros dentro de condomínio em Artur Nogueira",
-      "url": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/11/28/homem-morre-apos-acidente-entre-carros-dentro-de-condominio-em-artur-nogueira.ghtml",
-      "source": "G1",
-      "region": "Brasil",
-      "publishedAt": "2026-11-28T22:35:23+00:00",
-      "summary": "Acidente entre carros dentro de condomínio terminou com morte de homem em Artur Nogueira Portal ON Um homem morreu na manhã deste sábado (28) após bater o carro dentro do condomínio São Luiz, em Artur Nogueira (SP). A vítima não teve a identificação divulgada. De acordo com a prefeitura, a Guarda Civil Municipal (GCM) ",
-      "category": "Mundo"
-    },
-    {
-      "title": "Libertadores: Abel usa “fórmula mágica” e faz história pelo Palmeiras",
-      "url": "https://www.cnnbrasil.com.br/esportes/futebol/futebol-internacional/libertadores-da-america/libertadores-abel-usa-formula-magica-e-faz-historia-pelo-palmeiras/",
-      "source": "CNN Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-11-28T22:32:54+00:00",
-      "summary": "Após Breno Lopes e Deyverson, Ramón Sosa entra para a história como personagem improvável do Verdão",
-      "category": "Mundo"
-    },
-    {
-      "title": "Mini policial de 3 anos inspira ao liderar grupo de crianças em ‘treinamento’: ‘Futuro comandante’",
-      "url": "https://g1.globo.com/go/goias/noticia/2026/11/28/mini-policial-de-3-anos-inspira-ao-liderar-grupo-de-criancas-em-treinamento-futuro-comandante.ghtml",
-      "source": "G1",
-      "region": "Brasil",
-      "publishedAt": "2026-11-28T22:32:20+00:00",
-      "summary": "Mini policial de 3 anos inspira ao liderar grupo de crianças em ‘treinamento’ O pequeno Joaquim, de 3 anos, inspirou até o policial militar Guilherme Toledo, ao liderar o grupo de crianças do Projeto Segurart durante um \"treinamento\", e internautas brincaram: \"Futuro comandante\" (veja acima). O projeto é organizado pel",
-      "category": "Mundo"
-    },
-    {
-      "title": "Filha grava mãe em bacia no meio de rua alagada e chama atenção para falta de asfalto",
-      "url": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/11/28/filha-grava-mae-em-bacia-no-meio-de-rua-alagada-e-chama-atencao-para-falta-de-asfalto.ghtml",
-      "source": "G1",
-      "region": "Brasil",
-      "publishedAt": "2026-11-28T22:31:21+00:00",
-      "summary": "Filha grava mãe em bacia e chamar atenção para falta de asfalto em Campo Grande Uma mulher gravou a mãe, Maria das Graças Conceição, sentada em uma bacia no meio de uma rua alagada para chamar atenção para a falta de asfalto no bairro Tarumã, em Campo Grande. O vídeo foi registrado na Rua Ademir Bertone, onde a água da",
-      "category": "Mundo"
-    },
-    {
-      "title": "Prefeitura de Itu abre concurso com 94 vagas e salário de até R$ 18 mil; saiba como se inscrever",
-      "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/11/28/prefeitura-de-itu-abre-concurso-com-94-vagas-e-salario-de-ate-r-18-mil-saiba-como-se-inscrever.ghtml",
-      "source": "G1",
-      "region": "Brasil",
-      "publishedAt": "2026-11-28T22:31:09+00:00",
-      "summary": "Prefeitura de Itu (SP) Prefeitura de Itu/Divulgação A Prefeitura de Itu (SP) abriu as inscrições para um concurso público que oferta 94 vagas distribuídas em diferentes áreas da atuação municipal. O edital foi publicado nesta sexta-feira (27) e tem opções para candidatos que possuam desde o ensino fundamental incomplet",
-      "category": "Mundo"
-    },
-    {
-      "title": "Consumo de álcool piora qualidade do sono, dizem especialistas a Dr. Kalil",
-      "url": "https://www.cnnbrasil.com.br/saude/consumo-de-alcool-piora-qualidade-do-sono-dizem-especialistas-a-dr-kalil/",
-      "source": "CNN Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-11-28T22:30:29+00:00",
-      "summary": "Em entrevista ao CNN Sinais Vitais, especialistas explicam que beber álcool para induzir sono é sinal de alerta; substância pode causar apneia e despertares noturnos",
-      "category": "Mundo"
-    },
-    {
-      "title": "Motociclista morre após batida entre moto e caminhonete em avenida no TO",
-      "url": "https://g1.globo.com/to/tocantins/noticia/2026/11/28/motociclista-morre-apos-batida-entre-moto-e-caminhonete-em-avenida-no-to.ghtml",
-      "source": "G1",
-      "region": "Brasil",
-      "publishedAt": "2026-11-28T22:30:18+00:00",
-      "summary": "Polícia Militar do Tocantins em Araguaína Ascom 2º BPM/Divulgação Um motociclista morreu em um acidente de trânsito envolvendo uma moto e uma caminhonete na Avenida Via Norte, em Araguaína, na manhã deste sábado (28). Ele foi identificado pela Secretaria da Segurança Pública do Tocantins (SSPTO), como José Ednaldo Dini",
-      "category": "Mundo"
-    },
-    {
-      "title": "Homem é preso em Angra dos Reis suspeito de integrar rede de comercialização de imagens de abuso sexual",
-      "url": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/11/28/homem-e-preso-em-angra-dos-reis-suspeito-de-integrar-rede-de-comercializacao-de-imagens-de-abuso-sexual.ghtml",
-      "source": "G1",
-      "region": "Brasil",
-      "publishedAt": "2026-11-28T22:29:44+00:00",
-      "summary": "Homem é preso em Angra dos Reis suspeito de integrar rede de comercialização de imagens de abuso sexual Divulgação/Polícia Federal Um homem foi preso na manhã deste sábado (28), em Angra dos Reis (RJ), durante uma operação da Polícia Federal que investiga uma rede de comercialização de imagens de violência sexual contr",
-      "category": "Mundo"
-    },
-    {
-      "title": "Assista ao BATV",
-      "url": "https://g1.globo.com/ba/bahia/ao-vivo/assista-aos-telejornais-da-tv-bahia.ghtml",
-      "source": "G1",
-      "region": "Brasil",
-      "publishedAt": "2026-11-28T22:28:56+00:00",
-      "summary": "Assista ao BATV",
-      "category": "Mundo"
-    },
-    {
-      "title": "Estudantes lideram protesto violento contra o governo na capital da Albânia",
-      "url": "https://www.cnnbrasil.com.br/internacional/estudantes-lideram-protesto-violento-contra-o-governo-na-capital-da-albania/",
-      "source": "CNN Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-11-28T22:27:51+00:00",
-      "summary": "Manifestantes confrontaram a polícia em Tirana com pedras e coquetéis molotov em meio a denúncias de corrupção no governo",
-      "category": "Política"
-    },
-    {
-      "title": "Motociclista fica ferido após bater contra carro em Araçuaí",
-      "url": "https://g1.globo.com/mg/grande-minas/noticia/2026/11/28/motociclista-fica-ferido-apos-bater-contra-carro-em-aracuai.ghtml",
-      "source": "G1",
-      "region": "Brasil",
-      "publishedAt": "2026-11-28T22:26:48+00:00",
-      "summary": "Motociclista fica ferido após bater contra carro em Araçuaí Corpo de Bombeiros Um motociclista ficou ferido após uma colisão com um carro na tarde deste sábado (28), na Rua Juca Campos, no bairro São Francisco, em Araçuaí. Ele foi socorrido pelo Corpo de Bombeiros e levado ao hospital. Segundo os bombeiros, o acidente ",
-      "category": "Saúde"
-    },
-    {
-      "title": "Jovem é morta a facadas em Itaúna e companheiro é o principal suspeito",
-      "url": "https://g1.globo.com/mg/centro-oeste/noticia/2026/11/28/jovem-e-morta-a-facadas-em-itauna-e-companheiro-e-o-principal-suspeito.ghtml",
-      "source": "G1",
-      "region": "Brasil",
-      "publishedAt": "2026-11-28T22:26:45+00:00",
-      "summary": "PM trata o caso como feminicídio G1 Uma jovem, de 25 anos, foi morta a facadas na manhã deste sábado (28), no Bairro Novo Horizonte, em Itaúna, no Centro-Oeste de Minas. O caso é tratado como feminicídio e ocorreu na redisência do casal. ✅ Clique aqui para seguir o canal do g1 Centro-Oeste no WhatsApp De acordo com a P",
-      "category": "Mundo"
-    },
-    {
-      "title": "Stellantis vai retirar todas as suas marcas da competição",
-      "url": "https://observador.pt/2026/11/28/stellantis-vai-retirar-todas-as-suas-marcas-da-competicao-automovel-para-reduzir-custos/",
-      "source": "Observador",
-      "region": "Portugal",
-      "publishedAt": "2026-11-28T22:26:02+00:00",
-      "summary": "Para concentrar os seus recursos onde verdadeiramente importa, a Stellantis decidiu abandonar a competição e concentrar-se em novos modelos, uns acessíveis e alguns muito desportivos.",
-      "category": "Mundo"
-    },
-    {
-      "title": "\"NATO islâmica\"? Aliança de turcos, sauditas e paquistaneses",
-      "url": "https://observador.pt/especiais/nato-islamica-ou-apenas-uma-intencao-o-acordo-militar-entre-turquia-arabia-saudita-e-paquistao/",
-      "source": "Observador",
-      "region": "Portugal",
-      "publishedAt": "2026-11-28T22:25:53+00:00",
-      "summary": "O Presidente turco, Recep Tayyip Erdoğan, o príncipe herdeiro saudita, Mohammad bin Salman, e o primeiro-ministro do Paquistão, Shehbaz Sharif",
-      "category": "Política"
-    },
-    {
-      "title": "Prospeção de ouro chumbada em Ferreira do Zêzere",
-      "url": "https://observador.pt/2026/11/28/a-agua-e-o-ouro-do-seculo-xxi-assembleia-municipal-de-ferreira-do-zezere-rejeita-prospecao-de-ouro-devido-a-riscos-ambientais/",
-      "source": "Observador",
-      "region": "Portugal",
-      "publishedAt": "2026-11-28T22:23:30+00:00",
-      "summary": "Este órgão votou contra o pedido da Cazador Resources para fazer prospeção de minerais em 297 km². Em causa está a qualidade da água da albufeira de Castelo do Bode, que serve 35 municípios.",
-      "category": "Mundo"
-    },
-    {
-      "title": "Incêndio atinge conjunto de quitinetes em Sorriso (MT) e possível ação criminosa é investigada",
-      "url": "https://g1.globo.com/mt/mato-grosso/noticia/2026/11/28/incendio-atinge-conjunto-de-quitinetes-em-sorriso-mt-e-possivel-acao-criminosa-e-investigada.ghtml",
-      "source": "G1",
-      "region": "Brasil",
-      "publishedAt": "2026-11-28T22:23:06+00:00",
-      "summary": "Incêndio em conjunto de quitinetes no bairro Jardim Bela Vista, em Sorriso (MT) Reprodução Um incêndio com suspeita de ação criminosa foi contido na manhã deste sábado (28), em um conjunto de quitinetes na Rua Celeste, no bairro Jardim Bela Vista, em Sorriso, a 420 km de Cuiabá. Não houve registro de vítimas. Segundo o",
-      "category": "Clima"
-    },
-    {
-      "title": "Feira reúne produtos para bebês e crianças a partir de R$ 1 em shopping de Salvador",
-      "url": "https://g1.globo.com/ba/bahia/noticia/2026/11/28/feira-reune-produtos-para-bebes-e-criancas-em-salvador.ghtml",
-      "source": "G1",
-      "region": "Brasil",
-      "publishedAt": "2026-11-28T22:23:00+00:00",
-      "summary": "Caravana do Bebê Divulgação Gestantes, mães e pais que estão montando o enxoval dos filhos poderão encontrar produtos a partir de R$ 1 durante a Caravana do Bebê. O evento será realizado entre os dias 1º e 6 de dezembro, no Shopping da Bahia, em Salvador. A entrada é gratuita. A feira reunirá diversas marcas especializ",
-      "category": "Mundo"
-    },
-    {
-      "title": "Palmeiras fatura premiação milionária com título da Libertadores",
-      "url": "https://www.cnnbrasil.com.br/esportes/futebol/palmeiras/palmeiras-fatura-premiacao-milionaria-com-titulo-da-libertadores/",
-      "source": "CNN Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-11-28T22:21:56+00:00",
-      "summary": "Com gol de Ramón Sosa, herói improvável no Estádio Centenario, Verdão conquista do tetracampeonato da América em cima do Estudiantes",
-      "category": "Esportes"
     },
     {
       "title": "22h \"Alterações ao ISP complicam a ação do governo\"",
@@ -191,42 +407,6 @@
       "category": "Política"
     },
     {
-      "title": "Sismo de magnitude 5 abala Los Angeles",
-      "url": "https://observador.pt/2026/11/28/los-angeles-atingida-por-sismo-de-magnitude-5-nao-ha-vitimas-a-registar/",
-      "source": "Observador",
-      "region": "Portugal",
-      "publishedAt": "2026-11-28T22:16:12+00:00",
-      "summary": "O epicentro localizou-se no mar, a cinco quilómetros de Manhattan Beach. Não há registo de vítimas, mas o aeroporto sofreu danos e uma refinaria próxima acionou uma queima controlada de gás.",
-      "category": "Mundo"
-    },
-    {
-      "title": "A Frente Amplio encontrou na habitação um impulso político",
-      "url": "https://observador.pt/especiais/em-madrid-faltam-casas-e-solucoes-para-resolver-o-problema-uma-nova-marca-de-esquerda-encontrou-na-crise-um-impulso-politico/",
-      "source": "Observador",
-      "region": "Portugal",
-      "publishedAt": "2026-11-28T22:15:51+00:00",
-      "summary": "Numa Madrid com 3,5 milhões de habitantes, impõe-se o debate sobre onde viver. O problema levou milhares às ruas e ajudou a Frente Amplio a crescer. Mas nem todos concordam com os seus métodos.",
-      "category": "Mundo"
-    },
-    {
-      "title": "Sosa justifica aposta de Abel e vira herói do tetra do Palmeiras",
-      "url": "https://www.cnnbrasil.com.br/esportes/futebol/palmeiras/sosa-justifica-aposta-de-abel-e-vira-heroi-do-tetra-do-palmeiras/",
-      "source": "CNN Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-11-28T22:14:48+00:00",
-      "summary": "Aposta de Abel Ferreira, atacante paraguaio marcou contra o Estudiantes, maior rival de seu ex-clube, o Gimnasia",
-      "category": "Mundo"
-    },
-    {
-      "title": "22h. PCP diz que problema do OE está na exequibilidade",
-      "url": "https://observador.pt/programas/noticiario/as-noticias-das-22h-1907/",
-      "source": "Observador",
-      "region": "Portugal",
-      "publishedAt": "2026-11-28T22:14:37+00:00",
-      "summary": "À margem do encerramento do Encontro Nacional do Ensino Secundário e da Conferência Nacional do Ensino Superior, em Lisboa, Paulo Raimundo deixou fortes críticas ao Orçamento do Estado.",
-      "category": "Mundo"
-    },
-    {
       "title": "Palmeiras, de Abel Ferreira, conquista a Taça Libertadores",
       "url": "https://www.rtp.pt/noticias/futebol-internacional/palmeiras-de-abel-ferreira-conquista-a-taca-libertadores_d1782297",
       "source": "RTP Notícias",
@@ -236,58 +416,13 @@
       "category": "Esportes"
     },
     {
-      "title": "A história de glória de Abel também tem os extraordinários",
-      "url": "https://observador.pt/2026/11/28/a-eterna-historia-de-gloria-de-abel-tambem-e-feita-dos-que-vivem-o-extraordinario-palmeiras-conquista-libertadores-pela-quarta-vez/",
-      "source": "Observador",
-      "region": "Portugal",
-      "publishedAt": "2026-11-28T22:07:28+00:00",
-      "summary": "Abel Ferreira ganhou a Libertadores pela terceira vez e tornou-se no segundo treinador mais vitorioso da história, a par de Osvaldo Zubeldia",
-      "category": "Mundo"
-    },
-    {
       "title": "Inter goleia na receção ao Génova e sobe à vice-liderança da Serie A",
-      "url": "https://www.rtp.pt/noticias/mundo/inter-goleia-na-rececao-ao-genova-e-sobe-a-vice-lideranca-da-serie-a_d1782296",
+      "url": "https://www.rtp.pt/noticias/futebol-internacional/inter-goleia-na-rececao-ao-genova-e-sobe-a-vice-lideranca-da-serie-a_d1782296",
       "source": "RTP Notícias",
       "region": "Portugal",
       "publishedAt": "2026-11-28T22:06:23+00:00",
-      "summary": "",
+      "summary": "O Inter Milão recebeu e venceu hoje o Génova (4-0), num jogo da 13.ª jornada da Liga italiana de futebol em que Marcus Thuram destacou-se com um ‘bis’, e ascendeu provisoriamente ao segundo lugar da prova.",
       "category": "Esportes"
-    },
-    {
-      "title": "Palmeiras vence Estudiantes e conquista o tetracampeonato da Libertadores",
-      "url": "https://www.cnnbrasil.com.br/esportes/futebol/futebol-internacional/libertadores-da-america/palmeiras-vence-estudiantes-e-conquista-o-tetracampeonato-da-libertadores/",
-      "source": "CNN Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-11-28T22:04:49+00:00",
-      "summary": "Clube paulista volta ao topo do continente após cinco anos. Com o resultado, Abel Ferreira conquista seu 12º título no comando do Verdão",
-      "category": "Esportes"
-    },
-    {
-      "title": "Caso Master: ex-sócio de Vorcaro, Augusto Lima é preso pela PF",
-      "url": "https://www.cnnbrasil.com.br/politica/ex-socio-de-vorcaro-augusto-lima-e-preso-pela-pf/",
-      "source": "CNN Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-11-28T22:02:07+00:00",
-      "summary": "Empresário é suspeito crimes de organização criminosa, lavagem de dinheiro e crimes contra o Sistema Financeiro Nacional",
-      "category": "Mundo"
-    },
-    {
-      "title": "Mourinho não precisa do supercomputador para falhar a missão",
-      "url": "https://observador.pt/2026/11/28/mourinho-nao-precisa-do-supercomputador-para-voltar-a-falhar-a-missao-alaves-vence-no-bernabeu-e-volta-a-atrasar-real-madrid/",
-      "source": "Observador",
-      "region": "Portugal",
-      "publishedAt": "2026-11-28T21:56:46+00:00",
-      "summary": "Há seis anos que os bascos não venciam em casa dos blancos",
-      "category": "Mundo"
-    },
-    {
-      "title": "Polícia Militar prende nove pessoas em fiscalização de adegas em SP",
-      "url": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/policia-militar-prende-nove-pessoas-em-fiscalizacao-de-adegas-em-sp/",
-      "source": "CNN Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-11-28T21:47:46+00:00",
-      "summary": "Ação vistoriou 154 estabelecimentos na capital paulista e resultou na apreensão de 21 quilos de drogas e na remoção de 56 veículos",
-      "category": "Mundo"
     },
     {
       "title": "Milhares de pessoas nos Aliados para ver as luzes de Natal",
@@ -306,132 +441,6 @@
       "publishedAt": "2026-11-28T21:42:47+00:00",
       "summary": "O Natal chegou mais cedo às praias banhadas pelo Mar Negro. Com temperaturas abaixo de zero, o mar não convida a banhos mas há um bom motivo para uma visita à praia: um contentor com centenas de figuras de Natal.",
       "category": "Mundo"
-    },
-    {
-      "title": "21h GP do Qatar: George Russell conquista pole position",
-      "url": "https://www.rtp.pt/noticias/noticiario-antena1/21h-gp-do-qatar-george-russell-conquista-pole-position_a1_1782293",
-      "source": "RTP Notícias",
-      "region": "Portugal",
-      "publishedAt": "2026-11-28T21:40:04+00:00",
-      "summary": "",
-      "category": "Mundo"
-    },
-    {
-      "title": "Plutónio marca segunda data em Alvalade",
-      "url": "https://www.rtp.pt/noticias/cultura/plutonio-marca-segunda-data-em-alvalade_v1782292",
-      "source": "RTP Notícias",
-      "region": "Portugal",
-      "publishedAt": "2026-11-28T21:38:47+00:00",
-      "summary": "Depois de esgotar o concerto no Estádio José de Alvalade, Plutónio acaba de anunciar uma segunda data. Os espetáculos chegam na sequência do lançamento do quinto álbum do rapper.",
-      "category": "Mundo"
-    },
-    {
-      "title": "André Carrilho volta a ser distinguido com ilustração de criança palestiniana mutilada",
-      "url": "https://www.rtp.pt/noticias/politica/andre-carrilho-volta-a-ser-distinguido-com-ilustracao-de-crianca-palestiniana-mutilada_v1782291",
-      "source": "RTP Notícias",
-      "region": "Portugal",
-      "publishedAt": "2026-11-28T21:36:47+00:00",
-      "summary": "O cartoonista português conquistou o segundo lugar no European Cartoon Award com o desenho de uma criança palestiniana mutilada, publicado no jornal Público. É a terceira distinção internacional da obra intitulada \"Gaza, para a História do Horror\".",
-      "category": "Economia"
-    },
-    {
-      "title": "F1: Câmara é punido e perde posições no grid do GP Catar",
-      "url": "https://www.cnnbrasil.com.br/esportes/automobilismo/f1-camara-e-punido-e-perde-posicoes-no-grid-do-gp-catar/",
-      "source": "CNN Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-11-28T21:32:12+00:00",
-      "summary": "Piloto da Haas atrapalhou volta rápida de Bortoleto em treino classificatório, caindo para 18º no grid.",
-      "category": "Política"
-    },
-    {
-      "title": "Bombeiros encontram corpo de motorista de caminhão que caiu no Rio Tietê",
-      "url": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/bombeiros-encontram-corpo-de-motorista-de-caminhao-que-caiu-no-rio-tiete/",
-      "source": "CNN Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-11-28T21:20:06+00:00",
-      "summary": "Vítima de acidente em Barueri foi localizada e encaminhada ao IML para reconhecimento da família",
-      "category": "Mundo"
-    },
-    {
-      "title": "Carneiro acusa primeiro-ministro de afrontar o país e pede intervenção de Seguro",
-      "url": "https://www.rtp.pt/noticias/pais/carneiro-acusa-primeiro-ministro-de-afrontar-o-pais-e-pede-intervencao-de-seguro_v1782290",
-      "source": "RTP Notícias",
-      "region": "Portugal",
-      "publishedAt": "2026-11-28T21:19:48+00:00",
-      "summary": "José Luís Carneiro acusa o primeiro-ministro de afrontar o país e pede a intervenção do presidente da República no caso do IVA Zero. A recusa do Governo em aplicar a norma levou a críticas da esquerda à direita.",
-      "category": "Política"
-    },
-    {
-      "title": "Alterações ao ISP é \"perder um grau de liberdade muito grande\", avisa ministra do Ambiente e da Energia",
-      "url": "https://www.rtp.pt/noticias/conversa-capital/alteracoes-ao-isp-e-perder-um-grau-de-liberdade-muito-grande-avisa-ministra-do-ambiente-e-da-energia_v1782077",
-      "source": "RTP Notícias",
-      "region": "Portugal",
-      "publishedAt": "2026-11-28T21:19:48+00:00",
-      "summary": "A ministra do Ambiente e da Energia considera que, pôr em prática as alterações para o Imposto sobre os Produtos Petrolíferos e Energéticos (ISP), aprovadas na Assembleia da República para o Orçamento do Estado para 2027, representam \"perder um grau de liberdade muito grande\".",
-      "category": "Mundo"
-    },
-    {
-      "title": "Itália avisa Zelensky para não levar guerra para o Mediterrâneo",
-      "url": "https://www.rtp.pt/noticias/mundo/italia-avisa-zelensky-para-nao-levar-guerra-para-o-mediterraneo_v1782289",
-      "source": "RTP Notícias",
-      "region": "Portugal",
-      "publishedAt": "2026-11-28T21:15:47+00:00",
-      "summary": "O presidente ucraniano insiste na legitimidade do ataque a navios russos na Líbia mas admite que a operação não foi coordenada com os parceiros europeus. A primeira-ministra de Itália condena o ataque e diz que não aceita que o conflito alastre para o mar Mediterrâneo.",
-      "category": "Política"
-    },
-    {
-      "title": "21h. Fazemos. Ventura reage: \"Tentativa de travar o Chega\"",
-      "url": "https://observador.pt/programas/noticiario/as-noticias-das-21h-1830/",
-      "source": "Observador",
-      "region": "Portugal",
-      "publishedAt": "2026-11-28T21:13:15+00:00",
-      "summary": "Num vídeo enviado às redações, o líder do Chega classifica o novo partido Fazemos como \"um projeto perigoso, desajustado e desatualizado\".",
-      "category": "Política"
-    },
-    {
-      "title": "Conmebol homenageia Chapecoense na final da Libertadores",
-      "url": "https://www.cnnbrasil.com.br/esportes/futebol/futebol-internacional/libertadores-da-america/conmebol-homenageia-chapecoense-na-final-da-libertadores/",
-      "source": "CNN Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-11-28T21:09:10+00:00",
-      "summary": "Atletas de Palmeiras e Estudiantes respeitam minuto de silêncio pelos dez anos da tragédia da equipe catarinense no Centenário",
-      "category": "Esportes"
-    },
-    {
-      "title": "Oposição acusa Moedas de mentir sobre entrega de relatórios dos elevadores",
-      "url": "https://www.rtp.pt/noticias/politica/oposicao-acusa-moedas-de-mentir-sobre-entrega-de-relatorios-dos-elevadores_v1782287",
-      "source": "RTP Notícias",
-      "region": "Portugal",
-      "publishedAt": "2026-11-28T21:01:47+00:00",
-      "summary": "Carlos Moedas está a ser acusado pela oposição de ter mentido sobre a entrega ao Ministério Público dos relatórios técnicos dos elevadores de Lisboa. Os vereadores da oposição dizem que os documentos só foram enviados depois de a TVI ter revelado a sua existência e não há mais de um ano, como garantiu o presidente da C",
-      "category": "Política"
-    },
-    {
-      "title": "\"Fazemos vai ser um partido de um homem só\"",
-      "url": "https://observador.pt/programas/programa-comentarios/fazemos-vai-ser-um-partido-de-um-homem-so/",
-      "source": "Observador",
-      "region": "Portugal",
-      "publishedAt": "2026-11-28T20:19:55+00:00",
-      "summary": "Rui Pedro Antunes, editor de Política do Observador, considera que Isaltino Morais pode \"trazer moderação política ao centro\", mas alerta que \"governar Oeiras não é o mesmo que o resto do país\".",
-      "category": "Política"
-    },
-    {
-      "title": "20h. Isaltino não descarta vir a ser deputado na AR",
-      "url": "https://observador.pt/programas/noticiario/as-noticias-das-20h-2097/",
-      "source": "Observador",
-      "region": "Portugal",
-      "publishedAt": "2026-11-28T20:16:55+00:00",
-      "summary": "Ainda assim, o autarca de Oeiras garante que vai cumprir o mandato na Câmara Municipal até ao fim. Isaltino Morais apresentou o novo partido Fazemos, após um longo discurso.",
-      "category": "Política"
-    },
-    {
-      "title": "O dragão renasceu e vem para ficar: FC Porto bate Benfica",
-      "url": "https://observador.pt/2026/11/28/o-dragao-renasceu-e-vem-para-ficar-fc-porto-vence-classico-com-o-benfica-e-mantem-pleno-de-vitorias-no-campeonato/",
-      "source": "Observador",
-      "region": "Portugal",
-      "publishedAt": "2026-11-28T19:40:43+00:00",
-      "summary": "Os dragões estão no segundo lugar do Campeonato, a um ponto e com menos um jogo que o Sporting",
-      "category": "Esportes"
     },
     {
       "title": "Médicos Sem Fronteiras condena ataque que matou 2 funcionários em Gaza",
@@ -513,15 +522,6 @@
       "publishedAt": "2026-11-28T14:41:00+00:00",
       "summary": "“Na minha casa faltava comida, mas não faltava conversa.” A lembrança da infância, contada por Conceição Evaristo, revela a origem de uma das principais vozes da literatura brasileira. Imersa em memórias e relatos de sua família, a menina descobriu na escrita um modo de acessar o mundo e dar forma a experiências que pe",
       "category": "Mundo"
-    },
-    {
-      "title": "Mega-Sena sorteia prêmio de R$ 82 milhões neste domingo",
-      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-11/mega-sena-sorteia-premio-de-r-82-milhoes-neste-domingo",
-      "source": "Agência Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-11-28T14:05:00+00:00",
-      "summary": "A Mega-Sena sorteia neste domingo (29) prêmio estimado em R$ 82 milhões. As seis dezenas do concurso 3.092 serão sorteadas a partir das 11h (horário de Brasília) no Espaço da Sorte, em São Paulo. As apostas podem ser feitas até as 22h (horário de Brasília) de sábado (28), em qualquer lotérica do país ou pela internet, ",
-      "category": "Ciência & Tech"
     }
   ],
   "sources": [
