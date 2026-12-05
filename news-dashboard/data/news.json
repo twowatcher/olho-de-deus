@@ -1,356 +1,509 @@
 {
-  "updatedAt": "2026-12-05T04:17:19.635090+00:00",
+  "updatedAt": "2026-12-05T14:16:58.451130+00:00",
   "items": [
     {
-      "title": "As notícias das 4h",
-      "url": "https://observador.pt/programas/noticiario/as-noticias-das-4h-2478/",
+      "title": "Incêndio destrói apartamento no 9º andar de prédio em Natal",
+      "url": "https://g1.globo.com/rn/rio-grande-do-norte/noticia/2026/12/05/incendio-destroi-apartamento-no-9o-andar-de-predio-em-natal.ghtml",
+      "source": "G1",
+      "region": "Brasil",
+      "publishedAt": "2026-12-05T14:15:18+00:00",
+      "summary": "Apartamento no Tirol ficou destruído após incêndio Cleber Dantas/Inter TV Cabugi Um incêndio destruiu um apartamento no nono andar de um condomínio residencial na Rua Alberto Maranhão, no bairro Tirol, Zona Leste de Natal, na noite de sexta-feira (4). O fogo foi controlado pelo Corpo de Bombeiros, mas os apartamentos d",
+      "category": "Clima"
+    },
+    {
+      "title": "Incêndio num prédio em Lisboa faz um ferido",
+      "url": "https://observador.pt/2026/12/05/incendio-num-predio-em-lisboa-faz-um-ferido-e-obriga-a-retirada-dos-moradores/",
       "source": "Observador",
       "region": "Portugal",
-      "publishedAt": "2026-12-05T04:15:43+00:00",
+      "publishedAt": "2026-12-05T14:14:55+00:00",
+      "summary": "Incêndio deflagrou emprédio da Rua Artilharia 1, em Lisboa, durante a madrugada. Uma pessoa ficou ferida e todos os moradores tiveram de ser retirados.",
+      "category": "Clima"
+    },
+    {
+      "title": "Grêmio X Palmeiras: Telão vai transmitir final da Copa do Brasil no Parque da Cidade, em Porto Velho",
+      "url": "https://g1.globo.com/ro/rondonia/noticia/2026/12/05/gremio-x-palmeiras-telao-vai-transmitir-final-da-copa-do-brasil-no-parque-da-cidade-em-porto-velho.ghtml",
+      "source": "G1",
+      "region": "Brasil",
+      "publishedAt": "2026-12-05T14:14:49+00:00",
+      "summary": "Palmeiras x Grêmio Marcos Ribolli A final da Copa do Brasil será transmitida em um telão instalado no Parque da Cidade, em Porto Velho, neste domingo (6). A entrada é gratuita e os portões serão abertos às 14h. A iniciativa faz parte da programação do Natal Porto Velho Luz 2026. O espaço fica na avenida Calama, ao lado",
+      "category": "Ciência & Tech"
+    },
+    {
+      "title": "Quem é Nidal Hasan, ex-major que deve ser o 1º militar fuzilado pelas Forças Armadas dos EUA desde 1945",
+      "url": "https://g1.globo.com/mundo/noticia/2026/12/05/quem-e-nidal-hasan-ex-major-que-deve-ser-o-1o-militar-fuzilado-pelas-forcas-armadas-dos-eua-desde-1945.ghtml",
+      "source": "G1",
+      "region": "Brasil",
+      "publishedAt": "2026-12-05T14:14:35+00:00",
+      "summary": "Imagem de Hasan divulgada pelas autoridades em 2012 Bell County Sheriff's Office/Reuters A execução por fuzilamento de Nidal Hasan, ex-major do Exército americano que matou 13 soldados na base de Fort Hood, no Texas, em 2009, deve acontecer neste sábado (5/12), depois que a Suprema Corte dos Estados Unidos negou um ped",
+      "category": "Mundo"
+    },
+    {
+      "title": "Ônibus intermunicipal é destruído por incêndio na PA-125, em Paragominas",
+      "url": "https://g1.globo.com/pa/para/noticia/2026/12/05/onibus-intermunicipal-e-destruido-por-incendio-na-pa-125-em-paragominas.ghtml",
+      "source": "G1",
+      "region": "Brasil",
+      "publishedAt": "2026-12-05T14:13:29+00:00",
+      "summary": "Ônibus intermunicipal é destruído por incêndio na PA-125. Reprodução. Um ônibus de viagem intermunicipal foi completamente destruído por um incêndio na rodovia PA-125, em Paragominas, região sudeste do Pará. O caso ocorreu na madrugada deste sábado (5), próximo a um posto de combustíveis localizado na entrada da cidade",
+      "category": "Clima"
+    },
+    {
+      "title": "As notícias das 14h",
+      "url": "https://observador.pt/programas/noticiario/as-noticias-das-14h-2554/",
+      "source": "Observador",
+      "region": "Portugal",
+      "publishedAt": "2026-12-05T14:13:15+00:00",
       "summary": "As notícias na Rádio Observador. Aconteça o que acontecer.",
       "category": "Mundo"
     },
     {
-      "title": "Previsão do tempo hoje para São Bernardo do Campo (SP): sol com muitas nuvens e pancadas de chuva à tarde; à noite ocorre temporal",
-      "url": "https://g1.globo.com/sp/sao-paulo/previsao-do-tempo/noticia/2026/12/05/previsao-do-tempo-hoje-para-sao-bernardo-do-campo-sp-sol-com-muitas-nuvens-e-pancadas-de-chuva-a-tarde-a-noite-ocorre-temporal.ghtml",
+      "title": "Canadense sobrevoa Cuba com cachorro e joga panfletos pedindo eleições livres em Cuba",
+      "url": "https://g1.globo.com/mundo/noticia/2026/12/05/canadense-sobrevoa-cuba-com-cachorro-e-joga-panfletos-pedindo-eleicoes-livres-em-cuba.ghtml",
       "source": "G1",
       "region": "Brasil",
-      "publishedAt": "2026-12-05T04:12:27+00:00",
-      "summary": "Previsão do tempo hoje em São Bernardo do Campo g1 A previsão do tempo para este sábado (5) para São Bernardo do Campo (SP) é de sol com muitas nuvens e pancadas de chuva à tarde. À noite ocorre temporal. As máximas são de 18ºC e as mínimas de 17ºC. Clique aqui para ver a previsão em todo o Brasil. Durante a manhã, sol",
-      "category": "Clima"
+      "publishedAt": "2026-12-05T14:12:53+00:00",
+      "summary": "Jato é visto sobrevoando Cuba e país denuncia violação de seu espaço aéreo Um canadense sobrevoou Cuba na manhã de sexta-feira (4) com seu cachorro e jogou panfletos sobre a cidade de Havana, que reivindicavam direitos como eleições livres e liberdade de expressão. 🗒️Tem alguma sugestão de reportagem? Envie para o g1 A",
+      "category": "Política"
     },
     {
-      "title": "Previsão do tempo hoje para Santo André (SP): sol com muitas nuvens e pancadas de chuva à tarde; à noite ocorre temporal",
-      "url": "https://g1.globo.com/sp/sao-paulo/previsao-do-tempo/noticia/2026/12/05/previsao-do-tempo-hoje-para-santo-andre-sp-sol-com-muitas-nuvens-e-pancadas-de-chuva-a-tarde-a-noite-ocorre-temporal.ghtml",
+      "title": "Acidente na BA-148, na Bahia",
+      "url": "https://g1.globo.com/ba/bahia/noticia/2026/12/05/acidente-na-ba-148-na-bahia.ghtml",
       "source": "G1",
       "region": "Brasil",
-      "publishedAt": "2026-12-05T04:12:11+00:00",
-      "summary": "Previsão do tempo hoje em Santo André g1 A previsão do tempo para este sábado (5) para Santo André (SP) é de sol com muitas nuvens e pancadas de chuva à tarde. À noite ocorre temporal. As máximas são de 18ºC e as mínimas de 16ºC. Clique aqui para ver a previsão em todo o Brasil. Durante a manhã, sol com muitas nuvens. ",
-      "category": "Clima"
-    },
-    {
-      "title": "Previsão do tempo hoje para Osasco (SP): sol com muitas nuvens a nublado com chuva de manhã; tarde e noite com temporal",
-      "url": "https://g1.globo.com/sp/sao-paulo/previsao-do-tempo/noticia/2026/12/05/previsao-do-tempo-hoje-para-osasco-sp-sol-com-muitas-nuvens-a-nublado-com-chuva-de-manha-tarde-e-noite-com-temporal.ghtml",
-      "source": "G1",
-      "region": "Brasil",
-      "publishedAt": "2026-12-05T04:11:52+00:00",
-      "summary": "Previsão do tempo hoje em Osasco g1 A previsão do tempo para este sábado (5) para Osasco (SP) é de sol com muitas nuvens a nublado com chuva de manhã. Tarde e noite com temporal. As máximas são de 19ºC e as mínimas de 17ºC. Clique aqui para ver a previsão em todo o Brasil. Durante a manhã, sol e chuva. No período da ta",
-      "category": "Clima"
-    },
-    {
-      "title": "Previsão do tempo hoje para Guarulhos (SP): sol com muitas nuvens e pancadas de chuva à tarde; à noite ocorre temporal",
-      "url": "https://g1.globo.com/sp/sao-paulo/previsao-do-tempo/noticia/2026/12/05/previsao-do-tempo-hoje-para-guarulhos-sp-sol-com-muitas-nuvens-e-pancadas-de-chuva-a-tarde-a-noite-ocorre-temporal.ghtml",
-      "source": "G1",
-      "region": "Brasil",
-      "publishedAt": "2026-12-05T04:11:36+00:00",
-      "summary": "Previsão do tempo hoje em Guarulhos g1 A previsão do tempo para este sábado (5) para Guarulhos (SP) é de sol com muitas nuvens e pancadas de chuva à tarde. À noite ocorre temporal. As máximas são de 19ºC e as mínimas de 17ºC. Clique aqui para ver a previsão em todo o Brasil. Durante a manhã, sol com muitas nuvens. No p",
-      "category": "Clima"
-    },
-    {
-      "title": "Previsão do tempo hoje para São Gonçalo (RJ): sol com muitas nuvens; pancadas de chuva à tarde e à noite",
-      "url": "https://g1.globo.com/rj/rio-de-janeiro/previsao-do-tempo/noticia/2026/12/05/previsao-do-tempo-hoje-para-sao-goncalo-rj-sol-com-muitas-nuvens-pancadas-de-chuva-a-tarde-e-a-noite.ghtml",
-      "source": "G1",
-      "region": "Brasil",
-      "publishedAt": "2026-12-05T04:11:11+00:00",
-      "summary": "Previsão do tempo hoje em São Gonçalo g1 A previsão do tempo para este sábado (5) para São Gonçalo (RJ) é de sol com muitas nuvens. Pancadas de chuva à tarde e à noite. As máximas são de 24ºC e as mínimas de 20ºC. Clique aqui para ver a previsão em todo o Brasil. Durante a manhã, sol com muitas nuvens. No período da ta",
-      "category": "Clima"
-    },
-    {
-      "title": "Previsão do tempo hoje para o Rio de Janeiro (RJ): sol com muitas nuvens e pancadas de chuva à tarde; à noite o tempo passa a chuvoso",
-      "url": "https://g1.globo.com/rj/rio-de-janeiro/previsao-do-tempo/noticia/2026/12/05/previsao-do-tempo-hoje-para-o-rio-de-janeiro-rj-sol-com-muitas-nuvens-e-pancadas-de-chuva-a-tarde-a-noite-o-tempo-passa-a-chuvoso.ghtml",
-      "source": "G1",
-      "region": "Brasil",
-      "publishedAt": "2026-12-05T04:10:53+00:00",
-      "summary": "Previsão do tempo hoje em Rio de Janeiro g1 A previsão do tempo para este sábado (5) para o Rio de Janeiro (RJ) é de sol com muitas nuvens e pancadas de chuva à tarde. À noite o tempo passa a chuvoso. As máximas são de 24ºC e as mínimas de 19ºC. Clique aqui para ver a previsão em todo o Brasil. Durante a manhã, sol com",
-      "category": "Clima"
-    },
-    {
-      "title": "Previsão do tempo hoje para Nova Iguaçu (RJ): sol com muitas nuvens passando a chuvoso à tarde; a chuva não para à noite",
-      "url": "https://g1.globo.com/rj/rio-de-janeiro/previsao-do-tempo/noticia/2026/12/05/previsao-do-tempo-hoje-para-nova-iguacu-rj-sol-com-muitas-nuvens-passando-a-chuvoso-a-tarde-a-chuva-nao-para-a-noite.ghtml",
-      "source": "G1",
-      "region": "Brasil",
-      "publishedAt": "2026-12-05T04:10:37+00:00",
-      "summary": "Previsão do tempo hoje em Nova Iguaçu g1 A previsão do tempo para este sábado (5) para Nova Iguaçu (RJ) é de sol com muitas nuvens passando a chuvoso à tarde. A chuva não para à noite. As máximas são de 23ºC e as mínimas de 19ºC. Clique aqui para ver a previsão em todo o Brasil. Durante a manhã, sol com muitas nuvens. ",
-      "category": "Clima"
-    },
-    {
-      "title": "Previsão do tempo hoje para Niterói (RJ): sol com muitas nuvens passando a chuvoso à tarde; a chuva não para à noite",
-      "url": "https://g1.globo.com/rj/rio-de-janeiro/previsao-do-tempo/noticia/2026/12/05/previsao-do-tempo-hoje-para-niteroi-rj-sol-com-muitas-nuvens-passando-a-chuvoso-a-tarde-a-chuva-nao-para-a-noite.ghtml",
-      "source": "G1",
-      "region": "Brasil",
-      "publishedAt": "2026-12-05T04:10:20+00:00",
-      "summary": "Previsão do tempo hoje em Niterói g1 A previsão do tempo para este sábado (5) para Niterói (RJ) é de sol com muitas nuvens passando a chuvoso à tarde. A chuva não para à noite. As máximas são de 24ºC e as mínimas de 21ºC. Clique aqui para ver a previsão em todo o Brasil. Durante a manhã, sol com muitas nuvens. No perío",
-      "category": "Clima"
-    },
-    {
-      "title": "Previsão do tempo hoje para Duque de Caxias (RJ): sol com muitas nuvens passando a chuvoso à tarde; noite com chuva intermitente",
-      "url": "https://g1.globo.com/rj/rio-de-janeiro/previsao-do-tempo/noticia/2026/12/05/previsao-do-tempo-hoje-para-duque-de-caxias-rj-sol-com-muitas-nuvens-passando-a-chuvoso-a-tarde-noite-com-chuva-intermitente.ghtml",
-      "source": "G1",
-      "region": "Brasil",
-      "publishedAt": "2026-12-05T04:10:02+00:00",
-      "summary": "Previsão do tempo hoje em Duque de Caxias g1 A previsão do tempo para este sábado (5) para Duque de Caxias (RJ) é de sol com muitas nuvens passando a chuvoso à tarde. Noite com chuva intermitente. As máximas são de 23ºC e as mínimas de 20ºC. Clique aqui para ver a previsão em todo o Brasil. Durante a manhã, sol com mui",
-      "category": "Clima"
-    },
-    {
-      "title": "Previsão do tempo hoje para Vitória (ES): sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
-      "url": "https://g1.globo.com/es/espirito-santo/previsao-do-tempo/noticia/2026/12/05/previsao-do-tempo-hoje-para-vitoria-es-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
-      "source": "G1",
-      "region": "Brasil",
-      "publishedAt": "2026-12-05T04:09:43+00:00",
-      "summary": "Previsão do tempo hoje em Vitória g1 A previsão do tempo para este sábado (5) para Vitória (ES) é de sol com muitas nuvens durante o dia e períodos de céu nublado. Noite com muitas nuvens. As máximas são de 27ºC e as mínimas de 22ºC. Clique aqui para ver a previsão em todo o Brasil. Durante a manhã, sol com muitas nuve",
-      "category": "Clima"
-    },
-    {
-      "title": "Previsão do tempo hoje para Vila Velha (ES): sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
-      "url": "https://g1.globo.com/es/espirito-santo/previsao-do-tempo/noticia/2026/12/05/previsao-do-tempo-hoje-para-vila-velha-es-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
-      "source": "G1",
-      "region": "Brasil",
-      "publishedAt": "2026-12-05T04:09:24+00:00",
-      "summary": "Previsão do tempo hoje em Vila Velha g1 A previsão do tempo para este sábado (5) para Vila Velha (ES) é de sol com muitas nuvens durante o dia e períodos de céu nublado. Noite com muitas nuvens. As máximas são de 27ºC e as mínimas de 22ºC. Clique aqui para ver a previsão em todo o Brasil. Durante a manhã, sol com muita",
-      "category": "Clima"
-    },
-    {
-      "title": "Previsão do tempo hoje para Sete Lagoas (MG): sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva",
-      "url": "https://g1.globo.com/mg/minas-gerais/previsao-do-tempo/noticia/2026/12/05/previsao-do-tempo-hoje-para-sete-lagoas-mg-sol-com-muitas-nuvens-e-periodos-de-ceu-nublado-noite-com-pancadas-de-chuva.ghtml",
-      "source": "G1",
-      "region": "Brasil",
-      "publishedAt": "2026-12-05T04:09:07+00:00",
-      "summary": "Previsão do tempo hoje em Sete Lagoas g1 A previsão do tempo para este sábado (5) para Sete Lagoas (MG) é de sol com muitas nuvens e períodos de céu nublado. Noite com pancadas de chuva. As máximas são de 26ºC e as mínimas de 19ºC. Clique aqui para ver a previsão em todo o Brasil. Durante a manhã, sol com muitas nuvens",
-      "category": "Clima"
-    },
-    {
-      "title": "3h Presidência Aberta: PR faz balanço positivo",
-      "url": "https://www.rtp.pt/noticias/noticiario-antena1/3h-presidencia-aberta-pr-faz-balanco-positivo_a1_1783505",
-      "source": "RTP Notícias",
-      "region": "Portugal",
-      "publishedAt": "2026-12-05T03:23:01+00:00",
-      "summary": "",
+      "publishedAt": "2026-12-05T14:10:16+00:00",
+      "summary": "Um mulher morreu e pelo menos 11 pessoas ficaram feridas em um acidente envolvendo uma caminhonete na BA-148, próxima a cidade de Rio de Contas, no sudoeste da Bahia, na manhã deste sábado (5). A vítima foi identificada como a trabalhadora rural Niseane Alves de Oliveira, de 37 anos e morreu ainda no local. Os nomes do",
       "category": "Mundo"
     },
     {
-      "title": "3h. Execução de Nidal Hasan agendada para sábado",
-      "url": "https://observador.pt/programas/noticiario/as-noticias-das-3h-2515/",
+      "title": "Sogro e genro morrem em queda de estrutura de fábrica no Ceará",
+      "url": "https://g1.globo.com/ce/ceara/noticia/2026/12/05/sogro-e-genro-morrem-em-queda-de-estrutura-de-fabrica-no-ceara.ghtml",
+      "source": "G1",
+      "region": "Brasil",
+      "publishedAt": "2026-12-05T14:08:09+00:00",
+      "summary": "Trabalhador morre e outros 2 ficam feridos em desabamento de estrutura de fábrica O segundo trabalhador que ficou ferido após o desabamento de uma estrutura em uma fábrica de cosméticos no Bairro Olho D'água, na cidade do Eusébio, na Região Metropolitana de Fortaleza, não resistiu aos ferimentos e faleceu no hospital. ",
+      "category": "Saúde"
+    },
+    {
+      "title": "Acidentes deixam duas pessoas feridas em Pouso Alegre e Alfenas",
+      "url": "https://g1.globo.com/mg/sul-de-minas/noticia/2026/12/05/acidentes-fim-de-semana-sul-de-minas.ghtml",
+      "source": "G1",
+      "region": "Brasil",
+      "publishedAt": "2026-12-05T14:08:03+00:00",
+      "summary": "Dois acidentes, registrados em um intervalo de aproximadamente 30 minutos, na madrugada deste sábado (5), em Pouso Alegre e Alfenas(MG), deixaram duas pessoas feridas. 📲 Siga a página do g1 Sul de Minas no Instagram Carreta carregada com blocos de alumínio tomba no no cruzamento das rodovias BR-381 e BR-459, em Pouso A",
+      "category": "Mundo"
+    },
+    {
+      "title": "Moçambique. Parlamento aprova orçamento",
+      "url": "https://observador.pt/2026/12/05/mocambique-parlamento-aprova-orcamento-com-votos-contra-da-oposicao/",
       "source": "Observador",
       "region": "Portugal",
-      "publishedAt": "2026-12-05T03:15:23+00:00",
-      "summary": "É a primeira execução militar nos Estados Unidos desde 1961 e a primeira por fuzilamento desde 1945. Ainda, um caça F-16 norte-americano caiu perto do Estreito de Ormuz.",
+      "publishedAt": "2026-12-05T14:06:39+00:00",
+      "summary": "Hemiciclo aprovou Orçamento do Estado para 2027 na generalidade. Apenas o partido que apoia o Governo, a Frelimo, votou a favor.",
+      "category": "Política"
+    },
+    {
+      "title": "Homem morre e outras três pessoas ficam feridas após ataque a tiros na Zona Norte de SP",
+      "url": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/05/homem-morre-e-outras-tres-pessoas-ficam-feridas-apos-ataque-a-tiros-na-zona-norte-de-sp.ghtml",
+      "source": "G1",
+      "region": "Brasil",
+      "publishedAt": "2026-12-05T14:06:30+00:00",
+      "summary": "Viatura da Polícia Militar do Estado de São Paulo Divulgação/Polícia Militar Um homem de 22 anos morreu e outras três pessoas ficaram feridas após um ataque a tiros na madrugada deste sábado (5), na Vila Penteado, na Zona Norte de São Paulo. Segundo a Polícia Militar, três homens e uma mulher foram baleados por volta d",
       "category": "Mundo"
     },
     {
-      "title": "Sandy e Junior anunciam mais seis shows extras em São Paulo",
-      "url": "https://www.cnnbrasil.com.br/pop/musica/sandy-e-junior-anunciam-mais-seis-shows-extras-em-sao-paulo/",
-      "source": "CNN Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-05T03:14:40+00:00",
-      "summary": "Apresentações extras da turnê Nada É Por Acaso acontecem após o esgotamento dos ingressos para as datas iniciais",
+      "title": "Afinal, havia mais: adeptos bloqueiam saída do autocarro",
+      "url": "https://observador.pt/2026/12/05/afinal-havia-mais-adeptos-bloqueiam-saida-do-autocarro-do-manchester-united-para-jogo-em-old-trafford/",
+      "source": "Observador",
+      "region": "Portugal",
+      "publishedAt": "2026-12-05T14:03:31+00:00",
+      "summary": "Adeptos do Manchester United voltaram a pedir saída dos atuais donos do clube em Old Trafford enquanto outros bloqueavam autocarro na academia",
       "category": "Mundo"
     },
     {
-      "title": "Rio libera segunda dose da vacina contra Mpox após segunda morte",
-      "url": "https://www.cnnbrasil.com.br/nacional/sudeste/rj/rio-libera-segunda-dose-da-vacina-contra-mpox-apos-segunda-morte/",
+      "title": "Chuva causa destruição nos Açores. Prolongado aviso amarelo em São Miguel e Santa Maria",
+      "url": "https://www.rtp.pt/noticias/pais/chuva-causa-destruicao-nos-acores-prolongado-aviso-amarelo-em-sao-miguel-e-santa-maria_e1783539",
+      "source": "RTP Notícias",
+      "region": "Portugal",
+      "publishedAt": "2026-12-05T14:02:45+00:00",
+      "summary": "Dezenas de viaturas foram arrastadas e habitações inundadas no concelho de Lagoa, devido à chuva intensa que se abateu sobre a Ilha de São Miguel. Há notícia de pelo menos cinco feridos. Atualizamos aqui, ao minuto, todas as informações sobre o mau tempo na Região Autónoma dos Açores.",
+      "category": "Clima"
+    },
+    {
+      "title": "Premiê da Índia quer aumentar cadeiras femininas no parlamento; entenda",
+      "url": "https://www.cnnbrasil.com.br/internacional/premie-da-india-quer-aumentar-cadeiras-femininas-no-parlamento-entenda/",
       "source": "CNN Brasil",
       "region": "Brasil",
-      "publishedAt": "2026-12-05T03:10:03+00:00",
-      "summary": "Imunização é destinada a quem recebeu a primeira aplicação há pelo menos 28 dias na mesma unidade de saúde; Rio de Janeiro contabiliza 2.311 notificações da doença neste ano",
+      "publishedAt": "2026-12-05T14:00:12+00:00",
+      "summary": "Senado aprovou legislação apoiada por Narendra Modi que reservaria um terço do legislativo para mulheres; momento da movimentação é oportuno para primeiro-ministro",
+      "category": "Política"
+    },
+    {
+      "title": "Novos ataques violentos causam mais de 50 mortos no centro da Nigéria",
+      "url": "https://www.rtp.pt/noticias/mundo/novos-ataques-violentos-causam-mais-de-50-mortos-no-centro-da-nigeria_n1783572",
+      "source": "RTP Notícias",
+      "region": "Portugal",
+      "publishedAt": "2026-12-05T13:59:25+00:00",
+      "summary": "Mais de 50 pessoas morreram nos últimos dois dias na Nigéria, na sequência de ataques por homens armados em várias aldeias na região do país, noticiou hoje a Agência France-Presse (AFP).",
+      "category": "Mundo"
+    },
+    {
+      "title": "Chefe do MI6 alerta para riscos da IA e defende regras mundiais",
+      "url": "https://www.rtp.pt/noticias/mundo/chefe-do-mi6-alerta-para-riscos-da-ia-e-defende-regras-mundiais_n1783566",
+      "source": "RTP Notícias",
+      "region": "Portugal",
+      "publishedAt": "2026-12-05T13:56:42+00:00",
+      "summary": "A chefe dos serviços de informações externas britânicos (MI6), Blaise Metreweli, alertou hoje para o \"perigo real\" da inteligência artificial e defendeu regras comuns a nível mundial para fazer face aos riscos da tecnologia.",
       "category": "Ciência & Tech"
     },
     {
-      "title": "Discussão sobre Cristiano Ronaldo e Messi provocou morte, revela julgamento",
-      "url": "https://www.cnnbrasil.com.br/esportes/futebol/futebol-internacional/discussao-sobre-cristiano-ronaldo-e-messi-provocou-morte-revela-julgamento/",
-      "source": "CNN Brasil",
+      "title": "Ordem dos Nutricionistas propõe crédito fiscal para apoiar alimentação saudável",
+      "url": "https://www.rtp.pt/noticias/pais/ordem-dos-nutricionistas-propoe-credito-fiscal-para-apoiar-alimentacao-saudavel_n1783564",
+      "source": "RTP Notícias",
+      "region": "Portugal",
+      "publishedAt": "2026-12-05T13:56:28+00:00",
+      "summary": "A Ordem dos Nutricionistas propôs hoje ao Governo um crédito fiscal reembolsável para alimentação saudável, calculado em função do rendimento e da composição do agregado familiar, com pagamento trimestral por transferência bancária, em alternativa ao IVA Zero.",
+      "category": "Política"
+    },
+    {
+      "title": "Suspeitos de tentativa de assalto morrem em confronto com a PM em Rurópolis",
+      "url": "https://g1.globo.com/pa/santarem-regiao/noticia/2026/12/05/suspeitos-de-tentativa-de-assalto-morrem-em-confronto-com-a-pm-em-ruropolis.ghtml",
+      "source": "G1",
       "region": "Brasil",
-      "publishedAt": "2026-12-05T02:53:52+00:00",
-      "summary": "Conflito entre torcedores de Portugal e Argentina durante a Copa do Mundo de 2026 terminou em violência; caso veio à tona nesta semana, com acusação de cinco homens",
+      "publishedAt": "2026-12-05T13:51:59+00:00",
+      "summary": "Caso aconteceu na manhã desta sábado (5) em Rurópolis Redes Sociais Dois homens morreram após uma intervenção da Polícia Militar registrada no bairro Leitoso, em Rurópolis, no sudoeste do Pará. A ocorrência teve início após uma suposta tentativa de assalto na região. ✅ Siga o canal g1 Santarém e Região no WhatsApp Segu",
       "category": "Mundo"
     },
     {
-      "title": "Presidente da Federação Espanhola chama final da Copa 2030 de “inegociável”",
-      "url": "https://www.cnnbrasil.com.br/esportes/futebol/copa-do-mundo/presidente-da-federacao-espanhola-chama-final-da-copa-2030-de-inegociavel/",
-      "source": "CNN Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-05T02:41:44+00:00",
-      "summary": "Rafael Louzán defende que a decisão seja disputada na Espanha, enquanto Marrocos alimenta expectativa de receber mais jogos do Mundial",
-      "category": "Política"
-    },
-    {
-      "title": "Lula vai a jantar do Prerrogativas em meio a articulações ministeriais",
-      "url": "https://www.cnnbrasil.com.br/politica/lula-vai-a-jantar-do-prerrogativas-em-meio-a-articulacoes-ministeriais/",
-      "source": "CNN Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-05T02:35:56+00:00",
-      "summary": "Presença do presidente não era esperada; composição da equipe ministerial do próximo governo dominou as conversas nos bastidores do evento",
-      "category": "Política"
-    },
-    {
-      "title": "2h. Sporting venceu o Marítimo por 3-2",
-      "url": "https://observador.pt/programas/noticiario/as-noticias-das-2h-2488/",
+      "title": "Homem atingido a tiro por serviço de imigração dos EUA",
+      "url": "https://observador.pt/2026/12/05/homem-atingido-a-tiro-por-servico-de-imigracao-dos-eua-policia-diz-que-esta-em-estado-critico-ice-garante-que-situacao-e-estavel/",
       "source": "Observador",
       "region": "Portugal",
-      "publishedAt": "2026-12-05T02:14:28+00:00",
-      "summary": "O Sporting venceu o Marítimo por 3 bolas a duas para o campeonato num jogo marcado por reviravoltas no marcador. Ainda, um caça F-16 norte-americano caiu perto do Estreito de Ormuz.",
+      "publishedAt": "2026-12-05T13:51:59+00:00",
+      "summary": "O homem foi atingido perto de um centro comercial na cidade de San Antonio",
+      "category": "Mundo"
+    },
+    {
+      "title": "VÍDEO: motorista flagra jacaré 'passeando' pela orla da Pampulha, em BH",
+      "url": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/05/video-motorista-flagra-jacare-passeando-pela-orla-da-pampulha-em-bh.ghtml",
+      "source": "G1",
+      "region": "Brasil",
+      "publishedAt": "2026-12-05T13:51:23+00:00",
+      "summary": "Motorista flagra jacaré 'passeando' pela orla da Pampulha, em BH Um motorista flagrou um jacaré de grande porte “passeando” pela avenida Otacílio Negrão de Lima, na região da Pampulha, em Belo Horizonte. O homem, que no momento do registro trabalhava como motorista de aplicativo, decidiu parar o veículo para filmar o a",
+      "category": "Mundo"
+    },
+    {
+      "title": "Fisiculturista Gorila Albino sofre AVC e é internado em coma induzido",
+      "url": "https://www.cnnbrasil.com.br/esportes/fisiculturismo/fisiculturista-gorila-albino-sofre-avc-e-e-internado-em-coma-induzido-em-sp/",
+      "source": "CNN Brasil",
+      "region": "Brasil",
+      "publishedAt": "2026-12-05T13:50:11+00:00",
+      "summary": "Aos 28 anos, Josué Fabiano compete na categoria Wheelchair, voltada a atletas que competem em cadeira de rodas, e já conquistou o terceiro lugar no Mr. Olympia; família divulgou o estado de saúde do atleta nas redes sociais",
+      "category": "Saúde"
+    },
+    {
+      "title": "Jovem de 18 anos é morto a tiros em distribuidora em Cuiabá",
+      "url": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/05/jovem-de-18-anos-e-morto-a-tiros-em-distribuidora-em-cuiaba.ghtml",
+      "source": "G1",
+      "region": "Brasil",
+      "publishedAt": "2026-12-05T13:49:55+00:00",
+      "summary": "A vítima foi identificada como Geovany Kayke Ramos Rondon, de 18 anos Um jovem identificado como Geovany Kayke Ramos Rondon, de 18 anos, foi morto a tiros em uma distribuidora no bairro Três Barras, em Cuiabá, nesta sexta-feira (4). Segundo a Polícia Civil, o crime ocorreu por volta das 17h30, em um estabelecimento loc",
+      "category": "Mundo"
+    },
+    {
+      "title": "Porto é Património da Humanidade há 30 anos",
+      "url": "https://www.rtp.pt/noticias/cultura/porto-e-patrimonio-da-humanidade-ha-30-anos_v1783576",
+      "source": "RTP Notícias",
+      "region": "Portugal",
+      "publishedAt": "2026-12-05T13:46:47+00:00",
+      "summary": "O reconhecimento mundial trouxe uma nova cidade e milhões de turistas.<br />",
+      "category": "Mundo"
+    },
+    {
+      "title": "Centralização de direitos televisivos. Benfica admite recorrer à justiça",
+      "url": "https://www.rtp.pt/noticias/desporto/centralizacao-de-direitos-televisivos-benfica-admite-recorrer-a-justica_v1783574",
+      "source": "RTP Notícias",
+      "region": "Portugal",
+      "publishedAt": "2026-12-05T13:43:48+00:00",
+      "summary": "O Benfica admite ir para tribunal contra o processo de centralização dos direitos televisivos.",
+      "category": "Mundo"
+    },
+    {
+      "title": "Aviões de Zé Felipe e Virginia se chocam em hangar em Goiânia; entenda",
+      "url": "https://www.cnnbrasil.com.br/pop/celebridades/avioes-de-ze-felipe-e-virginia-se-chocam-em-hangar-em-goiania-entenda/",
+      "source": "CNN Brasil",
+      "region": "Brasil",
+      "publishedAt": "2026-12-05T13:43:34+00:00",
+      "summary": "Cantor contou nas redes sociais que acidente envolveu mais aeronaves que estavam estacionadas no local; influenciadora disse que momento envolveu confusão",
+      "category": "Cultura"
+    },
+    {
+      "title": "Derrota em Alvalade derruba Van der Gaag",
+      "url": "https://www.rtp.pt/noticias/desporto/derrota-em-alvalade-derruba-van-der-gaag_v1783573",
+      "source": "RTP Notícias",
+      "region": "Portugal",
+      "publishedAt": "2026-12-05T13:40:48+00:00",
+      "summary": "A derrota de Alvalade provocou a saída do treinador do Marítimo.",
+      "category": "Mundo"
+    },
+    {
+      "title": "Dia do Voluntariado. O exemplo da Cruz Vermelha Portuguesa",
+      "url": "https://www.rtp.pt/noticias/pais/dia-do-voluntariado-o-exemplo-da-cruz-vermelha-portuguesa_v1783570",
+      "source": "RTP Notícias",
+      "region": "Portugal",
+      "publishedAt": "2026-12-05T13:37:47+00:00",
+      "summary": "A Cruz Vermelha Portuguesa tem mais de cinco mil voluntários em todo o país, que todos os dias ajudam uma população frágil e carenciada.",
+      "category": "Mundo"
+    },
+    {
+      "title": "Nunes afasta gestores ligados à decoração de Natal em SP após inquérito",
+      "url": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/nunes-afasta-gestores-ligados-a-decoracao-de-natal-em-sp-apos-inquerito/",
+      "source": "CNN Brasil",
+      "region": "Brasil",
+      "publishedAt": "2026-12-05T13:37:08+00:00",
+      "summary": "Profissionais eram ligados às secretarias de Turismo e Cultura e foram substituídos por auditores municipais de Controle Interno da CGM; MPSP investiga gastos",
       "category": "Esportes"
     },
     {
-      "title": "Trump pressiona Fed por corte de juros após dados fracos do payroll",
-      "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/trump-cobra-que-fed-reduza-juros-apos-payroll-e-anuncia-investimento-maior-da-tsmc-nos-eua/",
-      "source": "CNN Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-05T02:13:05+00:00",
-      "summary": "Presidente norte-americano cita dados fracos do mercado de trabalho e defende juros menores para impulsionar o crescimento econômico do país",
-      "category": "Política"
+      "title": "Últimas da Ucrânia",
+      "url": "https://www.rtp.pt/noticias/mundo/ultimas-da-ucrania_v1783569",
+      "source": "RTP Notícias",
+      "region": "Portugal",
+      "publishedAt": "2026-12-05T13:33:48+00:00",
+      "summary": "",
+      "category": "Mundo"
     },
     {
-      "title": "Com participação de Lula, Janones é homenageado em jantar do Prerrogativas",
-      "url": "https://www.cnnbrasil.com.br/politica/com-participacao-de-lula-janones-e-homenageado-em-jantar-do-prerrogativas/",
-      "source": "CNN Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-05T01:55:42+00:00",
-      "summary": "Evento em São Paulo reuniu aliados políticos do presidente; deputado reeleito por MG foi homenageado por atuação na campanha digital nas eleições",
-      "category": "Política"
+      "title": "ICE protagoniza novo episódio de violência nos EUA",
+      "url": "https://www.rtp.pt/noticias/mundo/ice-protagoniza-novo-episodio-de-violencia-nos-eua_v1783568",
+      "source": "RTP Notícias",
+      "region": "Portugal",
+      "publishedAt": "2026-12-05T13:32:47+00:00",
+      "summary": "Um homem ficou ferido com gravidade depois de ter sido baleado por um agente da polícia de imigração no Texas.",
+      "category": "Mundo"
     },
     {
-      "title": "Huang disse “não me recordo” mais de 130 vezes em depoimento, afirma comitê",
-      "url": "https://www.cnnbrasil.com.br/internacional/huang-disse-nao-me-recordo-mais-de-130-vezes-em-depoimento-afirma-comite/",
+      "title": "Carneiro antevê o Natal mais caro de sempre",
+      "url": "https://www.rtp.pt/noticias/politica/carneiro-anteve-o-natal-mais-caro-de-sempre_v1783565",
+      "source": "RTP Notícias",
+      "region": "Portugal",
+      "publishedAt": "2026-12-05T13:29:47+00:00",
+      "summary": "O secretário-geral do PS lembra que as famílias portuguesas vão ter o Natal mais caro de sempre, por causa do aumento superior a dez por cento nos bens alimentares essenciais.",
+      "category": "Mundo"
+    },
+    {
+      "title": "Torcida do Manchester United protesta e impede ônibus do time de ir a jogo",
+      "url": "https://www.cnnbrasil.com.br/esportes/futebol/futebol-internacional/futebol-ingles/torcida-do-manchester-united-protesta-e-impede-onibus-do-time-de-ir-a-jogo/",
       "source": "CNN Brasil",
       "region": "Brasil",
-      "publishedAt": "2026-12-05T01:55:16+00:00",
-      "summary": "CEO da Nvidia também afirmou \"não sei\" cerca de 122 vezes; reuniões acontecem após o executivo se relacionar com uma mulher acusada por autoridades americanas de ter ligação com a inteligência chinesa",
+      "publishedAt": "2026-12-05T13:25:10+00:00",
+      "summary": "Fãs dos Diabos Vermelhos criticam gestores do clube e pedem melhoras na equipe, vice-lanterna da Premier League",
       "category": "Esportes"
     },
     {
-      "title": "Cientistas defendem a revisão dos critérios que orientam as políticas públicas de alimentação",
-      "url": "https://www.cnnbrasil.com.br/ciencia/cientistas-defendem-a-revisao-dos-criterios-que-orientam-as-politicas-publicas-de-alimentacao/",
+      "title": "TV Brasil transmite ao vivo 31ª edição do Trem do Samba neste sábado",
+      "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/tv-brasil-transmite-ao-vivo-31a-edicao-do-trem-do-samba-neste-sabado",
+      "source": "Agência Brasil",
+      "region": "Brasil",
+      "publishedAt": "2026-12-05T13:24:00+00:00",
+      "summary": "Para celebrar o Dia Nacional do Samba, comemorado em 2 de dezembro, a TV Brasil acompanha ao vivo neste sábado (5), a partir das 18h, as principais atrações do Trem do Samba. O tradicional evento da agenda cultural carioca chega à 31ª edição. Apresentada por Bia Aparecida, a programação temática traz flashes já às 18h,",
+      "category": "Cultura"
+    },
+    {
+      "title": "Banco Mundial prevê US$ 100 bi em financiamento para países mais pobres",
+      "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/banco-mundial-preve-us-100-bi-em-financiamento-para-paises-mais-pobres/",
       "source": "CNN Brasil",
       "region": "Brasil",
-      "publishedAt": "2026-12-05T01:47:26+00:00",
-      "summary": "Declaração de Roma pede inclusão de químicos e toxicologistas em grupos de saúde pública para monitorar o impacto das diretrizes",
+      "publishedAt": "2026-12-05T13:22:23+00:00",
+      "summary": "Financiamentos ao desenvolvimento tem sofrido pressão crescente, à medida que os países doadores priorizam os gastos com defesa enquanto lidam com o aumento do endividamento interno",
+      "category": "Mundo"
+    },
+    {
+      "title": "13h IPMA prolonga aviso amarelo em São Miguel e Santa Maria",
+      "url": "https://www.rtp.pt/noticias/noticiario-antena1/13h-ipma-prolonga-aviso-amarelo-em-sao-miguel-e-santa-maria_a1_1783563",
+      "source": "RTP Notícias",
+      "region": "Portugal",
+      "publishedAt": "2026-12-05T13:19:03+00:00",
+      "summary": "",
+      "category": "Mundo"
+    },
+    {
+      "title": "Governo propõe alterações na LDO para adequar orçamento ao Plano Moretti",
+      "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/governo-propoe-alteracoes-na-ldo-para-adequar-orcamento-ao-plano-moretti/",
+      "source": "CNN Brasil",
+      "region": "Brasil",
+      "publishedAt": "2026-12-05T13:18:35+00:00",
+      "summary": "Proposta inclui mecanismos para viabilizar implementação do Pix MEI e do Pé-de-Meia Universitário no ano que vem; primeira rodada do ajuste fiscal tem potencial de melhorar resultado primário em até R$ 50 bi",
+      "category": "Política"
+    },
+    {
+      "title": "Entenda como será a execução por fuzilamento do autor de massacre nos EUA",
+      "url": "https://www.cnnbrasil.com.br/internacional/entenda-como-sera-a-execucao-por-fuzilamento-do-autor-de-massacre-nos-eua/",
+      "source": "CNN Brasil",
+      "region": "Brasil",
+      "publishedAt": "2026-12-05T13:17:29+00:00",
+      "summary": "Será a primeira vez que o Exército executa um soldado em 65 anos; Nidal Hasan também será o primeiro ex-militar a ser submetido à pena de morte pelo método desde a Segunda Guerra Mundial",
+      "category": "Mundo"
+    },
+    {
+      "title": "As notícias das 13h",
+      "url": "https://observador.pt/programas/noticiario/as-noticias-das-13h-2525/",
+      "source": "Observador",
+      "region": "Portugal",
+      "publishedAt": "2026-12-05T13:13:17+00:00",
+      "summary": "As notícias na Rádio Observador. Aconteça o que acontecer.",
+      "category": "Mundo"
+    },
+    {
+      "title": "Operação no Rio mira lavagem de dinheiro pelo Comando Vermelho",
+      "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/operacao-no-rio-mira-lavagem-de-dinheiro-pelo-comando-vermelho",
+      "source": "Agência Brasil",
+      "region": "Brasil",
+      "publishedAt": "2026-12-05T13:12:00+00:00",
+      "summary": "Policiais da Delegacia de Combate às Organizações Criminosas e à Lavagem de Dinheiro (DCOC-LD) realizaram, nesta sexta-feira (4), a Operação Véu de Ouro, contra uma organização criminosa investigada por lavar dinheiro do tráfico de drogas. As equipes cumpriram mandados de busca e apreensão contra 25 alvos, entre pessoa",
+      "category": "Mundo"
+    },
+    {
+      "title": "João Fonseca x Roger Federer: saiba tudo sobre o duelo inédito no Brasil",
+      "url": "https://www.cnnbrasil.com.br/esportes/tenis/joao-fonseca-x-federer-saiba-tudo-sobre-o-duelo-inedito-no-brasil/",
+      "source": "CNN Brasil",
+      "region": "Brasil",
+      "publishedAt": "2026-12-05T13:03:28+00:00",
+      "summary": "Dono de 20 títulos de Grand Slam, suíço dividirá a quadra com João Fonseca neste sábado (5), no ginásio do Pacaembu",
+      "category": "Mundo"
+    },
+    {
+      "title": "Análise: Perda de apoio externo e crise fragilizam imagem global de Milei",
+      "url": "https://www.cnnbrasil.com.br/internacional/perda-de-apoio-externo-e-crise-economica-fragilizam-imagem-global-de-milei/",
+      "source": "CNN Brasil",
+      "region": "Brasil",
+      "publishedAt": "2026-12-05T13:00:33+00:00",
+      "summary": "Desgaste do modelo de governo transformam presidente argentino em risco político para parceiros",
+      "category": "Política"
+    },
+    {
+      "title": "Quem ajuda com o financiamento? O papel do correspondente bancário",
+      "url": "https://www.cnnbrasil.com.br/economia/money/negocios/quem-ajuda-com-o-financiamento-o-papel-do-correspondente-bancario/",
+      "source": "CNN Brasil",
+      "region": "Brasil",
+      "publishedAt": "2026-12-05T13:00:30+00:00",
+      "summary": "Entenda como funciona o suporte na contratação do crédito imobiliário, quais documentos o comprador precisa reunir e como a construtora pode acompanhar cada etapa até a assinatura do contrato",
+      "category": "Mundo"
+    },
+    {
+      "title": "Por que o sabão em pó deixa resíduos na roupa e como evitar?",
+      "url": "https://www.cnnbrasil.com.br/comportamento/por-que-o-sabao-em-po-deixa-residuos-na-roupa-e-como-evitar/",
+      "source": "CNN Brasil",
+      "region": "Brasil",
+      "publishedAt": "2026-12-05T13:00:27+00:00",
+      "summary": "Da dose ao enxágue: o que conferir antes de lavar de novo a peça de novo e como tratar a roupa que já saiu marcada",
+      "category": "Mundo"
+    },
+    {
+      "title": "Berço da futura Transoceânica, Ilhéus já sente impactos do projeto",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/berco-da-futura-transoceanica-ilheus-ja-sente-impactos-do-projeto",
+      "source": "Agência Brasil",
+      "region": "Brasil",
+      "publishedAt": "2026-12-05T12:57:00+00:00",
+      "summary": "Terra do cacau e do chocolate, o município de Ilhéus (BA) deve se tornar também ponto de referência para as rotas de exportação e importação no Brasil. É lá que terá início a Transoceânica, ferrovia que irá atravessar o Brasil até chegar ao porto peruano de Chancay – unindo o Atlântico e o Pacífico. Ao todo, o projeto ",
+      "category": "Mundo"
+    },
+    {
+      "title": "Homem fica em prisão preventiva após ameaçar namorada e GNR",
+      "url": "https://observador.pt/2026/12/05/homem-fica-em-prisao-preventiva-apos-ameacar-namorada-e-gnr-em-nisa/",
+      "source": "Observador",
+      "region": "Portugal",
+      "publishedAt": "2026-12-05T12:54:58+00:00",
+      "summary": "Homem de 39 anos foi detido em Nisa e ficou em prisão preventiva após ameaçar de morte a namorada e militares da GNR.",
+      "category": "Mundo"
+    },
+    {
+      "title": "Daniel Tércio vence prémio literário Baptista-Bastos",
+      "url": "https://observador.pt/2026/12/05/escritor-daniel-tercio-vence-premio-literario-armando-baptista-bastos-2026/",
+      "source": "Observador",
+      "region": "Portugal",
+      "publishedAt": "2026-12-05T12:49:37+00:00",
+      "summary": "Escritor Daniel Tércio venceu por unanimidade o prémio literário Armando Baptista-Bastos, com a obra \"Cravos pisados na berma da estrada\".",
+      "category": "Mundo"
+    },
+    {
+      "title": "Suécia testa alerta por telemóvel para situações de crise",
+      "url": "https://observador.pt/2026/12/05/suecia-testa-alerta-por-telemovel-para-situacoes-de-crise/",
+      "source": "Observador",
+      "region": "Portugal",
+      "publishedAt": "2026-12-05T12:35:03+00:00",
+      "summary": "País testa na próxima segunda um novo sistema de aviso à população através de telemóvel. Todos os smartphones deverão emitir um agudo sinal sonoro e vibração, acompanhados de uma mensagem de texto.",
+      "category": "Mundo"
+    },
+    {
+      "title": "Parque Nacional da Tijuca planta espécies nativas no Dia do Voluntário",
+      "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/parque-nacional-da-tijuca-planta-especies-nativas-no-dia-do-voluntario",
+      "source": "Agência Brasil",
+      "region": "Brasil",
+      "publishedAt": "2026-12-05T12:34:00+00:00",
+      "summary": "O Parque Nacional da Tijuca celebra neste sábado (5), o Dia Internacional do Voluntário com uma marca inédita: mais de 7 mil mudas plantadas de 60 espécies nativas da Mata Atlântica, em 2026, por meio do programa de voluntariado do Instituto, o mais antigo dentre as Unidades de Conservação federais do Brasil. Para marc",
+      "category": "Mundo"
+    },
+    {
+      "title": "Do Peru à Bahia, ferrovia Transoceânica poderá fortalecer exportações",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/do-peru-bahia-ferrovia-transoceanica-podera-fortalecer-exportacoes",
+      "source": "Agência Brasil",
+      "region": "Brasil",
+      "publishedAt": "2026-12-05T12:32:00+00:00",
+      "summary": "O projeto de interligar o Brasil por meio de ferrovias é antigo. Em 1854, Irineu Evangelista de Souza, o Visconde de Mauá, construiu a primeira estrada de ferro do país, que ligava a Baía de Guanabara à Raiz da Serra, no Rio de Janeiro. Com o passar do tempo, as ferrovias perderam espaço para as rodovias. Mas agora, no",
       "category": "Ciência & Tech"
     },
     {
-      "title": "Cuba mobiliza caça após avião lançar panfletos sobre Havana; veja vídeo",
-      "url": "https://www.cnnbrasil.com.br/internacional/cuba-mobiliza-caca-apos-aviao-lancar-panfletos-sobre-havana-veja-video/",
-      "source": "CNN Brasil",
+      "title": "Centralização direitos de TV. \"É uma discussão do passado\"",
+      "url": "https://observador.pt/programas/explicador/centralizacao-direitos-de-tv-e-uma-discussao-do-passado/",
+      "source": "Observador",
+      "region": "Portugal",
+      "publishedAt": "2026-12-05T12:29:04+00:00",
+      "summary": "Daniel Sá, diretor do IPAM, e os comentadores Bruno Batista e Nuno Encarnação debatem a centralização dos diretos de TV do futebol nacional, divididos entre a competitividade e a perda de receitas",
+      "category": "Esportes"
+    },
+    {
+      "title": "Nevoeiro e lamaçal nas ilhas põem Benfica e Porto à prova?",
+      "url": "https://observador.pt/programas/e-o-campeao-e/nevoeiro-e-lamacal-nas-ilhas-poem-benfica-e-porto-a-prova/",
+      "source": "Observador",
+      "region": "Portugal",
+      "publishedAt": "2026-12-05T12:14:56+00:00",
+      "summary": "Entre nevoeiro na Choupana e lama nos Açores, Benfica e Porto enfrentam jogos difíceis. Ainda, noite complicada do Sporting e a hipótese de Cristianinho e CR7 jogarem juntos que só \"depende do miúdo\".",
+      "category": "Esportes"
+    },
+    {
+      "title": "12h. Mau tempo. Dez desalojados e cinco feridos em S. Miguel",
+      "url": "https://observador.pt/programas/noticiario/as-noticias-das-12h-2517/",
+      "source": "Observador",
+      "region": "Portugal",
+      "publishedAt": "2026-12-05T12:13:58+00:00",
+      "summary": "A forte precipitação que caiu durante a madrugada provocou enxurradas e inundações em vários pontos da ilha. Ainda nesta edição, quatro mortos depois de ataques russos na Ucrânia em Kiev e Kaniv.",
+      "category": "Clima"
+    },
+    {
+      "title": "Operações na Baixada Santista deixaram trauma duradouro, diz estudo",
+      "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/operacoes-na-baixada-santista-deixaram-trauma-duradouro-diz-estudo",
+      "source": "Agência Brasil",
       "region": "Brasil",
-      "publishedAt": "2026-12-05T01:41:36+00:00",
-      "summary": "Episódio provocou indignação de autoridades cubanas, que denunciaram “clara provocação contrarrevolucionária”; vídeo publicado nas redes sociais registra voo",
+      "publishedAt": "2026-12-05T11:43:00+00:00",
+      "summary": "Moradores e trabalhadores dos serviços essenciais de comunidades da Baixada Santista (SP) ainda são afetados pelas operações policiais Escudo e Verão, realizadas entre 2023 e 2025 . A conclusão é feita a partir do relatório Impactos das Operações Escudo e Verão na Baixada Santista, de autoria do Grupo de Estudos dos No",
       "category": "Mundo"
     },
     {
-      "title": "00h. F-16 norte-americano caiu perto do Estreito de Ormuz",
-      "url": "https://observador.pt/programas/noticiario/00h-f-16-norte-americano-caiu-perto-do-estreito-de-ormuz/",
-      "source": "Observador",
-      "region": "Portugal",
-      "publishedAt": "2026-12-05T01:30:16+00:00",
-      "summary": "O Pentágono suspeita do Irão. É o que avança o Wall Street Journal, que diz ainda que o piloto foi resgatado. Ainda, Sporting vence Marítimo com reviravolta e reduzido a 10.",
-      "category": "Mundo"
-    },
-    {
-      "title": "Atlético-MG vence Palmeiras nos pênaltis e conquista Copa do Brasil Sub-20",
-      "url": "https://www.cnnbrasil.com.br/esportes/futebol/copa-do-brasil/atletico-mg-vence-palmeiras-nos-penaltis-e-conquista-copa-do-brasil-sub-20/",
-      "source": "CNN Brasil",
+      "title": "TV Brasil transmite Internacional x Vasco pela Copinha F Petrobras",
+      "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/tv-brasil-transmite-internacional-x-vasco-pela-copinha-f-petrobras",
+      "source": "Agência Brasil",
       "region": "Brasil",
-      "publishedAt": "2026-12-05T01:25:12+00:00",
-      "summary": "Galo abriu o placar, viu o Verdão virar, mas buscou empate heroico nos acréscimos para levar a decisão às penalidades",
-      "category": "Mundo"
+      "publishedAt": "2026-12-05T11:03:00+00:00",
+      "summary": "Internacional e Vasco se enfrentam neste sábado (5) pelas quartas de final da Copa São Paulo de Futebol Júnior Feminino, a Copinha F Petrobras, e a TV Brasil exibe todos os detalhes da partida ao vivo. As equipes disputam o confronto eliminatório na Ibrachina Arena, em São Paulo. A emissora inicia a transmissão às 14h4",
+      "category": "Esportes"
     },
     {
-      "title": "Empresário é preso na Bahia suspeito de agredir influenciadora",
-      "url": "https://www.cnnbrasil.com.br/nacional/nordeste/ba/empresario-e-preso-na-bahia-suspeito-de-agredir-influenciadora/",
-      "source": "CNN Brasil",
+      "title": "Governo amplia ações contra queimadas na Região Norte",
+      "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/governo-amplia-acoes-contra-queimadas-na-regiao-norte",
+      "source": "Agência Brasil",
       "region": "Brasil",
-      "publishedAt": "2026-12-05T01:19:31+00:00",
-      "summary": "Mandado de busca cumprido pela polícia na residência do suspeito resultou na apreensão de cofres e munição",
-      "category": "Mundo"
-    },
-    {
-      "title": "1h Sporting dá a volta ao resultado e vence o Marítimo",
-      "url": "https://www.rtp.pt/noticias/noticiario-antena1/1h-sporting-da-a-volta-ao-resultado-e-vence-o-maritimo_a1_1783501",
-      "source": "RTP Notícias",
-      "region": "Portugal",
-      "publishedAt": "2026-12-05T01:18:02+00:00",
-      "summary": "",
-      "category": "Mundo"
-    },
-    {
-      "title": "1h. Irão. Trump diz que guerra vai terminar até 2029",
-      "url": "https://observador.pt/programas/noticiario/as-noticias-da-1h-2465/",
-      "source": "Observador",
-      "region": "Portugal",
-      "publishedAt": "2026-12-05T01:16:36+00:00",
-      "summary": "O presidente norte-americano continua a defender que os Estados Unidos ganharam a guerra, do ponto de vista militar. Ainda, o Sporting venceu o Marítimo por 3 bolas a duas para o campeonato.",
+      "publishedAt": "2026-12-05T00:33:00+00:00",
+      "summary": "Em meio às queimadas que atingem a Região Norte, o governo federal anunciou uma série de medidas para reforçar o combate aos incêndios florestais e ampliar a assistência às populações afetadas. As ações envolvem investimentos na saúde, contratação de brigadistas, envio de aeronaves, apoio às comunidades indígenas e ope",
       "category": "Política"
-    },
-    {
-      "title": "Tudo o que se sabe sobre a execução de Nidal Hasan",
-      "url": "https://observador.pt/especiais/primeiro-fuzilamento-no-exercito-dos-eua-em-mais-de-80-anos-deve-acontecer-este-sabado-tudo-o-que-se-sabe-sobre-a-execucao-de-nidal-hasan/",
-      "source": "Observador",
-      "region": "Portugal",
-      "publishedAt": "2026-12-05T00:54:18+00:00",
-      "summary": "Hasan está desde 2013 no corredor da morte da prisão militar de Fort Leavenworth. Deve ser executado este sábado, às 13h00 (19h00 em Lisboa), no Texas",
-      "category": "Mundo"
-    },
-    {
-      "title": "0h PR não responde se foi informado sobre recusa do governo em aplicar o IVA zero no cabaz alimentar",
-      "url": "https://www.rtp.pt/noticias/noticiario-antena1/0h-pr-nao-responde-se-foi-informado-sobre-recusa-do-governo-em-aplicar-o-iva-zero-no-cabaz-alimentar_a1_1783498",
-      "source": "RTP Notícias",
-      "region": "Portugal",
-      "publishedAt": "2026-12-05T00:32:02+00:00",
-      "summary": "",
-      "category": "Política"
-    },
-    {
-      "title": "Seguro podia imitar Soares, mas preferiu ser bem-comportado",
-      "url": "https://observador.pt/opiniao/seguro-podia-imitar-soares-mas-preferiu-ser-bem-comportado/",
-      "source": "Observador",
-      "region": "Portugal",
-      "publishedAt": "2026-12-05T00:25:33+00:00",
-      "summary": "Na Presidência Aberta, António José Seguro foi involuntariamente arrastado pela CP para uma farsa por causa de um comboio de faz de conta. Ao decidir não fazer uma cena, diminuiu-se.",
-      "category": "Mundo"
-    },
-    {
-      "title": "Os homens que tentaram matar John Wayne",
-      "url": "https://observador.pt/opiniao/os-homens-que-tentaram-matar-john-wayne/",
-      "source": "Observador",
-      "region": "Portugal",
-      "publishedAt": "2026-12-05T00:24:52+00:00",
-      "summary": "Em 2026, não há conversa possível. Não há cortesia, reverência ou a sombra de uma dúvida. Há berros, cegueira e um combate à América e ao Ocidente que exibe os dentes sem pudor.",
-      "category": "Mundo"
-    },
-    {
-      "title": "Requiem por J. C. Ary dos Santos",
-      "url": "https://observador.pt/opiniao/requiem-por-j-c-ary-dos-santos/",
-      "source": "Observador",
-      "region": "Portugal",
-      "publishedAt": "2026-12-05T00:21:48+00:00",
-      "summary": "A propósito do 90º aniversário do nascimento do poeta e letrista de canções.",
-      "category": "Mundo"
-    },
-    {
-      "title": "O Mistério da Educação (XXVIII)",
-      "url": "https://observador.pt/opiniao/o-misterio-da-educacao-xxviii/",
-      "source": "Observador",
-      "region": "Portugal",
-      "publishedAt": "2026-12-05T00:20:13+00:00",
-      "summary": "É motivo comum de alarme saber como se arranjarão professores e como se protegerá a espécie, na medida em que requer professores para suprir a falta de professores.",
-      "category": "Mundo"
-    },
-    {
-      "title": "Reforma do Estado ou não precisamos de governos e oposições",
-      "url": "https://observador.pt/opiniao/reforma-do-estado-ou-nao-precisamos-de-governos-e-oposicoes/",
-      "source": "Observador",
-      "region": "Portugal",
-      "publishedAt": "2026-12-05T00:15:20+00:00",
-      "summary": "A burocracia é transversal a uma classe política viciada na prática da violência mental sobre os cidadãos. Resta-lhe elevar a reforma do Estado a matéria de direitos humanos do âmbito da saúde mental.",
-      "category": "Política"
-    },
-    {
-      "title": "O duplo voo da beleza",
-      "url": "https://observador.pt/opiniao/o-duplo-voo-da-beleza/",
-      "source": "Observador",
-      "region": "Portugal",
-      "publishedAt": "2026-12-05T00:11:49+00:00",
-      "summary": "António 1942-1973",
-      "category": "Mundo"
     },
     {
       "title": "Vigilante é morto por PM após ser rendido por homem armado em SP",
@@ -362,165 +515,12 @@
       "category": "Economia"
     },
     {
-      "title": "23h Mais de um quinto das casas municipais precisam de obras",
-      "url": "https://www.rtp.pt/noticias/noticiario-antena1/23h-mais-de-um-quinto-das-casas-municipais-precisam-de-obras_a1_1783495",
-      "source": "RTP Notícias",
-      "region": "Portugal",
-      "publishedAt": "2026-12-04T23:54:02+00:00",
-      "summary": "",
-      "category": "Mundo"
-    },
-    {
       "title": "Lula e Orsi se encontram no Uruguai; nova ponte deve sair do papel",
       "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-e-orsi-se-encontram-no-uruguai-nova-ponte-deve-sair-do-papel",
       "source": "Agência Brasil",
       "region": "Brasil",
       "publishedAt": "2026-12-04T23:51:00+00:00",
       "summary": "O presidente Luiz Inácio Lula da Silva se encontrou, nesta sexta-feira (4), com o presidente do Uruguai, Yamandú Orsi. O encontro bilateral entre os chefes de Estado foi no Uruguai, onde ocorria a 69ª Cúpula do Mercosul. Lula reforçou o compromisso do Brasil em construir uma nova ponte sobre o Rio Jaguarão, ligando o R",
-      "category": "Política"
-    },
-    {
-      "title": "MP aciona Acadêmicos de Niterói por discriminação religiosa em desfile",
-      "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/mp-aciona-academicos-de-niteroi-por-discriminacao-religiosa-em-desfile",
-      "source": "Agência Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-04T23:30:00+00:00",
-      "summary": "O Ministério Público do Estado do Rio de Janeiro (MPRJ) ajuizou ação civil pública contra o Grêmio Recreativo Escola de Samba Acadêmicos de Niterói pela suposta prática de discriminação religiosa contra evangélicos em uma das alas da escola durante o desfile realizado na Marquês de Sapucaí, em 15 de fevereiro de 2026. ",
-      "category": "Mundo"
-    },
-    {
-      "title": "TSE aprova contas da campanha eleitoral da chapa de Lula e Alckmin",
-      "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/tse-aprova-contas-da-campanha-eleitoral-da-chapa-de-lula-e-alckmin",
-      "source": "Agência Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-04T23:06:00+00:00",
-      "summary": "O plenário do Tribunal Superior Eleitoral (TSE) aprovou as contas da campanha de reeleição do presidente Luiz Inácio Lula da Silva. A aprovação se deu sem ressalvas. O julgamento ocorreu em ambiente virtual e o voto do relator, ministro Dias Toffoli, foi seguido pelos ministros Sebastião Reis Júnior, Estela Aranha, Flo",
-      "category": "Política"
-    },
-    {
-      "title": "Wall Street fecha em baixa arrastada pelas tecnológicas",
-      "url": "https://www.rtp.pt/noticias/economia/wall-street-fecha-em-baixa-arrastada-pelas-tecnologicas_n1783492",
-      "source": "RTP Notícias",
-      "region": "Portugal",
-      "publishedAt": "2026-12-04T22:56:35+00:00",
-      "summary": "A bolsa nova-iorquina encerrou hoje em baixa, arrastada pelo setor tecnológico, cujas dificuldades acumulam-se, entre o escândalo Nvidia e as inquietações renovadas sobre a rentabilidade da inteligência artificial (IA).",
-      "category": "Economia"
-    },
-    {
-      "title": "Após proibição das bets, 97% dos apostadores pararam ou reduziram jogo",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/apos-proibicao-das-bets-97-dos-apostadores-pararam-ou-reduziram-jogo",
-      "source": "Agência Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-04T22:56:00+00:00",
-      "summary": "A Pesquisa Nacional sobre Apostas On-line no Brasil, feita pela Federação Brasileira das Redes Associativistas e Independentes de Farmácias (Febrafar), mostra que 97% dos apostadores brasileiros pararam de jogar ou diminuíram após a proibição das bets no país. O levantamento nacional foi realizado no período de 20 de o",
-      "category": "Ciência & Tech"
-    },
-    {
-      "title": "Dólar fecha acima de R$ 5,70 e sobe 3,5% na semana",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-fecha-acima-de-r-570-e-sobe-35-na-semana",
-      "source": "Agência Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-04T22:43:00+00:00",
-      "summary": "O mercado financeiro brasileiro encerrou esta sexta-feira (4) com dólar acima de R$ 5,70 e bolsa em queda pelo quarto pregão consecutivo. A moeda estadunidense avançou cerca de 0,5% no dia e acumulou valorização de 3,5% na semana. O Ibovespa recuou 0,25%, fechando próximo dos 170,3 mil pontos. Notícias relacionadas: Dó",
-      "category": "Economia"
-    },
-    {
-      "title": "Rio de Janeiro registra segunda morte por mpox",
-      "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/rio-de-janeiro-registra-segunda-morte-por-mpox",
-      "source": "Agência Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-04T22:27:00+00:00",
-      "summary": "A Secretaria Estadual de Saúde do Rio de Janeiro (SES-RJ) confirmou nesta sexta-feira (4) um segundo óbito pelo vírus mpox no estado. É também a segunda morte registrada pela doença no país em 2026. Segundo a secretaria, a segunda vítima era um homem, na faixa etária de 20 a 39 anos. Ele estava internado em estado grav",
-      "category": "Saúde"
-    },
-    {
-      "title": "Criança de três anos morre após disparos israelitas em Gaza",
-      "url": "https://www.rtp.pt/noticias/guerra-no-medio-oriente/crianca-de-tres-anos-morre-apos-disparos-israelitas-em-gaza_n1783478",
-      "source": "RTP Notícias",
-      "region": "Portugal",
-      "publishedAt": "2026-12-04T22:26:38+00:00",
-      "summary": "Uma criança palestiniana de três anos morreu hoje após ser atingida por disparos do Exército israelita, que abriu fogo perto de uma escola da localidade de Deir al-Balah, no centro da Faixa de Gaza.",
-      "category": "Mundo"
-    },
-    {
-      "title": "Benfica afasta lituanos do Kaunas e garante 'quartos' da 'Champions' de futsal",
-      "url": "https://www.rtp.pt/noticias/benfica/benfica-afasta-lituanos-do-kaunas-e-garante-quartos-da-champions-de-futsal_d1783479",
-      "source": "RTP Notícias",
-      "region": "Portugal",
-      "publishedAt": "2026-12-04T22:09:36+00:00",
-      "summary": "O Benfica assegurou hoje a passagem aos quartos de final da Liga dos Campeões de futsal, após golear os lituanos do Zalgiris Kaunas por 6-1, na segunda mão dos 'oitavos' da prova, realizado no pavilhão da Luz.",
-      "category": "Esportes"
-    },
-    {
-      "title": "Brasil e Bolívia querem abrir rotas para escoamento de produção",
-      "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/brasil-e-bolivia-querem-abrir-rotas-para-escoamento-de-producao",
-      "source": "Agência Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-04T22:05:00+00:00",
-      "summary": "O presidente Luiz Inácio Lula da Silva se reuniu, nesta sexta-feira (4), com o presidente da Bolívia, Rodrigo Paz. Lula e Paz se encontraram no Uruguai, onde participaram da 69ª Cúpula do Mercosul . O Brasil está interessado no acesso ao Oceano Pacífico por um corredor amazônico no norte da Bolívia, importante sobretud",
-      "category": "Política"
-    },
-    {
-      "title": "B3 e Fazenda iniciam estudos para mercado regulado de carbono",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/b3-e-fazenda-iniciam-estudos-para-mercado-regulado-de-carbono",
-      "source": "Agência Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-04T21:49:00+00:00",
-      "summary": "A B3 e o Ministério da Fazenda iniciaram estudos técnicos para estruturar o mercado regulado de carbono no Brasil. A parceria foi formalizada nesta sexta-feira (4), em São Paulo, por meio de um Acordo de Cooperação Técnica entre a bolsa brasileira e a Secretaria Extraordinária do Mercado de Carbono (SEMC). Com duração ",
-      "category": "Economia"
-    },
-    {
-      "title": "Prova dos Factos. A história dos gémeos que estudaram engenharia e vivem numa tenda em Lisboa",
-      "url": "https://www.rtp.pt/noticias/pais/prova-dos-factos-a-historia-dos-gemeos-que-estudaram-engenharia-e-vivem-numa-tenda-em-lisboa_v1783473",
-      "source": "RTP Notícias",
-      "region": "Portugal",
-      "publishedAt": "2026-12-04T21:42:47+00:00",
-      "summary": "As acampadadas pelo direito à habitação marcaram a atualidade nas últimas semanas. Mas a verdade é que há muito que as tendas existem nas ruas das principais cidades do país.",
-      "category": "Mundo"
-    },
-    {
-      "title": "Carneiro acusa Governo de indiferença e saúda Presidência Aberta de Seguro",
-      "url": "https://www.rtp.pt/noticias/politica/carneiro-acusa-governo-de-indiferenca-e-sauda-presidencia-aberta-de-seguro_n1783471",
-      "source": "RTP Notícias",
-      "region": "Portugal",
-      "publishedAt": "2026-12-04T21:38:34+00:00",
-      "summary": "O secretário-geral do PS, José Luís Carneiro, afirmou hoje em Gondomar que o Governo não pode continuar insensível e indiferente à pobreza, elogiando a Presidência Aberta de António José Seguro que disse mostrar essas dificuldades.",
-      "category": "Política"
-    },
-    {
-      "title": "Penas de prisão efetiva para quatro adeptos de Sporting",
-      "url": "https://www.rtp.pt/noticias/pais/penas-de-prisao-efetiva-para-quatro-adeptos-de-sporting_v1783472",
-      "source": "RTP Notícias",
-      "region": "Portugal",
-      "publishedAt": "2026-12-04T21:36:47+00:00",
-      "summary": "Penas de prisão efetiva para quatro adeptos de Sporting que em junho do ano passado atacaram uma viatura em que seguiam adeptos do Porto. A agressão aconteceu depois de um jogo de Hóquei em Patins.",
-      "category": "Esportes"
-    },
-    {
-      "title": "Brasileiro PCC amplia presença internacional em 36 países e avança em África",
-      "url": "https://www.rtp.pt/noticias/mundo/brasileiro-pcc-amplia-presenca-internacional-em-36-paises-e-avanca-em-africa_n1783450",
-      "source": "RTP Notícias",
-      "region": "Portugal",
-      "publishedAt": "2026-12-04T21:36:15+00:00",
-      "summary": "A fação criminosa brasileira Primeiro Comando da Capital (PCC) ampliou a sua presença internacional e já tem membros identificados em 36 países, incluindo três nações africanas e a Rússia, segundo um levantamento do Ministério Público de São Paulo (MPSP).",
-      "category": "Mundo"
-    },
-    {
-      "title": "Benfica de visita à Choupana. Marco Silva espera relvado em boas condições",
-      "url": "https://www.rtp.pt/noticias/desporto/benfica-de-visita-a-choupana-marco-silva-espera-relvado-em-boas-condicoes_v1783470",
-      "source": "RTP Notícias",
-      "region": "Portugal",
-      "publishedAt": "2026-12-04T21:35:48+00:00",
-      "summary": "O Benfica vai à Choupana defrontar o Nacional na jornada 13 da Liga. Na antevisão à partida, Marco Silva mostrou preocupação com o relvado do estádio.",
-      "category": "Esportes"
-    },
-    {
-      "title": "Lula recebe prêmio no Uruguai e fala em derrotar a extrema-direita",
-      "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-recebe-premio-no-uruguai-e-fala-em-derrotar-extrema-direita",
-      "source": "Agência Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-04T21:26:00+00:00",
-      "summary": "O presidente Luiz Inácio Lula da Silva recebeu, nesta sexta-feira (4), o Prêmio José Pepe Mujica durante sua passagem pelo Uruguai. Lula participou da 69ª Cúpula do Mercosul e, depois, foi à Esplanada do Palácio Municipal, em Montevidéu. Em sua fala ao público presente, Lula falou em derrotar a extrema-direita no conti",
       "category": "Política"
     }
   ],
