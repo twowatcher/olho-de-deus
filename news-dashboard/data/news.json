@@ -1,103 +1,445 @@
 {
-  "updatedAt": "2026-12-04T22:28:16.871783+00:00",
+  "updatedAt": "2026-12-05T04:17:19.635090+00:00",
   "items": [
     {
-      "title": "Jovem está desaparecida após sair para encontro, diz família",
-      "url": "https://g1.globo.com/go/goias/noticia/2026/12/04/jovem-esta-desaparecida-apos-sair-para-encontro-diz-familia.ghtml",
+      "title": "As notícias das 4h",
+      "url": "https://observador.pt/programas/noticiario/as-noticias-das-4h-2478/",
+      "source": "Observador",
+      "region": "Portugal",
+      "publishedAt": "2026-12-05T04:15:43+00:00",
+      "summary": "As notícias na Rádio Observador. Aconteça o que acontecer.",
+      "category": "Mundo"
+    },
+    {
+      "title": "Previsão do tempo hoje para São Bernardo do Campo (SP): sol com muitas nuvens e pancadas de chuva à tarde; à noite ocorre temporal",
+      "url": "https://g1.globo.com/sp/sao-paulo/previsao-do-tempo/noticia/2026/12/05/previsao-do-tempo-hoje-para-sao-bernardo-do-campo-sp-sol-com-muitas-nuvens-e-pancadas-de-chuva-a-tarde-a-noite-ocorre-temporal.ghtml",
       "source": "G1",
       "region": "Brasil",
-      "publishedAt": "2026-12-04T22:26:59+00:00",
-      "summary": "A jovem Vanessa Martins de Oliveira, de 19 anos, está desaparecida há seis dias em Águas Lindas de Goiás, no Entorno do Distrito Federal. De acordo com o sargento Godoi, que tem uma página na internet onde divulga casos de desaparecimento, Vanessa pegou um carro por aplicativo para encontrar um homem em um bar da cidad",
+      "publishedAt": "2026-12-05T04:12:27+00:00",
+      "summary": "Previsão do tempo hoje em São Bernardo do Campo g1 A previsão do tempo para este sábado (5) para São Bernardo do Campo (SP) é de sol com muitas nuvens e pancadas de chuva à tarde. À noite ocorre temporal. As máximas são de 18ºC e as mínimas de 17ºC. Clique aqui para ver a previsão em todo o Brasil. Durante a manhã, sol",
+      "category": "Clima"
+    },
+    {
+      "title": "Previsão do tempo hoje para Santo André (SP): sol com muitas nuvens e pancadas de chuva à tarde; à noite ocorre temporal",
+      "url": "https://g1.globo.com/sp/sao-paulo/previsao-do-tempo/noticia/2026/12/05/previsao-do-tempo-hoje-para-santo-andre-sp-sol-com-muitas-nuvens-e-pancadas-de-chuva-a-tarde-a-noite-ocorre-temporal.ghtml",
+      "source": "G1",
+      "region": "Brasil",
+      "publishedAt": "2026-12-05T04:12:11+00:00",
+      "summary": "Previsão do tempo hoje em Santo André g1 A previsão do tempo para este sábado (5) para Santo André (SP) é de sol com muitas nuvens e pancadas de chuva à tarde. À noite ocorre temporal. As máximas são de 18ºC e as mínimas de 16ºC. Clique aqui para ver a previsão em todo o Brasil. Durante a manhã, sol com muitas nuvens. ",
+      "category": "Clima"
+    },
+    {
+      "title": "Previsão do tempo hoje para Osasco (SP): sol com muitas nuvens a nublado com chuva de manhã; tarde e noite com temporal",
+      "url": "https://g1.globo.com/sp/sao-paulo/previsao-do-tempo/noticia/2026/12/05/previsao-do-tempo-hoje-para-osasco-sp-sol-com-muitas-nuvens-a-nublado-com-chuva-de-manha-tarde-e-noite-com-temporal.ghtml",
+      "source": "G1",
+      "region": "Brasil",
+      "publishedAt": "2026-12-05T04:11:52+00:00",
+      "summary": "Previsão do tempo hoje em Osasco g1 A previsão do tempo para este sábado (5) para Osasco (SP) é de sol com muitas nuvens a nublado com chuva de manhã. Tarde e noite com temporal. As máximas são de 19ºC e as mínimas de 17ºC. Clique aqui para ver a previsão em todo o Brasil. Durante a manhã, sol e chuva. No período da ta",
+      "category": "Clima"
+    },
+    {
+      "title": "Previsão do tempo hoje para Guarulhos (SP): sol com muitas nuvens e pancadas de chuva à tarde; à noite ocorre temporal",
+      "url": "https://g1.globo.com/sp/sao-paulo/previsao-do-tempo/noticia/2026/12/05/previsao-do-tempo-hoje-para-guarulhos-sp-sol-com-muitas-nuvens-e-pancadas-de-chuva-a-tarde-a-noite-ocorre-temporal.ghtml",
+      "source": "G1",
+      "region": "Brasil",
+      "publishedAt": "2026-12-05T04:11:36+00:00",
+      "summary": "Previsão do tempo hoje em Guarulhos g1 A previsão do tempo para este sábado (5) para Guarulhos (SP) é de sol com muitas nuvens e pancadas de chuva à tarde. À noite ocorre temporal. As máximas são de 19ºC e as mínimas de 17ºC. Clique aqui para ver a previsão em todo o Brasil. Durante a manhã, sol com muitas nuvens. No p",
+      "category": "Clima"
+    },
+    {
+      "title": "Previsão do tempo hoje para São Gonçalo (RJ): sol com muitas nuvens; pancadas de chuva à tarde e à noite",
+      "url": "https://g1.globo.com/rj/rio-de-janeiro/previsao-do-tempo/noticia/2026/12/05/previsao-do-tempo-hoje-para-sao-goncalo-rj-sol-com-muitas-nuvens-pancadas-de-chuva-a-tarde-e-a-noite.ghtml",
+      "source": "G1",
+      "region": "Brasil",
+      "publishedAt": "2026-12-05T04:11:11+00:00",
+      "summary": "Previsão do tempo hoje em São Gonçalo g1 A previsão do tempo para este sábado (5) para São Gonçalo (RJ) é de sol com muitas nuvens. Pancadas de chuva à tarde e à noite. As máximas são de 24ºC e as mínimas de 20ºC. Clique aqui para ver a previsão em todo o Brasil. Durante a manhã, sol com muitas nuvens. No período da ta",
+      "category": "Clima"
+    },
+    {
+      "title": "Previsão do tempo hoje para o Rio de Janeiro (RJ): sol com muitas nuvens e pancadas de chuva à tarde; à noite o tempo passa a chuvoso",
+      "url": "https://g1.globo.com/rj/rio-de-janeiro/previsao-do-tempo/noticia/2026/12/05/previsao-do-tempo-hoje-para-o-rio-de-janeiro-rj-sol-com-muitas-nuvens-e-pancadas-de-chuva-a-tarde-a-noite-o-tempo-passa-a-chuvoso.ghtml",
+      "source": "G1",
+      "region": "Brasil",
+      "publishedAt": "2026-12-05T04:10:53+00:00",
+      "summary": "Previsão do tempo hoje em Rio de Janeiro g1 A previsão do tempo para este sábado (5) para o Rio de Janeiro (RJ) é de sol com muitas nuvens e pancadas de chuva à tarde. À noite o tempo passa a chuvoso. As máximas são de 24ºC e as mínimas de 19ºC. Clique aqui para ver a previsão em todo o Brasil. Durante a manhã, sol com",
+      "category": "Clima"
+    },
+    {
+      "title": "Previsão do tempo hoje para Nova Iguaçu (RJ): sol com muitas nuvens passando a chuvoso à tarde; a chuva não para à noite",
+      "url": "https://g1.globo.com/rj/rio-de-janeiro/previsao-do-tempo/noticia/2026/12/05/previsao-do-tempo-hoje-para-nova-iguacu-rj-sol-com-muitas-nuvens-passando-a-chuvoso-a-tarde-a-chuva-nao-para-a-noite.ghtml",
+      "source": "G1",
+      "region": "Brasil",
+      "publishedAt": "2026-12-05T04:10:37+00:00",
+      "summary": "Previsão do tempo hoje em Nova Iguaçu g1 A previsão do tempo para este sábado (5) para Nova Iguaçu (RJ) é de sol com muitas nuvens passando a chuvoso à tarde. A chuva não para à noite. As máximas são de 23ºC e as mínimas de 19ºC. Clique aqui para ver a previsão em todo o Brasil. Durante a manhã, sol com muitas nuvens. ",
+      "category": "Clima"
+    },
+    {
+      "title": "Previsão do tempo hoje para Niterói (RJ): sol com muitas nuvens passando a chuvoso à tarde; a chuva não para à noite",
+      "url": "https://g1.globo.com/rj/rio-de-janeiro/previsao-do-tempo/noticia/2026/12/05/previsao-do-tempo-hoje-para-niteroi-rj-sol-com-muitas-nuvens-passando-a-chuvoso-a-tarde-a-chuva-nao-para-a-noite.ghtml",
+      "source": "G1",
+      "region": "Brasil",
+      "publishedAt": "2026-12-05T04:10:20+00:00",
+      "summary": "Previsão do tempo hoje em Niterói g1 A previsão do tempo para este sábado (5) para Niterói (RJ) é de sol com muitas nuvens passando a chuvoso à tarde. A chuva não para à noite. As máximas são de 24ºC e as mínimas de 21ºC. Clique aqui para ver a previsão em todo o Brasil. Durante a manhã, sol com muitas nuvens. No perío",
+      "category": "Clima"
+    },
+    {
+      "title": "Previsão do tempo hoje para Duque de Caxias (RJ): sol com muitas nuvens passando a chuvoso à tarde; noite com chuva intermitente",
+      "url": "https://g1.globo.com/rj/rio-de-janeiro/previsao-do-tempo/noticia/2026/12/05/previsao-do-tempo-hoje-para-duque-de-caxias-rj-sol-com-muitas-nuvens-passando-a-chuvoso-a-tarde-noite-com-chuva-intermitente.ghtml",
+      "source": "G1",
+      "region": "Brasil",
+      "publishedAt": "2026-12-05T04:10:02+00:00",
+      "summary": "Previsão do tempo hoje em Duque de Caxias g1 A previsão do tempo para este sábado (5) para Duque de Caxias (RJ) é de sol com muitas nuvens passando a chuvoso à tarde. Noite com chuva intermitente. As máximas são de 23ºC e as mínimas de 20ºC. Clique aqui para ver a previsão em todo o Brasil. Durante a manhã, sol com mui",
+      "category": "Clima"
+    },
+    {
+      "title": "Previsão do tempo hoje para Vitória (ES): sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
+      "url": "https://g1.globo.com/es/espirito-santo/previsao-do-tempo/noticia/2026/12/05/previsao-do-tempo-hoje-para-vitoria-es-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
+      "source": "G1",
+      "region": "Brasil",
+      "publishedAt": "2026-12-05T04:09:43+00:00",
+      "summary": "Previsão do tempo hoje em Vitória g1 A previsão do tempo para este sábado (5) para Vitória (ES) é de sol com muitas nuvens durante o dia e períodos de céu nublado. Noite com muitas nuvens. As máximas são de 27ºC e as mínimas de 22ºC. Clique aqui para ver a previsão em todo o Brasil. Durante a manhã, sol com muitas nuve",
+      "category": "Clima"
+    },
+    {
+      "title": "Previsão do tempo hoje para Vila Velha (ES): sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
+      "url": "https://g1.globo.com/es/espirito-santo/previsao-do-tempo/noticia/2026/12/05/previsao-do-tempo-hoje-para-vila-velha-es-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
+      "source": "G1",
+      "region": "Brasil",
+      "publishedAt": "2026-12-05T04:09:24+00:00",
+      "summary": "Previsão do tempo hoje em Vila Velha g1 A previsão do tempo para este sábado (5) para Vila Velha (ES) é de sol com muitas nuvens durante o dia e períodos de céu nublado. Noite com muitas nuvens. As máximas são de 27ºC e as mínimas de 22ºC. Clique aqui para ver a previsão em todo o Brasil. Durante a manhã, sol com muita",
+      "category": "Clima"
+    },
+    {
+      "title": "Previsão do tempo hoje para Sete Lagoas (MG): sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva",
+      "url": "https://g1.globo.com/mg/minas-gerais/previsao-do-tempo/noticia/2026/12/05/previsao-do-tempo-hoje-para-sete-lagoas-mg-sol-com-muitas-nuvens-e-periodos-de-ceu-nublado-noite-com-pancadas-de-chuva.ghtml",
+      "source": "G1",
+      "region": "Brasil",
+      "publishedAt": "2026-12-05T04:09:07+00:00",
+      "summary": "Previsão do tempo hoje em Sete Lagoas g1 A previsão do tempo para este sábado (5) para Sete Lagoas (MG) é de sol com muitas nuvens e períodos de céu nublado. Noite com pancadas de chuva. As máximas são de 26ºC e as mínimas de 19ºC. Clique aqui para ver a previsão em todo o Brasil. Durante a manhã, sol com muitas nuvens",
+      "category": "Clima"
+    },
+    {
+      "title": "3h Presidência Aberta: PR faz balanço positivo",
+      "url": "https://www.rtp.pt/noticias/noticiario-antena1/3h-presidencia-aberta-pr-faz-balanco-positivo_a1_1783505",
+      "source": "RTP Notícias",
+      "region": "Portugal",
+      "publishedAt": "2026-12-05T03:23:01+00:00",
+      "summary": "",
+      "category": "Mundo"
+    },
+    {
+      "title": "3h. Execução de Nidal Hasan agendada para sábado",
+      "url": "https://observador.pt/programas/noticiario/as-noticias-das-3h-2515/",
+      "source": "Observador",
+      "region": "Portugal",
+      "publishedAt": "2026-12-05T03:15:23+00:00",
+      "summary": "É a primeira execução militar nos Estados Unidos desde 1961 e a primeira por fuzilamento desde 1945. Ainda, um caça F-16 norte-americano caiu perto do Estreito de Ormuz.",
+      "category": "Mundo"
+    },
+    {
+      "title": "Sandy e Junior anunciam mais seis shows extras em São Paulo",
+      "url": "https://www.cnnbrasil.com.br/pop/musica/sandy-e-junior-anunciam-mais-seis-shows-extras-em-sao-paulo/",
+      "source": "CNN Brasil",
+      "region": "Brasil",
+      "publishedAt": "2026-12-05T03:14:40+00:00",
+      "summary": "Apresentações extras da turnê Nada É Por Acaso acontecem após o esgotamento dos ingressos para as datas iniciais",
+      "category": "Mundo"
+    },
+    {
+      "title": "Rio libera segunda dose da vacina contra Mpox após segunda morte",
+      "url": "https://www.cnnbrasil.com.br/nacional/sudeste/rj/rio-libera-segunda-dose-da-vacina-contra-mpox-apos-segunda-morte/",
+      "source": "CNN Brasil",
+      "region": "Brasil",
+      "publishedAt": "2026-12-05T03:10:03+00:00",
+      "summary": "Imunização é destinada a quem recebeu a primeira aplicação há pelo menos 28 dias na mesma unidade de saúde; Rio de Janeiro contabiliza 2.311 notificações da doença neste ano",
       "category": "Ciência & Tech"
     },
     {
-      "title": "Polícia apreende fertilizantes com indícios de adulteração avaliados em R$ 1,5 milhão em Limeira",
-      "url": "https://g1.globo.com/sp/piracicaba-regiao/noticia/2026/12/04/policia-apreende-fertilizantes-com-indicios-de-adulteracao-avaliados-em-r-15-milhao-em-limeira.ghtml",
-      "source": "G1",
+      "title": "Discussão sobre Cristiano Ronaldo e Messi provocou morte, revela julgamento",
+      "url": "https://www.cnnbrasil.com.br/esportes/futebol/futebol-internacional/discussao-sobre-cristiano-ronaldo-e-messi-provocou-morte-revela-julgamento/",
+      "source": "CNN Brasil",
       "region": "Brasil",
-      "publishedAt": "2026-12-04T22:26:06+00:00",
-      "summary": "Polícia apreendeu fertilizantes com indícios de adulteração avaliados em R$ 1,5 milhão em Limeira Polícia Civil A Polícia Civil apreendeu uma carga de 300 toneladas de fertilizantes avaliada em R$ 1,5 milhão em dois barracões às margens da Rodovia Engenheiro João Tosello (SP-147), em Limeira (SP). Segundo a polícia, as",
+      "publishedAt": "2026-12-05T02:53:52+00:00",
+      "summary": "Conflito entre torcedores de Portugal e Argentina durante a Copa do Mundo de 2026 terminou em violência; caso veio à tona nesta semana, com acusação de cinco homens",
       "category": "Mundo"
     },
     {
-      "title": "Com 16 registros por dia, trotes têm pico nas férias e segurança alerta pais em Campo Grande",
-      "url": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/04/com-16-registros-por-dia-trotes-tem-pico-nas-ferias-e-seguranca-alerta-pais-em-campo-grande.ghtml",
-      "source": "G1",
+      "title": "Presidente da Federação Espanhola chama final da Copa 2030 de “inegociável”",
+      "url": "https://www.cnnbrasil.com.br/esportes/futebol/copa-do-mundo/presidente-da-federacao-espanhola-chama-final-da-copa-2030-de-inegociavel/",
+      "source": "CNN Brasil",
       "region": "Brasil",
-      "publishedAt": "2026-12-04T22:25:58+00:00",
-      "summary": "Centro Integrado de Operações de Segurança em Campo Grande Vivian Krajewski O Centro Integrado de Operações de Segurança (Ciops) registrou 5.364 tentativas de trote nos telefones de emergência 190 e 193, em Campo Grande, entre janeiro e novembro de 2026. O volume equivale a uma média de 16 ligações falsas por dia. Com ",
-      "category": "Esportes"
-    },
-    {
-      "title": "Suspeito é preso por usar número antigo de depósito de construção para aplicar golpes na Grande Fortaleza",
-      "url": "https://g1.globo.com/ce/ceara/noticia/2026/12/04/suspeito-e-preso-por-usar-numero-antigo-de-deposito-de-construcao-para-aplicar-golpes-na-grande-fortaleza.ghtml",
-      "source": "G1",
-      "region": "Brasil",
-      "publishedAt": "2026-12-04T22:23:42+00:00",
-      "summary": "Um homem, identificado como Diogo Alex Rodrigues da Silva, de 24 anos, foi preso por suspeita de estelionato, por usar o antigo número de um depósito de construção para aplicar golpes em clientes. Ele foi capturado no bairro São João do Tauape, em Fortaleza, na última quarta-feira (2). O g1 teve acesso ao auto de prisã",
-      "category": "Esportes"
-    },
-    {
-      "title": "Polícia investiga golpe virtual após vítima perder quase R$ 12 mil na região de Presidente Venceslau",
-      "url": "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/04/policia-investiga-golpe-virtual-apos-vitima-perder-quase-r-12-mil-na-regiao-de-presidente-venceslau.ghtml",
-      "source": "G1",
-      "region": "Brasil",
-      "publishedAt": "2026-12-04T22:22:25+00:00",
-      "summary": "Polícia investiga golpe virtual após vítima perder quase R$ 12 mil na região de Presidente Venceslau Divulgação/Polícia Civil A Polícia Civil investiga um caso de golpe virtual após a vítima de 67 anos perder quase R$ 12 mil na região de Presidente Venceslau (SP). O caso, registrado na última segunda-feira (30), foi co",
+      "publishedAt": "2026-12-05T02:41:44+00:00",
+      "summary": "Rafael Louzán defende que a decisão seja disputada na Espanha, enquanto Marrocos alimenta expectativa de receber mais jogos do Mundial",
       "category": "Política"
     },
     {
-      "title": "Comunicado conjunto do Mercosul não inclui divergência entre Lula e Milei sobre negociações fora do bloco",
-      "url": "https://g1.globo.com/mundo/noticia/2026/12/04/comunicado-conjunto-do-mercosul-deixa-de-fora-divergencia-entre-lula-e-milei-sobre-negociacoes-fora-do-bloco.ghtml",
-      "source": "G1",
+      "title": "Lula vai a jantar do Prerrogativas em meio a articulações ministeriais",
+      "url": "https://www.cnnbrasil.com.br/politica/lula-vai-a-jantar-do-prerrogativas-em-meio-a-articulacoes-ministeriais/",
+      "source": "CNN Brasil",
       "region": "Brasil",
-      "publishedAt": "2026-12-04T22:18:27+00:00",
-      "summary": "Javier Milei fala em cúpula do Mercosul REUTERS A cúpula do Mercosul acabou nesta sexta-feira (4) sem chegar a uma conclusão sobre o principal tema do encontro: a possibilidade de os países-membros negociarem acordos comerciais individualmente, sem a participação dos demais integrantes do bloco. O tema provocou divergê",
-      "category": "Mundo"
-    },
-    {
-      "title": "Assista ao JAM 2 ao vivo",
-      "url": "https://g1.globo.com/am/amazonas/ao-vivo/assista-ao-jam2-ao-vivo.ghtml",
-      "source": "G1",
-      "region": "Brasil",
-      "publishedAt": "2026-12-04T22:16:24+00:00",
-      "summary": "Assista ao JAM 2 ao vivo g1 AM transmite, de segunda a sábado, o JAM1 e o JAM2 Fique ligado: g1 transmite ao vivo os telejornais JAM 1, às 10h45, e JAM2, às 18h05.",
-      "category": "Esportes"
-    },
-    {
-      "title": "Fiscalização do agro: ferramenta que cruza imagens de satélite de lavouras com dados fiscais custou R$ 1,4 milhão",
-      "url": "https://g1.globo.com/go/goias/noticia/2026/12/04/fiscalizacao-do-agro-ferramenta-que-cruza-imagens-de-satelite-de-lavouras-com-dados-fiscais-custou-r-14-milhao.ghtml",
-      "source": "G1",
-      "region": "Brasil",
-      "publishedAt": "2026-12-04T22:13:26+00:00",
-      "summary": "Fiscalização do agro: ferramenta que cruza imagens de satélite de lavouras com dados fiscais custou R$ 1,4 milhão Reprodução/TV Anhanguera O Governo de Goiás divulgou o lançamento do SentinelaGO, uma nova ferramenta de fiscalização do agronegócio que cruza imagens de satélite de lavouras com dados fiscais. O sistema, d",
+      "publishedAt": "2026-12-05T02:35:56+00:00",
+      "summary": "Presença do presidente não era esperada; composição da equipe ministerial do próximo governo dominou as conversas nos bastidores do evento",
       "category": "Política"
     },
     {
-      "title": "Duas novas linhagens do coronavírus são detectadas em MT",
-      "url": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/04/duas-novas-linhagens-do-coronavirus-sao-detectadas-em-mt.ghtml",
-      "source": "G1",
+      "title": "2h. Sporting venceu o Marítimo por 3-2",
+      "url": "https://observador.pt/programas/noticiario/as-noticias-das-2h-2488/",
+      "source": "Observador",
+      "region": "Portugal",
+      "publishedAt": "2026-12-05T02:14:28+00:00",
+      "summary": "O Sporting venceu o Marítimo por 3 bolas a duas para o campeonato num jogo marcado por reviravoltas no marcador. Ainda, um caça F-16 norte-americano caiu perto do Estreito de Ormuz.",
+      "category": "Esportes"
+    },
+    {
+      "title": "Trump pressiona Fed por corte de juros após dados fracos do payroll",
+      "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/trump-cobra-que-fed-reduza-juros-apos-payroll-e-anuncia-investimento-maior-da-tsmc-nos-eua/",
+      "source": "CNN Brasil",
       "region": "Brasil",
-      "publishedAt": "2026-12-04T22:11:50+00:00",
-      "summary": "Laboratório Central de Saúde Pública (Lacen-MT) Secom-MT A Secretaria de Estado de Saúde de Mato Grosso (SES-MT), por meio do Laboratório Central de Saúde Pública (Lacen-MT), identificou duas novas linhagens do coronavírus (SARS-CoV-2) em amostras de pacientes com Covid-19. Uma delas, a recombinante XHA, foi registrada",
+      "publishedAt": "2026-12-05T02:13:05+00:00",
+      "summary": "Presidente norte-americano cita dados fracos do mercado de trabalho e defende juros menores para impulsionar o crescimento econômico do país",
+      "category": "Política"
+    },
+    {
+      "title": "Com participação de Lula, Janones é homenageado em jantar do Prerrogativas",
+      "url": "https://www.cnnbrasil.com.br/politica/com-participacao-de-lula-janones-e-homenageado-em-jantar-do-prerrogativas/",
+      "source": "CNN Brasil",
+      "region": "Brasil",
+      "publishedAt": "2026-12-05T01:55:42+00:00",
+      "summary": "Evento em São Paulo reuniu aliados políticos do presidente; deputado reeleito por MG foi homenageado por atuação na campanha digital nas eleições",
+      "category": "Política"
+    },
+    {
+      "title": "Huang disse “não me recordo” mais de 130 vezes em depoimento, afirma comitê",
+      "url": "https://www.cnnbrasil.com.br/internacional/huang-disse-nao-me-recordo-mais-de-130-vezes-em-depoimento-afirma-comite/",
+      "source": "CNN Brasil",
+      "region": "Brasil",
+      "publishedAt": "2026-12-05T01:55:16+00:00",
+      "summary": "CEO da Nvidia também afirmou \"não sei\" cerca de 122 vezes; reuniões acontecem após o executivo se relacionar com uma mulher acusada por autoridades americanas de ter ligação com a inteligência chinesa",
+      "category": "Esportes"
+    },
+    {
+      "title": "Cientistas defendem a revisão dos critérios que orientam as políticas públicas de alimentação",
+      "url": "https://www.cnnbrasil.com.br/ciencia/cientistas-defendem-a-revisao-dos-criterios-que-orientam-as-politicas-publicas-de-alimentacao/",
+      "source": "CNN Brasil",
+      "region": "Brasil",
+      "publishedAt": "2026-12-05T01:47:26+00:00",
+      "summary": "Declaração de Roma pede inclusão de químicos e toxicologistas em grupos de saúde pública para monitorar o impacto das diretrizes",
       "category": "Ciência & Tech"
     },
     {
-      "title": "Acidente entre carro e moto deixa homem ferido na Rio-Santos, em Angra dos Reis",
-      "url": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/04/acidente-entre-carro-e-moto-deixa-homem-ferido-na-rio-santos-em-angra-dos-reis.ghtml",
-      "source": "G1",
+      "title": "Cuba mobiliza caça após avião lançar panfletos sobre Havana; veja vídeo",
+      "url": "https://www.cnnbrasil.com.br/internacional/cuba-mobiliza-caca-apos-aviao-lancar-panfletos-sobre-havana-veja-video/",
+      "source": "CNN Brasil",
       "region": "Brasil",
-      "publishedAt": "2026-12-04T22:10:14+00:00",
-      "summary": "Um acidente entre um carro e uma moto deixou um homem ferido nesta sexta-feira (4) na Rio-Santos, em Angra dos Reis (RJ). O caso aconteceu no km 477, na altura do bairro Sapinhatuba I. Segundo a Polícia Rodoviária Federal (PRF), o acionamento aconteceu às 18h50 para o atendimento na rodovia. Ainda de acordo com a corpo",
+      "publishedAt": "2026-12-05T01:41:36+00:00",
+      "summary": "Episódio provocou indignação de autoridades cubanas, que denunciaram “clara provocação contrarrevolucionária”; vídeo publicado nas redes sociais registra voo",
       "category": "Mundo"
     },
     {
-      "title": "Siga o EPTV 2 Ribeirão e Franca",
-      "url": "https://g1.globo.com/sp/ribeirao-preto-franca/ao-vivo/eptv-2-ribeirao-e-franca-ao-vivo.ghtml",
-      "source": "G1",
+      "title": "00h. F-16 norte-americano caiu perto do Estreito de Ormuz",
+      "url": "https://observador.pt/programas/noticiario/00h-f-16-norte-americano-caiu-perto-do-estreito-de-ormuz/",
+      "source": "Observador",
+      "region": "Portugal",
+      "publishedAt": "2026-12-05T01:30:16+00:00",
+      "summary": "O Pentágono suspeita do Irão. É o que avança o Wall Street Journal, que diz ainda que o piloto foi resgatado. Ainda, Sporting vence Marítimo com reviravolta e reduzido a 10.",
+      "category": "Mundo"
+    },
+    {
+      "title": "Atlético-MG vence Palmeiras nos pênaltis e conquista Copa do Brasil Sub-20",
+      "url": "https://www.cnnbrasil.com.br/esportes/futebol/copa-do-brasil/atletico-mg-vence-palmeiras-nos-penaltis-e-conquista-copa-do-brasil-sub-20/",
+      "source": "CNN Brasil",
       "region": "Brasil",
-      "publishedAt": "2026-12-04T22:10:12+00:00",
-      "summary": "Siga o EPTV 2 Ribeirão e Franca Acompanhe as notícias desta sexta-feira (4).",
+      "publishedAt": "2026-12-05T01:25:12+00:00",
+      "summary": "Galo abriu o placar, viu o Verdão virar, mas buscou empate heroico nos acréscimos para levar a decisão às penalidades",
+      "category": "Mundo"
+    },
+    {
+      "title": "Empresário é preso na Bahia suspeito de agredir influenciadora",
+      "url": "https://www.cnnbrasil.com.br/nacional/nordeste/ba/empresario-e-preso-na-bahia-suspeito-de-agredir-influenciadora/",
+      "source": "CNN Brasil",
+      "region": "Brasil",
+      "publishedAt": "2026-12-05T01:19:31+00:00",
+      "summary": "Mandado de busca cumprido pela polícia na residência do suspeito resultou na apreensão de cofres e munição",
+      "category": "Mundo"
+    },
+    {
+      "title": "1h Sporting dá a volta ao resultado e vence o Marítimo",
+      "url": "https://www.rtp.pt/noticias/noticiario-antena1/1h-sporting-da-a-volta-ao-resultado-e-vence-o-maritimo_a1_1783501",
+      "source": "RTP Notícias",
+      "region": "Portugal",
+      "publishedAt": "2026-12-05T01:18:02+00:00",
+      "summary": "",
+      "category": "Mundo"
+    },
+    {
+      "title": "1h. Irão. Trump diz que guerra vai terminar até 2029",
+      "url": "https://observador.pt/programas/noticiario/as-noticias-da-1h-2465/",
+      "source": "Observador",
+      "region": "Portugal",
+      "publishedAt": "2026-12-05T01:16:36+00:00",
+      "summary": "O presidente norte-americano continua a defender que os Estados Unidos ganharam a guerra, do ponto de vista militar. Ainda, o Sporting venceu o Marítimo por 3 bolas a duas para o campeonato.",
+      "category": "Política"
+    },
+    {
+      "title": "Tudo o que se sabe sobre a execução de Nidal Hasan",
+      "url": "https://observador.pt/especiais/primeiro-fuzilamento-no-exercito-dos-eua-em-mais-de-80-anos-deve-acontecer-este-sabado-tudo-o-que-se-sabe-sobre-a-execucao-de-nidal-hasan/",
+      "source": "Observador",
+      "region": "Portugal",
+      "publishedAt": "2026-12-05T00:54:18+00:00",
+      "summary": "Hasan está desde 2013 no corredor da morte da prisão militar de Fort Leavenworth. Deve ser executado este sábado, às 13h00 (19h00 em Lisboa), no Texas",
+      "category": "Mundo"
+    },
+    {
+      "title": "0h PR não responde se foi informado sobre recusa do governo em aplicar o IVA zero no cabaz alimentar",
+      "url": "https://www.rtp.pt/noticias/noticiario-antena1/0h-pr-nao-responde-se-foi-informado-sobre-recusa-do-governo-em-aplicar-o-iva-zero-no-cabaz-alimentar_a1_1783498",
+      "source": "RTP Notícias",
+      "region": "Portugal",
+      "publishedAt": "2026-12-05T00:32:02+00:00",
+      "summary": "",
+      "category": "Política"
+    },
+    {
+      "title": "Seguro podia imitar Soares, mas preferiu ser bem-comportado",
+      "url": "https://observador.pt/opiniao/seguro-podia-imitar-soares-mas-preferiu-ser-bem-comportado/",
+      "source": "Observador",
+      "region": "Portugal",
+      "publishedAt": "2026-12-05T00:25:33+00:00",
+      "summary": "Na Presidência Aberta, António José Seguro foi involuntariamente arrastado pela CP para uma farsa por causa de um comboio de faz de conta. Ao decidir não fazer uma cena, diminuiu-se.",
+      "category": "Mundo"
+    },
+    {
+      "title": "Os homens que tentaram matar John Wayne",
+      "url": "https://observador.pt/opiniao/os-homens-que-tentaram-matar-john-wayne/",
+      "source": "Observador",
+      "region": "Portugal",
+      "publishedAt": "2026-12-05T00:24:52+00:00",
+      "summary": "Em 2026, não há conversa possível. Não há cortesia, reverência ou a sombra de uma dúvida. Há berros, cegueira e um combate à América e ao Ocidente que exibe os dentes sem pudor.",
+      "category": "Mundo"
+    },
+    {
+      "title": "Requiem por J. C. Ary dos Santos",
+      "url": "https://observador.pt/opiniao/requiem-por-j-c-ary-dos-santos/",
+      "source": "Observador",
+      "region": "Portugal",
+      "publishedAt": "2026-12-05T00:21:48+00:00",
+      "summary": "A propósito do 90º aniversário do nascimento do poeta e letrista de canções.",
+      "category": "Mundo"
+    },
+    {
+      "title": "O Mistério da Educação (XXVIII)",
+      "url": "https://observador.pt/opiniao/o-misterio-da-educacao-xxviii/",
+      "source": "Observador",
+      "region": "Portugal",
+      "publishedAt": "2026-12-05T00:20:13+00:00",
+      "summary": "É motivo comum de alarme saber como se arranjarão professores e como se protegerá a espécie, na medida em que requer professores para suprir a falta de professores.",
+      "category": "Mundo"
+    },
+    {
+      "title": "Reforma do Estado ou não precisamos de governos e oposições",
+      "url": "https://observador.pt/opiniao/reforma-do-estado-ou-nao-precisamos-de-governos-e-oposicoes/",
+      "source": "Observador",
+      "region": "Portugal",
+      "publishedAt": "2026-12-05T00:15:20+00:00",
+      "summary": "A burocracia é transversal a uma classe política viciada na prática da violência mental sobre os cidadãos. Resta-lhe elevar a reforma do Estado a matéria de direitos humanos do âmbito da saúde mental.",
+      "category": "Política"
+    },
+    {
+      "title": "O duplo voo da beleza",
+      "url": "https://observador.pt/opiniao/o-duplo-voo-da-beleza/",
+      "source": "Observador",
+      "region": "Portugal",
+      "publishedAt": "2026-12-05T00:11:49+00:00",
+      "summary": "António 1942-1973",
+      "category": "Mundo"
+    },
+    {
+      "title": "Vigilante é morto por PM após ser rendido por homem armado em SP",
+      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/vigilante-e-morto-por-pm-apos-ser-rendido-por-homem-armado",
+      "source": "Agência Brasil",
+      "region": "Brasil",
+      "publishedAt": "2026-12-04T23:58:00+00:00",
+      "summary": "Um vigilante de uma empresa na capital paulista foi morto por um policial militar (PM) na última quarta-feira (4), após o trabalhador ter sido rendido por um homem armado. O vigilante pode ter sido confundido com o assaltante pelo PM. Segundo o boletim de ocorrência, a Polícia Militar foi acionada para verificar uma de",
+      "category": "Economia"
+    },
+    {
+      "title": "23h Mais de um quinto das casas municipais precisam de obras",
+      "url": "https://www.rtp.pt/noticias/noticiario-antena1/23h-mais-de-um-quinto-das-casas-municipais-precisam-de-obras_a1_1783495",
+      "source": "RTP Notícias",
+      "region": "Portugal",
+      "publishedAt": "2026-12-04T23:54:02+00:00",
+      "summary": "",
+      "category": "Mundo"
+    },
+    {
+      "title": "Lula e Orsi se encontram no Uruguai; nova ponte deve sair do papel",
+      "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-e-orsi-se-encontram-no-uruguai-nova-ponte-deve-sair-do-papel",
+      "source": "Agência Brasil",
+      "region": "Brasil",
+      "publishedAt": "2026-12-04T23:51:00+00:00",
+      "summary": "O presidente Luiz Inácio Lula da Silva se encontrou, nesta sexta-feira (4), com o presidente do Uruguai, Yamandú Orsi. O encontro bilateral entre os chefes de Estado foi no Uruguai, onde ocorria a 69ª Cúpula do Mercosul. Lula reforçou o compromisso do Brasil em construir uma nova ponte sobre o Rio Jaguarão, ligando o R",
+      "category": "Política"
+    },
+    {
+      "title": "MP aciona Acadêmicos de Niterói por discriminação religiosa em desfile",
+      "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/mp-aciona-academicos-de-niteroi-por-discriminacao-religiosa-em-desfile",
+      "source": "Agência Brasil",
+      "region": "Brasil",
+      "publishedAt": "2026-12-04T23:30:00+00:00",
+      "summary": "O Ministério Público do Estado do Rio de Janeiro (MPRJ) ajuizou ação civil pública contra o Grêmio Recreativo Escola de Samba Acadêmicos de Niterói pela suposta prática de discriminação religiosa contra evangélicos em uma das alas da escola durante o desfile realizado na Marquês de Sapucaí, em 15 de fevereiro de 2026. ",
+      "category": "Mundo"
+    },
+    {
+      "title": "TSE aprova contas da campanha eleitoral da chapa de Lula e Alckmin",
+      "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/tse-aprova-contas-da-campanha-eleitoral-da-chapa-de-lula-e-alckmin",
+      "source": "Agência Brasil",
+      "region": "Brasil",
+      "publishedAt": "2026-12-04T23:06:00+00:00",
+      "summary": "O plenário do Tribunal Superior Eleitoral (TSE) aprovou as contas da campanha de reeleição do presidente Luiz Inácio Lula da Silva. A aprovação se deu sem ressalvas. O julgamento ocorreu em ambiente virtual e o voto do relator, ministro Dias Toffoli, foi seguido pelos ministros Sebastião Reis Júnior, Estela Aranha, Flo",
+      "category": "Política"
+    },
+    {
+      "title": "Wall Street fecha em baixa arrastada pelas tecnológicas",
+      "url": "https://www.rtp.pt/noticias/economia/wall-street-fecha-em-baixa-arrastada-pelas-tecnologicas_n1783492",
+      "source": "RTP Notícias",
+      "region": "Portugal",
+      "publishedAt": "2026-12-04T22:56:35+00:00",
+      "summary": "A bolsa nova-iorquina encerrou hoje em baixa, arrastada pelo setor tecnológico, cujas dificuldades acumulam-se, entre o escândalo Nvidia e as inquietações renovadas sobre a rentabilidade da inteligência artificial (IA).",
+      "category": "Economia"
+    },
+    {
+      "title": "Após proibição das bets, 97% dos apostadores pararam ou reduziram jogo",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/apos-proibicao-das-bets-97-dos-apostadores-pararam-ou-reduziram-jogo",
+      "source": "Agência Brasil",
+      "region": "Brasil",
+      "publishedAt": "2026-12-04T22:56:00+00:00",
+      "summary": "A Pesquisa Nacional sobre Apostas On-line no Brasil, feita pela Federação Brasileira das Redes Associativistas e Independentes de Farmácias (Febrafar), mostra que 97% dos apostadores brasileiros pararam de jogar ou diminuíram após a proibição das bets no país. O levantamento nacional foi realizado no período de 20 de o",
+      "category": "Ciência & Tech"
+    },
+    {
+      "title": "Dólar fecha acima de R$ 5,70 e sobe 3,5% na semana",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-fecha-acima-de-r-570-e-sobe-35-na-semana",
+      "source": "Agência Brasil",
+      "region": "Brasil",
+      "publishedAt": "2026-12-04T22:43:00+00:00",
+      "summary": "O mercado financeiro brasileiro encerrou esta sexta-feira (4) com dólar acima de R$ 5,70 e bolsa em queda pelo quarto pregão consecutivo. A moeda estadunidense avançou cerca de 0,5% no dia e acumulou valorização de 3,5% na semana. O Ibovespa recuou 0,25%, fechando próximo dos 170,3 mil pontos. Notícias relacionadas: Dó",
+      "category": "Economia"
+    },
+    {
+      "title": "Rio de Janeiro registra segunda morte por mpox",
+      "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/rio-de-janeiro-registra-segunda-morte-por-mpox",
+      "source": "Agência Brasil",
+      "region": "Brasil",
+      "publishedAt": "2026-12-04T22:27:00+00:00",
+      "summary": "A Secretaria Estadual de Saúde do Rio de Janeiro (SES-RJ) confirmou nesta sexta-feira (4) um segundo óbito pelo vírus mpox no estado. É também a segunda morte registrada pela doença no país em 2026. Segundo a secretaria, a segunda vítima era um homem, na faixa etária de 20 a 39 anos. Ele estava internado em estado grav",
+      "category": "Saúde"
+    },
+    {
+      "title": "Criança de três anos morre após disparos israelitas em Gaza",
+      "url": "https://www.rtp.pt/noticias/guerra-no-medio-oriente/crianca-de-tres-anos-morre-apos-disparos-israelitas-em-gaza_n1783478",
+      "source": "RTP Notícias",
+      "region": "Portugal",
+      "publishedAt": "2026-12-04T22:26:38+00:00",
+      "summary": "Uma criança palestiniana de três anos morreu hoje após ser atingida por disparos do Exército israelita, que abriu fogo perto de uma escola da localidade de Deir al-Balah, no centro da Faixa de Gaza.",
       "category": "Mundo"
     },
     {
@@ -110,48 +452,12 @@
       "category": "Esportes"
     },
     {
-      "title": "Cidade do interior de SP registra primeira morte por Covid-19 em 2026 após disparada de casos",
-      "url": "https://g1.globo.com/sp/sao-carlos-regiao/noticia/2026/12/04/cidade-do-interior-de-sp-registra-primeira-morte-por-covid-19-em-2026-apos-disparada-de-casos.ghtml",
-      "source": "G1",
+      "title": "Brasil e Bolívia querem abrir rotas para escoamento de produção",
+      "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/brasil-e-bolivia-querem-abrir-rotas-para-escoamento-de-producao",
+      "source": "Agência Brasil",
       "region": "Brasil",
-      "publishedAt": "2026-12-04T22:09:24+00:00",
-      "summary": "Testagem de Covid em São Carlos Prefeitura de São Carlos/Divulgação São Carlos (SP) registrou a primeira morte por Covid-19 neste ano. A vítima é uma idosa, de 90 anos, que tinha comorbidades e morreu na última segunda-feira (30). A cidade enfrenta uma disparada nos casos da doença, que atingiu, ao menos, 553 moradores",
-      "category": "Saúde"
-    },
-    {
-      "title": "Mais de 18.500 fogos municipais no país carecem de obras",
-      "url": "https://observador.pt/2026/12/04/mais-de-18-500-fogos-municipais-no-pais-carecem-de-obras-e-maioria-esta-habitado/",
-      "source": "Observador",
-      "region": "Portugal",
-      "publishedAt": "2026-12-04T22:07:27+00:00",
-      "summary": "Sobre os obstáculos à realização atempada de obras de conservação, a maioria dos municípios aponta o financiamento e custo das obras, a disponibilidade de empresas e mão de obra e a contratação pública.",
-      "category": "Economia"
-    },
-    {
-      "title": "Associação defende coexistência do lobo-ibérico e população",
-      "url": "https://observador.pt/2026/12/04/associacao-defende-urgencia-em-garantir-a-coexistencia-entre-lobo-iberico-e-populacao/",
-      "source": "Observador",
-      "region": "Portugal",
-      "publishedAt": "2026-12-04T22:07:05+00:00",
-      "summary": "A Palombar apelou \"à calma, serenidade e não extrapolação dos conflitos entre os proprietários de animais domésticos para uma perseguição ao lobo-ibérico que se está a tornar intensiva\"",
-      "category": "Mundo"
-    },
-    {
-      "title": "Bastonário quer SNS a aproveitar melhor os enfermeiros",
-      "url": "https://observador.pt/2026/12/04/bastonario-dos-enfermeiros-quer-mais-competencias-na-doenca-cronica-e-urgencias-para-salvar-o-sns/",
-      "source": "Observador",
-      "region": "Portugal",
-      "publishedAt": "2026-12-04T22:04:41+00:00",
-      "summary": "O bastonário da Ordem dos Enfermeiros demonstrou vontade de aplicar o modelo do posto de primeira observação de enfermagem em todas as ULS do país",
-      "category": "Mundo"
-    },
-    {
-      "title": "Irão e Paquistão tentam relançar negociações de paz com EUA",
-      "url": "https://observador.pt/2026/12/04/irao-e-paquistao-tentam-relancar-negociacoes-de-paz-com-eua/",
-      "source": "Observador",
-      "region": "Portugal",
-      "publishedAt": "2026-12-04T22:04:19+00:00",
-      "summary": "\"Não procuramos qualquer tipo de acordo, sob qualquer forma ou modalidade\", declarou o Presidente norte-americano",
+      "publishedAt": "2026-12-04T22:05:00+00:00",
+      "summary": "O presidente Luiz Inácio Lula da Silva se reuniu, nesta sexta-feira (4), com o presidente da Bolívia, Rodrigo Paz. Lula e Paz se encontraram no Uruguai, onde participaram da 69ª Cúpula do Mercosul . O Brasil está interessado no acesso ao Oceano Pacífico por um corredor amazônico no norte da Bolívia, importante sobretud",
       "category": "Política"
     },
     {
@@ -164,24 +470,6 @@
       "category": "Economia"
     },
     {
-      "title": "CCXP 26: animação de “Homem-Aranha” ganha pôster oficial e data de estreia",
-      "url": "https://www.cnnbrasil.com.br/pop/ccxp-26-homem-aranha-ganha-poster-oficial-e-data-de-estreia-definitiva/",
-      "source": "CNN Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-04T21:45:11+00:00",
-      "summary": "Filme animado que fechará a trilogia que conta a história de Miles Morales será lançado nos cinemas ao redor do Brasil no dia 17 de junho",
-      "category": "Cultura"
-    },
-    {
-      "title": "É mais Maquiavel ou Tio Patinhas?",
-      "url": "https://observador.pt/newsletters/observadores-premium/e-mais-maquiavel-ou-tio-patinhas-que-tipo-de-leitor-do-observador-e/",
-      "source": "Observador",
-      "region": "Portugal",
-      "publishedAt": "2026-12-04T21:43:58+00:00",
-      "summary": "Está disponível o Zoom Out 2026. Quantos artigos leu e a que horas? Consulte os seus hábitos de consumo do Observador e descubra qual a personagem com que mais se identifica.",
-      "category": "Mundo"
-    },
-    {
       "title": "Prova dos Factos. A história dos gémeos que estudaram engenharia e vivem numa tenda em Lisboa",
       "url": "https://www.rtp.pt/noticias/pais/prova-dos-factos-a-historia-dos-gemeos-que-estudaram-engenharia-e-vivem-numa-tenda-em-lisboa_v1783473",
       "source": "RTP Notícias",
@@ -189,15 +477,6 @@
       "publishedAt": "2026-12-04T21:42:47+00:00",
       "summary": "As acampadadas pelo direito à habitação marcaram a atualidade nas últimas semanas. Mas a verdade é que há muito que as tendas existem nas ruas das principais cidades do país.",
       "category": "Mundo"
-    },
-    {
-      "title": "Trump reconhece que Huang estava despreparado durante audiência no Senado",
-      "url": "https://www.cnnbrasil.com.br/internacional/trump-reconhece-que-huang-estava-despreparado-durante-audiencia-no-senado/",
-      "source": "CNN Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-04T21:40:50+00:00",
-      "summary": "Após audiência polêmica da Nvidia no Senado americano, Trump reconhece falhas de Huang e tenta desviar foco do escândalo; Mariana Janjácomo repercute as falas do presidente para o CNN 360º",
-      "category": "Política"
     },
     {
       "title": "Carneiro acusa Governo de indiferença e saúda Presidência Aberta de Seguro",
@@ -218,15 +497,6 @@
       "category": "Esportes"
     },
     {
-      "title": "Superlua, chuva intensa de meteoros e junção de planetas ocuparão o céu noturno brasileiro no mês de dezembro",
-      "url": "https://www.cnnbrasil.com.br/ciencia/superlua-chuva-intensa-de-meteoros-e-juncao-de-planetas-ocuparao-o-ceu-noturno-brasileiro-no-mes-de-dezembro/",
-      "source": "CNN Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-04T21:36:43+00:00",
-      "summary": "Eventos astronômicos poderão ser observados a olho nu, sem auxílio de equipamentos e em todo o território nacional durante o último mês de 2026",
-      "category": "Clima"
-    },
-    {
       "title": "Brasileiro PCC amplia presença internacional em 36 países e avança em África",
       "url": "https://www.rtp.pt/noticias/mundo/brasileiro-pcc-amplia-presenca-internacional-em-36-paises-e-avanca-em-africa_n1783450",
       "source": "RTP Notícias",
@@ -234,15 +504,6 @@
       "publishedAt": "2026-12-04T21:36:15+00:00",
       "summary": "A fação criminosa brasileira Primeiro Comando da Capital (PCC) ampliou a sua presença internacional e já tem membros identificados em 36 países, incluindo três nações africanas e a Rússia, segundo um levantamento do Ministério Público de São Paulo (MPSP).",
       "category": "Mundo"
-    },
-    {
-      "title": "Trump diz que avalia nova divulgação do caso Epstein: “Território delicado”",
-      "url": "https://www.cnnbrasil.com.br/internacional/trump-diz-que-avalia-nova-divulgacao-do-caso-epstein-territorio-delicado/",
-      "source": "CNN Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-04T21:35:57+00:00",
-      "summary": "Legislação promovendo nova liberação de documentos da investigação ao público foi aprovada pelo Congresso Americano, mas depende de aval do presidente",
-      "category": "Política"
     },
     {
       "title": "Benfica de visita à Choupana. Marco Silva espera relvado em boas condições",
@@ -254,273 +515,12 @@
       "category": "Esportes"
     },
     {
-      "title": "Porto joga nos Açores frente ao Santa Clara",
-      "url": "https://www.rtp.pt/noticias/desporto/porto-joga-nos-acores-frente-ao-santa-clara_v1783469",
-      "source": "RTP Notícias",
-      "region": "Portugal",
-      "publishedAt": "2026-12-04T21:34:47+00:00",
-      "summary": "Francesco Farioli fala das dificuldades que vai encontrar frente ao quarto classificado do campeonato.",
-      "category": "Esportes"
-    },
-    {
-      "title": "PL das big techs nos permite agir na hora certa, diz presidente do Cade",
-      "url": "https://www.cnnbrasil.com.br/economia/money/tecnologia/pl-das-big-techs-nos-permite-agir-na-hora-certa-diz-presidente-do-cade/",
-      "source": "CNN Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-04T21:34:19+00:00",
-      "summary": "Em entrevista ao CNN 360°, Diogo Thomson afirma que o projeto aprovado na Câmara aumenta poderes do órgão na atuação preventiva, mas reduz força na repressão",
-      "category": "Política"
-    },
-    {
-      "title": "Portugueses foram menos ao cinema e aos museus em 2025",
-      "url": "https://www.rtp.pt/noticias/cultura/portugueses-foram-menos-ao-cinema-e-aos-museus-em-2025_v1783468",
-      "source": "RTP Notícias",
-      "region": "Portugal",
-      "publishedAt": "2026-12-04T21:33:47+00:00",
-      "summary": "Os portugueses foram menos ao cinema e aos museus no ano passado, mas a cultura ganha peso na nossa economia.",
-      "category": "Economia"
-    },
-    {
-      "title": "Seleção feminina decide este sábado acesso ao Mundial",
-      "url": "https://www.rtp.pt/noticias/desporto/selecao-feminina-decide-este-sabado-acesso-ao-mundial_v1783467",
-      "source": "RTP Notícias",
-      "region": "Portugal",
-      "publishedAt": "2026-12-04T21:32:47+00:00",
-      "summary": "A seleção feminina de futebol joga a segunda mão do play-off de acesso ao Mundial. Depois da derrota por 2-1 em Guimarães, Portugal precisa de vencer na Islândia. O jogo é transmitido em direto na RTP, a partir das 14 horas.",
-      "category": "Esportes"
-    },
-    {
-      "title": "Seguro garante que não pediu privilégios na viagem de comboio até Beja",
-      "url": "https://www.rtp.pt/noticias/pais/seguro-garante-que-nao-pediu-privilegios-na-viagem-de-comboio-ate-beja_v1783466",
-      "source": "RTP Notícias",
-      "region": "Portugal",
-      "publishedAt": "2026-12-04T21:31:47+00:00",
-      "summary": "O presidente da República garante que não pediu nenhum privilégio e foi surpreendido por ter viajado num comboio reparado e limpo no Alentejo.",
-      "category": "Política"
-    },
-    {
-      "title": "Doze seguranças privados detidos em Lisboa por suspeitas de agressões",
-      "url": "https://www.rtp.pt/noticias/pais/doze-segurancas-privados-detidos-em-lisboa-por-suspeitas-de-agressoes_v1783465",
-      "source": "RTP Notícias",
-      "region": "Portugal",
-      "publishedAt": "2026-12-04T21:28:48+00:00",
-      "summary": "Doze seguranças privados foram detidos esta madrugada pela PSP em Lisboa por suspeitas de agressões a dezenas de jovens turistas.",
-      "category": "Mundo"
-    },
-    {
-      "title": "Montenegro critica \"especulação\" sobre reunião com Seguro",
-      "url": "https://observador.pt/2026/12/04/tudo-o-que-se-disser-sobre-reunioes-e-especulacao-montenegro-destaca-recato-e-confidencialidade-de-encontros-com-seguro/",
-      "source": "Observador",
-      "region": "Portugal",
-      "publishedAt": "2026-12-04T21:27:48+00:00",
-      "summary": "Numa cerimónia de homenagem a Sá Carneiro, primeiro-ministro defende que o fundador do PSD \"seria convergente\" com rumo do Governo. Sobre reuniões com Seguro, condena \"especulação\".",
-      "category": "Política"
-    },
-    {
-      "title": "No Uruguai, Brasil defende responsabilidade fiscal com “justiça social”",
-      "url": "https://www.cnnbrasil.com.br/politica/no-uruguai-brasil-defende-responsabilidade-fiscal-com-justica-social/",
-      "source": "CNN Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-04T21:27:06+00:00",
-      "summary": "Presidente Lula (PT) recebeu nesta sexta-feira (4) o Prêmio Pepe Mujica para Integração e Democracia em Montevidéu, no Uruguai",
-      "category": "Política"
-    },
-    {
-      "title": "Último dia da Presidência Aberta dedicado aos idosos mais isolados",
-      "url": "https://www.rtp.pt/noticias/politica/ultimo-dia-da-presidencia-aberta-dedicado-aos-idosos-mais-isolados_v1783464",
-      "source": "RTP Notícias",
-      "region": "Portugal",
-      "publishedAt": "2026-12-04T21:26:47+00:00",
-      "summary": "\"Mais discreto\" ou \"mais visível\", o presidente da República garante que vai \"ultrapassar os obstáculos\".",
-      "category": "Política"
-    },
-    {
       "title": "Lula recebe prêmio no Uruguai e fala em derrotar a extrema-direita",
       "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-recebe-premio-no-uruguai-e-fala-em-derrotar-extrema-direita",
       "source": "Agência Brasil",
       "region": "Brasil",
       "publishedAt": "2026-12-04T21:26:00+00:00",
       "summary": "O presidente Luiz Inácio Lula da Silva recebeu, nesta sexta-feira (4), o Prêmio José Pepe Mujica durante sua passagem pelo Uruguai. Lula participou da 69ª Cúpula do Mercosul e, depois, foi à Esplanada do Palácio Municipal, em Montevidéu. Em sua fala ao público presente, Lula falou em derrotar a extrema-direita no conti",
-      "category": "Política"
-    },
-    {
-      "title": "21h. Eisenkot espera formar Governo na próxima semana",
-      "url": "https://observador.pt/programas/noticiario/as-noticias-das-21h-1836/",
-      "source": "Observador",
-      "region": "Portugal",
-      "publishedAt": "2026-12-04T21:25:42+00:00",
-      "summary": "Líder do partido Yashar! admite a realização de eleições antecipadas caso não consiga reunir uma maioria parlamentar. Ainda, António José Seguro mantém silêncio sobre conversas com primeiro ministro.",
-      "category": "Política"
-    },
-    {
-      "title": "Nature Medicine reúne 11 pesquisas mais promissoras até 2027",
-      "url": "https://www.cnnbrasil.com.br/saude/nature-medicine-reune-11-pesquisas-mais-promissoras-ate-2027/",
-      "source": "CNN Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-04T21:08:31+00:00",
-      "summary": "Estudo destaca vacinas personalizadas uso de inteligência artificial em exames e tratamentos inovadores de dose única",
-      "category": "Ciência & Tech"
-    },
-    {
-      "title": "Britânico inspirado na série de TV “Dexter” é preso por assassinato brutal",
-      "url": "https://www.cnnbrasil.com.br/internacional/britanico-inspirado-na-serie-de-tv-dexter-e-preso-por-assassinato-brutal/",
-      "source": "CNN Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-04T20:56:43+00:00",
-      "summary": "Benjamin Day, estudante de 20 anos, atraiu Maria Saceanu, de 24, para um quarto forrado com plástico e a esfaqueou 78 vezes na cidade de Birmingham",
-      "category": "Mundo"
-    },
-    {
-      "title": "Planalto confirma Roger Waters na cerimônia de posse de Lula",
-      "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/planalto-confirma-roger-waters-na-cerimonia-de-posse-de-lula",
-      "source": "Agência Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-04T20:56:00+00:00",
-      "summary": "O governo brasileiro confirmou a participação do músico e cantor Roger Waters como uma das atrações culturais da cerimônia de posse do quarto mandato do presidente Luiz Inácio Lula da Silva , que ocorrerá em 5 de janeiro de 2027, em Brasília. Roger Waters é cofundador da banda de rock inglesa Pink Floyd, que começou a ",
-      "category": "Política"
-    },
-    {
-      "title": "Russell Brand recorre da condenação a dez anos de prisão",
-      "url": "https://observador.pt/2026/12/04/russell-brand-recorre-da-condenacao-a-dez-anos-de-prisao-por-violacao-e-agressao-sexual-no-reino-unido/",
-      "source": "Observador",
-      "region": "Portugal",
-      "publishedAt": "2026-12-04T20:54:48+00:00",
-      "summary": "\"Estamos cientes de que Russell Brand apresentou um recurso contra a sua condenação e sentença\", informou um porta-voz da Polícia Metropolitana",
-      "category": "Ciência & Tech"
-    },
-    {
-      "title": "Governo russo quer aumentar em 30% pagamento a combatentes",
-      "url": "https://observador.pt/programas/a-guerra-traduzida/governo-russo-quer-aumentar-em-30-pagamento-a-combatentes/",
-      "source": "Observador",
-      "region": "Portugal",
-      "publishedAt": "2026-12-04T20:52:01+00:00",
-      "summary": "O Ministério da Defesa da Rússia propõe aumentar em mais de 30%, a partir de 1 de janeiro, o pagamento único aos homens que assinem contratos com o exército russo para combater na Ucrânia.",
-      "category": "Política"
-    },
-    {
-      "title": "Ucrânia anuncia reconquista de 37 localidades",
-      "url": "https://observador.pt/programas/a-guerra-traduzida/ucrania-anuncia-reconquista-de-37-localidades/",
-      "source": "Observador",
-      "region": "Portugal",
-      "publishedAt": "2026-12-04T20:52:01+00:00",
-      "summary": "As forças ucranianas anunciaram a libertação de 37 localidades e a recuperação de 875 quilómetros quadrados numa operação de dez meses na direção de Oleksandrivskyi.",
-      "category": "Mundo"
-    },
-    {
-      "title": "SNS quer manter barreiras nos cuidados transfronteiriços",
-      "url": "https://observador.pt/2026/12/04/diretor-executivo-do-sns-defende-manutencao-de-barreiras-aos-cuidados-de-saude-transfronteiricos/",
-      "source": "Observador",
-      "region": "Portugal",
-      "publishedAt": "2026-12-04T20:51:57+00:00",
-      "summary": "O responsável referiu que esta questão já foi analisada e foram identificadas \"várias barreiras que podem justificar esta diferença entre aquilo que é o espírito da lei e o que é a experiência concreta dos utentes\"",
-      "category": "Mundo"
-    },
-    {
-      "title": "STF analisa lei que pode reduzir penas de Bolsonaro",
-      "url": "https://observador.pt/2026/12/04/supremo-tribunal-federal-brasileiro-analisa-lei-que-pode-reduzir-penas-de-bolsonaro-e-condenados-do-8-janeiro/",
-      "source": "Observador",
-      "region": "Portugal",
-      "publishedAt": "2026-12-04T20:50:18+00:00",
-      "summary": "A Lei da Dosimetria, promulgada em maio após o Congresso chumbar o veto do Presidente, Lula da Silva, altera o Código Penal brasileiro e a legislação de execução penal",
-      "category": "Política"
-    },
-    {
-      "title": "“Injustificadas”, diz Lula sob restrições da Europa a carne, frango e mel",
-      "url": "https://www.cnnbrasil.com.br/agro/injustificadas-diz-lula-sob-restricoes-da-europa-a-carne-frango-e-mel/",
-      "source": "CNN Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-04T20:48:01+00:00",
-      "summary": "Presidente afirmou que medidas comerciais do bloco europeu prejudicam exportações sul-americanas e cobrou união entre os países do Mercosul",
-      "category": "Política"
-    },
-    {
-      "title": "Governo do Rio compra mil fuzis israelenses para PM",
-      "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/governo-do-rio-compra-mil-fuzis-israelenses-para-pm",
-      "source": "Agência Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-04T20:47:00+00:00",
-      "summary": "A Polícia Militar do Rio de Janeiro publicou nesta sexta-feira (4) a compra de mil novos fuzis calibre 7,62, no valor de R$ 10,1 milhões. Os armamentos, fabricados pela empresa israelense Israel Weapon Industries (IWI), devem ser entregues no primeiro semestre de 2027. A aquisição faz parte do processo de modernização ",
-      "category": "Política"
-    },
-    {
-      "title": "Milho, soja e trigo fecham em queda na Bolsa de Chicago",
-      "url": "https://www.cnnbrasil.com.br/agro/milho-soja-e-trigo-fecham-em-queda-na-bolsa-de-chicago/",
-      "source": "CNN Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-04T20:32:52+00:00",
-      "summary": "Commodities são pressionadas por realização de lucros e oferta elevada nos Estados Unidos, enquanto restrições aos embarques no Mar Negro seguem no radar do mercado",
-      "category": "Economia"
-    },
-    {
-      "title": "Acordos com países parceiros podem ser afetados por “racha” no Mercosul",
-      "url": "https://www.cnnbrasil.com.br/economia/money/mercado/acordos-com-paises-parceiros-podem-ser-afetados-por-racha-no-mercosul/",
-      "source": "CNN Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-04T20:30:27+00:00",
-      "summary": "Segundo o analista de Economia Gabriel Monteiro, ao Bastidores CNN, a união aduaneira vivia o seu melhor momento na história, com diversos acordos sendo costurados mundo afora",
-      "category": "Economia"
-    },
-    {
-      "title": "EUA: Hackers ligados ao Irã roubam dados de prisões e fazem ameaça de bomba",
-      "url": "https://www.cnnbrasil.com.br/internacional/eua-hackers-ligados-ao-ira-roubam-dados-de-prisoes-e-fazem-ameaca-de-bomba/",
-      "source": "CNN Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-04T20:28:46+00:00",
-      "summary": "Grupo também compartilhou fotografias, vídeos de câmeras corporais, mensagens de texto com data e hora entre detentos e contatos externos",
-      "category": "Esportes"
-    },
-    {
-      "title": "Ministério das Mulheres lança guia contra misoginia nas redes sociais",
-      "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/ministerio-das-mulheres-lanca-guia-contra-misoginia-nas-redes-sociais",
-      "source": "Agência Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-04T20:28:00+00:00",
-      "summary": "O Ministério das Mulheres lançou nesta sexta-feira (4) um guia para orientar a imprensa sobre o enfrentamento da misoginia nas redes sociais. O objetivo é orientar jornalistas, comunicadores populares, produtores de conteúdo e profissionais que atuam nas questões de gênero para que não amplifiquem discursos de ódio. As",
-      "category": "Mundo"
-    },
-    {
-      "title": "Balança comercial tem segundo maior superávit para meses de novembro",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/balanca-comercial-tem-segundo-maior-superavit-para-meses-de-novembro",
-      "source": "Agência Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-04T20:20:00+00:00",
-      "summary": "A balança comercial brasileira registrou superávit de US$ 7,66 bilhões em novembro, 33% a mais do que o verificado no mesmo mês de 2025 (US$ 5,76 bilhões). O valor é o segundo melhor para o mês desde o início da série histórica, em 1989. Só perde para novembro de 2023, quando o saldo comercial ficou positivo em US$ 8,7",
-      "category": "Mundo"
-    },
-    {
-      "title": "Resolução prevê etapas para criar Plano Nacional de Minerais Críticos",
-      "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/resolucao-preve-etapas-para-criar-plano-nacional-de-minerais-criticos",
-      "source": "Agência Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-04T20:17:00+00:00",
-      "summary": "O governo federal publicou nesta sexta-feira (4) no Diário Oficial da União (DOU) as três primeiras resoluções do Conselho Nacional para a Industrialização de Minerais Críticos e Estratégicos (CIMCE), responsável por coordenar a implementação da Política Nacional de Minerais Críticos e Estratégicos (PNMCE). As normas a",
-      "category": "Política"
-    },
-    {
-      "title": "Comissão de Anistia reconhece perseguição à população LGBT na ditadura",
-      "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/comissao-anistia-reconhece-perseguicao-populacao-lgbtqia-na-ditadura",
-      "source": "Agência Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-04T19:41:00+00:00",
-      "summary": "A Comissão de Anistia, órgão colegiado do Ministério dos Direitos Humanos e da Cidadania (MDHC), reconheceu nesta sexta-feira (4) a perseguição política e institucional do Estado brasileiro a pessoas LGBTQIA+ durante o período da ditadura militar e concedeu anistia política coletiva às vítimas. A decisão representa ava",
-      "category": "Mundo"
-    },
-    {
-      "title": "Justiça determina que PF investigue incêndios criminosos no Pará",
-      "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/justica-determina-que-pf-investigue-incendios-criminosos-no-para",
-      "source": "Agência Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-04T19:34:00+00:00",
-      "summary": "A Justiça determinou que a Polícia Federal (PF) investigue os incêndios florestais no Pará, que podem ter como principal origem a ação de criminosos. O estado teve o maior número de queimadas do país em novembro, com 14.582 focos de fogo . A mesma decisão também obriga o governo do estado a divulgar, todos os dias, dad",
-      "category": "Política"
-    },
-    {
-      "title": "Moraes vota a favor da Lei da Dosimetria e placar está 4 a 0 no STF",
-      "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/moraes-vota-favor-da-lei-da-dosimetria-e-placar-esta-4-0-no-stf",
-      "source": "Agência Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-04T19:14:00+00:00",
-      "summary": "O ministro do Supremo Tribunal Federal (STF) Alexandre de Moraes votou, nesta sexta-feira (4), a favor da Lei da Dosimetria. Ele julgou “improcedentes” as quatros ações diretas de inconstitucionalidade (ADIs) que questionam a norma que reduz a pena para condenados por crimes contra a democracia. Os ministros Dias Toffo",
       "category": "Política"
     }
   ],
