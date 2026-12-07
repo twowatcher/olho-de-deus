@@ -1,365 +1,491 @@
 {
-  "updatedAt": "2026-12-06T20:25:32.538899+00:00",
+  "updatedAt": "2026-12-07T02:29:45.805872+00:00",
   "items": [
     {
-      "title": "Famalicão - Académico de Viseu",
-      "url": "https://www.rtp.pt/noticias/desporto/famalicao-academico-de-viseu_e1783748",
-      "source": "RTP Notícias",
+      "title": "2h. Açores vai continuar sob alerta nos próximos dias",
+      "url": "https://observador.pt/programas/noticiario/as-noticias-das-2h-2490/",
+      "source": "Observador",
       "region": "Portugal",
-      "publishedAt": "2026-12-06T20:18:38+00:00",
-      "summary": "Registo em direto dos principais lances desta partida da 13.ª jornada da I Liga.",
-      "category": "Esportes"
+      "publishedAt": "2026-12-07T02:16:17+00:00",
+      "summary": "IPMA emitiu aviso amarelo para as ilhas do Grupo Central e Ocidental do arquipélago. Ainda, movimento Acampada Lisboa vai voltar a pernoitar nas ruas da cidade no próximo domingo.",
+      "category": "Mundo"
     },
     {
-      "title": "Marta se emociona ao promover cinebiografia na CCXP 26: “A ficha não caiu”",
-      "url": "https://www.cnnbrasil.com.br/pop/cinema/marta-se-emociona-ao-promover-cinebiografia-na-ccxp-26-a-ficha-nao-caiu/",
+      "title": "'Os ucranianos querem acabar com a guerra', diz Zelensky sobre possível encontro com Putin organizado por Lula",
+      "url": "https://g1.globo.com/fantastico/noticia/2026/12/06/os-ucranianos-querem-acabar-com-a-guerra-diz-zelensky-sobre-possivel-encontro-com-putin-organizado-por-lula.ghtml",
+      "source": "G1",
+      "region": "Brasil",
+      "publishedAt": "2026-12-07T02:08:35+00:00",
+      "summary": "Zelensky diz que aceitaria encontrar Putin caso presidente Lula organize reunião O presidente da Ucrânia, Volodymyr Zelensky, afirmou que aceitaria participar de um encontro com o presidente russo, Vladimir Putin, caso a reunião fosse organizada pelo presidente Luiz Inácio Lula da Silva. A declaração foi dada em entrev",
+      "category": "Política"
+    },
+    {
+      "title": "Câmeras mostram tiroteio de 15 minutos entre Bope e PM que matou policial no Rio",
+      "url": "https://g1.globo.com/fantastico/noticia/2026/12/06/cameras-mostram-tiroteio-de-15-minutos-entre-bope-e-pm-que-matou-policial-no-rio.ghtml",
+      "source": "G1",
+      "region": "Brasil",
+      "publishedAt": "2026-12-07T01:57:17+00:00",
+      "summary": "Imagens inéditas mostram PMs atirando contra PMs por 15 minutos no escuro Um tiroteio entre policiais do Batalhão de Operações Especiais (Bope) e do 18º Batalhão da Polícia Militar (BPM) terminou com um agente morto e outros cinco feridos em Jacarepaguá, na Zona Sudoeste do Rio de Janeiro. O confronto aconteceu na madr",
+      "category": "Mundo"
+    },
+    {
+      "title": "Paulo Dantas renuncia ao governo de Alagoas a um mês do fim do mandato",
+      "url": "https://www.cnnbrasil.com.br/politica/paulo-dantas-renuncia-ao-governo-de-alagoas-a-um-mes-do-fim-do-mandato/",
       "source": "CNN Brasil",
       "region": "Brasil",
-      "publishedAt": "2026-12-06T20:18:37+00:00",
-      "summary": "Jogadora brasileira, eleita seis vezes a melhor do mundo, terá sua trajetória narrada no cinema por Alice Carvalho e Ieda Santana",
+      "publishedAt": "2026-12-07T01:50:11+00:00",
+      "summary": "Governador deixou o cargo, neste domingo (6), e o presidente da Assembleia Legislativa, Marcelo Victor, assume a gestão; Dantas enviou uma carta avisando da renúncia",
+      "category": "Política"
+    },
+    {
+      "title": "CCXP 26 encerra com “Avenida Brasil 2”, “Harry Potter” e anúncios para 2027",
+      "url": "https://www.cnnbrasil.com.br/pop/ccxp-26-encerra-com-avenida-brasil-2-harry-potter-e-anuncios-para-2027/",
+      "source": "CNN Brasil",
+      "region": "Brasil",
+      "publishedAt": "2026-12-07T01:32:42+00:00",
+      "summary": "Evento de cultura geek aconteceu ao longo dos dias 3, 4, 5 e 6 de dezembro no São Paulo Expo, na zona sul da capital paulista; próxima edição da feira já tem data marcada",
       "category": "Cultura"
     },
     {
-      "title": "'Natal Cultural' terá apresentações musicais e descida do Papai Noel de tirolesa em Avaré",
-      "url": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/06/natal-cultural-tera-apresentacoes-musicais-e-descida-do-papai-noel-de-tirolesa-em-avare.ghtml",
-      "source": "G1",
+      "title": "CCXP 26: série de “Harry Potter” terá cenas inéditas que não estão no livro",
+      "url": "https://www.cnnbrasil.com.br/pop/streaming/ccxp-26-serie-de-harry-potter-tera-cenas-ineditas-que-nao-estao-no-livro/",
+      "source": "CNN Brasil",
       "region": "Brasil",
-      "publishedAt": "2026-12-06T20:16:14+00:00",
-      "summary": "Natal Cultural de Avaré conta com a tradicional descida do Papai Noel na tirolesa Divulgação A programação de Natal em Avaré (SP) contará com apresentações musicais e atrações culturais entre os dias 14 e 18 de dezembro. O Natal Cultural terá atividades gratuitas em espaços públicos da cidade, com destaque para a tradi",
-      "category": "Ciência & Tech"
-    },
-    {
-      "title": "Goiânia é a única cidade do Brasil entre os dez destinos globais em alta para 2027, diz pesquisa",
-      "url": "https://g1.globo.com/go/goias/noticia/2026/12/06/goiania-e-a-unica-cidade-do-brasil-entre-os-dez-destinos-globais-em-alta-para-2027-diz-pesquisa.ghtml",
-      "source": "G1",
-      "region": "Brasil",
-      "publishedAt": "2026-12-06T20:12:39+00:00",
-      "summary": "Monumento da praça do Ratinho Joabe Mendonça/Prefeitura de Goiânia Goiânia é a única cidade do Brasil que aparece na lista que reúne 10 destinos globais em alta para 2027. Os dados são da pesquisa anual realizada pela Booking.com. A lista traz viagens que estão saindo do roteiro, guiadas pelo humor, moldadas pelo orçam",
-      "category": "Ciência & Tech"
-    },
-    {
-      "title": "As notícias das 20h",
-      "url": "https://observador.pt/programas/noticiario/as-noticias-das-20h-2103/",
-      "source": "Observador",
-      "region": "Portugal",
-      "publishedAt": "2026-12-06T20:11:25+00:00",
-      "summary": "As notícias na Rádio Observador. Aconteça o que acontecer.",
-      "category": "Mundo"
-    },
-    {
-      "title": "Homem sem habilitação e com sinais de embriaguez atropela criança e é preso no DF; veja VÍDEO",
-      "url": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/06/homem-sem-habilitacao-e-com-sinais-de-embriaguez-atropela-crianca-e-e-preso-no-df-veja-video.ghtml",
-      "source": "G1",
-      "region": "Brasil",
-      "publishedAt": "2026-12-06T20:11:06+00:00",
-      "summary": "VÍDEO: homem sem CNH e com sinais de embriaguez atropela criança no DF Um homem de 40 anos foi detido na noite deste sábado (5) após atropelar uma criança de 3 anos em Samambaia Norte, no Distrito Federal. Segundo a Polícia Militar, o motorista apresentava sinais visíveis de embriaguez e não tinha Carteira Nacional de ",
+      "publishedAt": "2026-12-07T01:30:40+00:00",
+      "summary": "Os dois primeiros episódios do seriado ambientado no universo mágico estão previstos para serem lançados na HBO no dia 25 de dezembro às 5h (horário de Brasília)",
       "category": "Cultura"
     },
     {
-      "title": "Para vencer gargalos de transporte e ampliar renda, indígenas do Vale do Javari buscam modelos de pesca no Peru",
-      "url": "https://g1.globo.com/am/amazonas/noticia/2026/12/06/para-vencer-gargalos-de-transporte-e-ampliar-renda-indigenas-do-vale-do-javari-buscam-modelos-de-pesca-no-peru.ghtml",
-      "source": "G1",
-      "region": "Brasil",
-      "publishedAt": "2026-12-06T20:10:19+00:00",
-      "summary": "Pesca do pirarucu no Vale do Javari Divulgação Uma comitiva com 23 representantes indígenas, pesquisadores e técnicos do governo federal participou de uma missão no Peru para conhecer modelos de beneficiamento e comercialização do pirarucu. Realizado entre 23 de novembro e 1º de dezembro, o intercâmbio busca alternativ",
-      "category": "Política"
-    },
-    {
-      "title": "Alerta de tempestade prevê chuva de até 100 mm e ventos de 100 km/h em MS; veja municípios",
-      "url": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/06/alerta-de-tempestade-preve-chuva-de-ate-100-mm-e-ventos-de-100-kmh-em-ms-veja-municipios.ghtml",
-      "source": "G1",
-      "region": "Brasil",
-      "publishedAt": "2026-12-06T20:06:38+00:00",
-      "summary": "Campo Grande segue sob alerta de tempestade Ana Karla Flores Mato Grosso do Sul está sob alerta para tempestades com chuvas e ventos intensos nesta segunda-feira (7). De acordo com o Instituto Nacional de Meteorologia (Inmet), há previsão de acumulado de até 100 milímetros por dia, rajadas de até 100 km/h e possibilida",
-      "category": "Clima"
-    },
-    {
-      "title": "Motociclista se arrastou para pedir socorro antes de morrer após fuga de motorista em acidente na RJ-102, dizem testemunhas",
-      "url": "https://g1.globo.com/rj/regiao-dos-lagos/noticia/2026/12/06/motociclista-se-arrastou-para-pedir-socorro-antes-de-morrer-apos-fuga-de-motorista-em-acidente-na-rj-102-dizem-testemunhas.ghtml",
-      "source": "G1",
-      "region": "Brasil",
-      "publishedAt": "2026-12-06T20:06:36+00:00",
-      "summary": "Motociclista conseguiu pedir ajuda após fuga de motorista, mas acabou morreu no local do acidente na RJ-102, em Cabo Frio Polícia Militar Testemunhas de um acidente na RJ-102, em Cabo Frio, na Região dos Lagos do Rio, relataram à Polícia Militar que um motociclista precisou se arrastar para pedir socorro, mesmo com as ",
-      "category": "Clima"
-    },
-    {
-      "title": "Foi pênalti? Comentarista analisa lance polêmico em Grêmio x Palmeiras",
-      "url": "https://www.cnnbrasil.com.br/esportes/futebol/copa-do-brasil/foi-penalti-comentarista-analisa-lance-polemico-em-gremio-x-palmeiras/",
+      "title": "Fiscais da Fuvest acham óculos inteligente e celular escondido em banheiro",
+      "url": "https://www.cnnbrasil.com.br/educacao/fiscais-da-fuvest-acham-oculos-inteligente-e-celular-escondido-em-banheiro/",
       "source": "CNN Brasil",
       "region": "Brasil",
-      "publishedAt": "2026-12-06T20:03:04+00:00",
-      "summary": "Comentarista de arbitragem do Prime Video detalha a jogada que levou à penalidade máxima para o Alviverde na decisão da Copa do Brasil",
+      "publishedAt": "2026-12-07T01:27:29+00:00",
+      "summary": "Segunda fase registrou abstenção de 6,5%, número superior ao percentual do ano anterior; pelo menos três alunos foram flagrados com equipamentos eletrônicos",
       "category": "Mundo"
     },
     {
-      "title": "\"Eu consegui\": Eisenkot forma governo em Israel",
-      "url": "https://observador.pt/2026/12/06/eu-consegui-eisenkot-forma-governo-minoritario-em-israel-e-abre-porta-a-saida-de-netanyahu/",
+      "title": "Astronauta da Artemis 2 conta como foi chegar à Lua e revela perrengue com banheiro no espaço",
+      "url": "https://g1.globo.com/fantastico/noticia/2026/12/06/astronauta-da-artemis-2-conta-como-foi-chegar-a-lua-e-revela-perrengue-com-banheiro-no-espaco.ghtml",
+      "source": "G1",
+      "region": "Brasil",
+      "publishedAt": "2026-12-07T01:20:42+00:00",
+      "summary": "Fantástico faz entrevista exclusiva com piloto da missão Artemis 2: \"Parece ficção científica\" O astronauta americano Victor Glover, um dos quatro tripulantes da Artemis 2, missão que levou seres humanos de volta às proximidades da Lua depois de mais de 50 anos, esteve em São Paulo (SP) nesta semana e concedeu uma entr",
+      "category": "Ciência & Tech"
+    },
+    {
+      "title": "1h Marine Le Pen anuncia aliança entre França, Itália e Espanha para dar uma nova direção à UE",
+      "url": "https://www.rtp.pt/noticias/noticiario-antena1/1h-marine-le-pen-anuncia-alianca-entre-franca-italia-e-espanha-para-dar-uma-nova-direcao-a-ue_a1_1783822",
+      "source": "RTP Notícias",
+      "region": "Portugal",
+      "publishedAt": "2026-12-07T01:17:01+00:00",
+      "summary": "",
+      "category": "Mundo"
+    },
+    {
+      "title": "1h. Acampada Lisboa volta a pernoitar no próximo domingo",
+      "url": "https://observador.pt/programas/noticiario/as-noticias-da-1h-2467/",
       "source": "Observador",
       "region": "Portugal",
-      "publishedAt": "2026-12-06T20:01:51+00:00",
-      "summary": "Gadi Eisenkot já havia admitido formar governo com a ajuda dos partidos árabes",
+      "publishedAt": "2026-12-07T01:12:53+00:00",
+      "summary": "Manifestantes não adiantam o local da pernoita nem detalhes sobre as atividades planeadas. Ainda, Iniciativa Liberal diz que privatização total da TAP é boa notícia para os contribuintes portugueses.",
+      "category": "Mundo"
+    },
+    {
+      "title": "Mulheres afegãs protestam em SP contra segregação imposta pelo Talibã",
+      "url": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/ativistas-afegas-protestam-em-sao-paulo-contra-apartheid-de-genero/",
+      "source": "CNN Brasil",
+      "region": "Brasil",
+      "publishedAt": "2026-12-07T01:12:35+00:00",
+      "summary": "Manifestação no Masp reúne petição com mais de 170 mil assinaturas para pressionar por posicionamento do governo brasileiro",
       "category": "Política"
     },
     {
-      "title": "De Icoaraci para a CCXP: pai e filha paraenses lançam nova edição de HQ inspirada em brincadeira de infância",
-      "url": "https://g1.globo.com/pa/para/noticia/2026/12/06/de-icoaraci-para-a-ccxp-pai-e-filha-paraenses-lancam-nova-edicao-de-hq-inspirada-em-brincadeira-de-infancia.ghtml",
-      "source": "G1",
-      "region": "Brasil",
-      "publishedAt": "2026-12-06T20:01:48+00:00",
-      "summary": "CCXP: Pai e filha paraenses, Alexandre e Aniele Nascimento lançam 2ª edição do 'Capitão Cão', em São Paulo. Arquivo Pessoal Uma brincadeira de criança que começou no sofá de uma casa em Icoaraci, distrito de Belém. Foi assim que começou a ideia para criar o \"Capitão Cão\", universo em quadrinhos criado pelo quadrinista ",
-      "category": "Mundo"
-    },
-    {
-      "title": "Empresário impressiona ao mostrar lago durante temporal enquanto pilotava lancha: ‘Não vê mais nada’.",
-      "url": "https://g1.globo.com/go/goias/noticia/2026/12/06/empresario-impressiona-ao-mostrar-lago-durante-temporal-enquanto-pilotava-lancha-nao-ve-mais-nada.ghtml",
-      "source": "G1",
-      "region": "Brasil",
-      "publishedAt": "2026-12-06T20:00:21+00:00",
-      "summary": "Empresário impressiona ao mostrar lago durante temporal enquanto pilotava lancha O empresário Rodrigo Calaça registrou o momento em que foi surpreendido por um forte temporal enquanto pilotava uma lancha em um lago no Lago Serra da Mesa, no norte de Goiás. O vídeo, compartilhado nas redes sociais, mostra a intensidade ",
-      "category": "Clima"
-    },
-    {
-      "title": "Ex-padre condenado: vítimas fazem apelo por resposta da Igreja Católica a casos de abuso sexual",
-      "url": "https://g1.globo.com/ac/acre/noticia/2026/12/06/ex-padre-condenado-vitimas-fazem-apelo-por-resposta-da-igreja-catolica-a-casos-de-abuso-sexual.ghtml",
-      "source": "G1",
-      "region": "Brasil",
-      "publishedAt": "2026-12-06T20:00:01+00:00",
-      "summary": "Carta e relato inédito: vítimas cobram resposta da igreja a casos de abuso sexual “Reverendíssimo Dom Antônio Fontenelle, escrevemos-lhes nesse início de seu ministério, como administrador da Diocese de Rio Branco, fazemos movidos por um sentimento que resiste, apesar de tudo, a esperança. Somos sobreviventes de abuso ",
-      "category": "Mundo"
-    },
-    {
-      "title": "Moradora da Rocinha vê obra de contenção ser concluída após perder quase tudo em temporal",
-      "url": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/06/moradora-da-rocinha-ve-obra-de-contencao-ser-concluida-apos-perder-quase-tudo-em-temporal.ghtml",
-      "source": "G1",
-      "region": "Brasil",
-      "publishedAt": "2026-12-06T20:00:00+00:00",
-      "summary": "Prefeitura entrega obras de contenção de encostas na Rocinha Tarso Ghelli e Beto Soares/Prefeitura do Rio Uma moradora da localidade da Roupa Suja, na Rocinha, Zona Sul do Rio, perdeu praticamente tudo dentro de casa depois que a água da chuva invadiu o imóvel em fevereiro deste ano. A força da enxurrada destruiu uma p",
-      "category": "Clima"
-    },
-    {
-      "title": "Jorge Jesus: Primeiro a final four da Liga das Nações e depois a qualificação para o Euro2028",
-      "url": "https://www.rtp.pt/noticias/selecao-nacional/jorge-jesus-primeiro-a-final-four-da-liga-das-nacoes-e-depois-a-qualificacao-para-o-euro2028_d1783784",
+      "title": "0h MNE confirma desaparecimento de três tripulantes portugueses da aeronave que caiu na Galiza",
+      "url": "https://www.rtp.pt/noticias/noticiario-antena1/0h-mne-confirma-desaparecimento-de-tres-tripulantes-portugueses-da-aeronave-que-caiu-na-galiza_a1_1783821",
       "source": "RTP Notícias",
       "region": "Portugal",
-      "publishedAt": "2026-12-06T19:59:57+00:00",
-      "summary": "O Selecionador Nacional afirmou que Portugal será sempre o favorito em qualquer grupo da fase de qualificação para o Euro2028 e assumiu que, para já, o objetivo é a ‘final four’ da Liga das Nações.",
-      "category": "Economia"
-    },
-    {
-      "title": "Mulher é flagrada tentando entrar com maconha escondida em embalagem de fumo em presídio de Capela do Alto",
-      "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/06/droga-penitenciaria-em-capela-do-alto.ghtml",
-      "source": "G1",
-      "region": "Brasil",
-      "publishedAt": "2026-12-06T19:58:57+00:00",
-      "summary": "Droga apreendida com mulher tentando levar ao marido em penitenciária de Capela do Alto (SP) Divulgação/Penitenciária de Capela do Alto Uma mulher de 45 anos foi flagrada tentando entrar com uma porção de maconha escondida em uma embalagem de fumo na Penitenciária II \"Dr. Ênio Mendes Júnior\", em Capela do Alto (SP), ne",
+      "publishedAt": "2026-12-07T01:11:01+00:00",
+      "summary": "",
       "category": "Mundo"
     },
     {
-      "title": "VÍDEO: Após rompimento de adutora, telhado de imóvel desaba em Porto da Folha",
-      "url": "https://g1.globo.com/se/sergipe/noticia/2026/12/06/rompimento-adutora-desaba-porto-da-folha.ghtml",
+      "title": "'Tem um menino aqui de sete meses, tá sem leite': o drama de migrantes na travessia aos EUA",
+      "url": "https://g1.globo.com/fantastico/noticia/2026/12/06/tem-um-menino-aqui-de-sete-meses-ta-sem-leite-o-drama-de-migrantes-na-travessia-aos-eua.ghtml",
       "source": "G1",
       "region": "Brasil",
-      "publishedAt": "2026-12-06T19:58:41+00:00",
-      "summary": "Telhado desaba e casa inunda em Porto da Folha, após rompimento de adutora Após o novo rompimento da Adutora do Semiárido, em Porto da Folha, neste domingo (6), o telhado de uma granja anexa à uma residência desabou. ✅ Clique aqui para seguir o canal do g1 SE no WhatsApp Segundo a Defesa Civil do município, a água da a",
+      "publishedAt": "2026-12-07T00:59:52+00:00",
+      "summary": "Coiote cobra mais de R$ 100 mil para levar brasileiros ilegalmente aos EUA Uma investigação da Polícia Federal revelou os bastidores de uma rede internacional de contrabando de migrantes que levou 623 pessoas ilegalmente do Brasil para os Estados Unidos. O esquema era comandado, segundo os investigadores, por Wenderson",
       "category": "Mundo"
     },
     {
-      "title": "Eisenkot anuncia ter condições para formar novo Governo de Israel",
-      "url": "https://www.rtp.pt/noticias/mundo/eisenkot-anuncia-ter-condicoes-para-formar-novo-governo-de-israel_n1783781",
-      "source": "RTP Notícias",
-      "region": "Portugal",
-      "publishedAt": "2026-12-06T19:56:32+00:00",
-      "summary": "A poucas horas de expirar o prazo, o líder do partido Yashar! (Íntegro!), Gadi Eisenkot, anunciou que está em condições de formar um novo Governo em Israel e sem Benjamin Netanyahu.",
-      "category": "Política"
+      "title": "Uruguaio procurado pela Interpol é preso em ação da Polícia Federal em Búzios, no RJ",
+      "url": "https://g1.globo.com/rj/regiao-dos-lagos/noticia/2026/12/06/uruguaio-procurado-pela-interpol-e-preso-em-acao-da-policia-federal-em-buzios-no-rj.ghtml",
+      "source": "G1",
+      "region": "Brasil",
+      "publishedAt": "2026-12-07T00:59:25+00:00",
+      "summary": "Um uruguaio procurado pela Interpol foi preso na madrugada deste domingo (6) em Armação dos Búzios pela Polícia Federal PF Um uruguaio procurado internacionalmente foi preso na madrugada deste domingo (6) em Armação dos Búzios, na Região dos Lagos do Rio de Janeiro. Segundo a Polícia Federal, o homem, que não teve o no",
+      "category": "Mundo"
     },
     {
-      "title": "Penalização a Norris custa à McLaren terceiro lugar no Mundial de construtores",
-      "url": "https://www.rtp.pt/noticias/motores/penalizacao-a-norris-custa-a-mclaren-terceiro-lugar-no-mundial-de-construtores_d1783780",
-      "source": "RTP Notícias",
-      "region": "Portugal",
-      "publishedAt": "2026-12-06T19:51:31+00:00",
-      "summary": "A McLaren perdeu para a Red Bull o terceiro lugar no Mundial de construtores, depois de o britânico Lando Norris ter sido penalizado no Grande Prémio de Abu Dhabi, 23.ª e última etapa do campeonato de Fórmula 1.",
+      "title": "Novorizontino confirma jogos no Jorjão durante campanha na Série A de 2027",
+      "url": "https://www.cnnbrasil.com.br/esportes/futebol/novorizontino-confirma-jogos-no-jorjao-durante-campanha-na-serie-a-de-2027/",
+      "source": "CNN Brasil",
+      "region": "Brasil",
+      "publishedAt": "2026-12-07T00:45:12+00:00",
+      "summary": "Durante entrevista ao CNN Esportes S/A deste domingo (6), executivo de futebol descartou qualquer possibilidade de o Novorizontino mandar jogos na capital paulista",
       "category": "Esportes"
     },
     {
-      "title": "Polícia investiga morte a tiros de personal lutador de jiu-jítsu no Rio",
-      "url": "https://www.cnnbrasil.com.br/nacional/sudeste/rj/policia-investiga-morte-a-tiros-de-personal-lutador-de-jiu-jitsu-no-rio/",
-      "source": "CNN Brasil",
+      "title": "Fogo vira arma de criminosos para ocupar terras na Amazônia",
+      "url": "https://g1.globo.com/fantastico/noticia/2026/12/06/fogo-vira-arma-de-criminosos-para-ocupar-terras-na-amazonia.ghtml",
+      "source": "G1",
       "region": "Brasil",
-      "publishedAt": "2026-12-06T19:43:45+00:00",
-      "summary": "Diego Henrique Fontes de Souza Silva foi encontrado pela Polícia Militar na Região Oceânica de Niterói com ferimentos provocados por arma de fogo",
-      "category": "Mundo"
+      "publishedAt": "2026-12-07T00:33:00+00:00",
+      "summary": "Incêndios criminosos castigam a região Norte do Brasil Os incêndios que devastam o oeste do Pará são usados por grupos criminosos para ocupar ilegalmente terras, ampliar áreas de criação de gado e explorar recursos da floresta. É o que apontam investigações do Ministério Público Federal (MPF) e operações de fiscalizaçã",
+      "category": "Clima"
     },
     {
-      "title": "Vórtex. Sentença está pendente há 9 meses",
-      "url": "https://observador.pt/especiais/vortex-leitura-da-sentenca-esta-pendente-ha-9-meses-devido-a-acumulacao-de-cargos-de-juiz-presidente/",
+      "title": "Paulinho, do Palmeiras, confirma que está fora da Copa Intercontinental",
+      "url": "https://www.cnnbrasil.com.br/esportes/futebol/palmeiras/paulinho-do-palmeiras-confirma-que-esta-fora-da-copa-intercontinental/",
+      "source": "CNN Brasil",
+      "region": "Brasil",
+      "publishedAt": "2026-12-07T00:32:12+00:00",
+      "summary": "Atacante revelou que decisão de voltar apenas em 2027 foi acertada com médicos do Verdão",
+      "category": "Saúde"
+    },
+    {
+      "title": "Socialistas a serem socialistas, caminho para o desastre",
+      "url": "https://observador.pt/opiniao/socialistas-a-serem-socialistas-caminho-para-o-desastre/",
       "source": "Observador",
       "region": "Portugal",
-      "publishedAt": "2026-12-06T19:41:51+00:00",
-      "summary": "(da esquerda para a direita) Miguel Reis, ex-presidente da Câmara de Espinho (PS), Pinto Moreira (PSD), antecessor de Miguel Reis à frente da autarquia, e Francisco Pessegueiro (empresário) são os principais arguidos da Operação Vortex",
+      "publishedAt": "2026-12-07T00:25:17+00:00",
+      "summary": "Já quase não sobrevivem governos socialistas na Europa, mas os que sobrevivem insistem em políticas que criam mais problemas do que resolvem - políticas ideológicas que desafiam a realidade dos tempos",
       "category": "Política"
     },
     {
-      "title": "IA é o que mais vai criar e deslocar empregos até 2032, aponta Fórum",
-      "url": "https://www.cnnbrasil.com.br/economia/money/inteligencia-artificial/wef-ia-e-o-que-mais-vai-criar-e-deslocar-empregos-ate-2032/",
-      "source": "CNN Brasil",
+      "title": "Montanhas de Avatar, ponte de vidro e tofu fedido: Fantástico explora parque na China com guia de 9 anos",
+      "url": "https://g1.globo.com/fantastico/noticia/2026/12/06/montanhas-de-avatar-ponte-de-vidro-e-tofu-fedido-fantastico-explora-parque-na-china-com-guia-de-9-anos.ghtml",
+      "source": "G1",
       "region": "Brasil",
-      "publishedAt": "2026-12-06T19:38:02+00:00",
-      "summary": "IA é o que mais vai impulsionar a criação de vagas, com 19 milhões de novos postos, e o deslocamento, com 18 milhões de empregos no período, acima do que qualquer outra tendência, segundo o Fórum Econômico Mundial",
-      "category": "Economia"
-    },
-    {
-      "title": "CCXP 26: “Avenida Brasil 2” começará com luto e novo vilão na trama central",
-      "url": "https://www.cnnbrasil.com.br/pop/tv/ccxp-26-avenida-brasil-2-comecara-com-luto-e-novo-vilao-na-trama-central/",
-      "source": "CNN Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-06T19:36:36+00:00",
-      "summary": "Sequência da novela amada pelos fãs foi anunciada em setembro com a confirmação de retorno de Adriana Esteves e Débora Falabella como as icônicas Carminha e Nina",
+      "publishedAt": "2026-12-07T00:24:57+00:00",
+      "summary": "A ponte de vidro mais assustadora da China! Vai encarar? Uma ponte de vidro a 360 metros de altura, montanhas que parecem flutuar entre as nuvens e uma comida com cheiro de esgoto. Essas são algumas das atrações de Zhangjiajie, na China, região que ficou conhecida mundialmente pelas paisagens associadas ao filme \"Avata",
       "category": "Mundo"
     },
     {
-      "title": "Dan Thy, influenciadora vietnamita, morre aos 23 anos",
-      "url": "https://www.cnnbrasil.com.br/pop/celebridades/dan-thy-influenciadora-vietnamita-morre-aos-23-anos/",
-      "source": "CNN Brasil",
+      "title": "Mega-Sena: aposta de Palmas acerta cinco dezenas e leva R$ 38 mil",
+      "url": "https://g1.globo.com/to/tocantins/noticia/2026/12/06/mega-sena-aposta-de-palmas-acerta-cinco-dezenas-e-leva-r-38-mil.ghtml",
+      "source": "G1",
       "region": "Brasil",
-      "publishedAt": "2026-12-06T19:33:10+00:00",
-      "summary": "Conhecida pelos vídeos de transformação com maquiagem e figurino, ela anunciou em maio que estava fazendo tratamento para leucemia",
+      "publishedAt": "2026-12-07T00:24:04+00:00",
+      "summary": "Bilhetes da Mega-Sena, em imagem de arquivo Marcelo Brandt/G1 Uma aposta registrada em Palmas acertou cinco dezenas no concurso 3095 da Mega-Sena e ganhou R$ 38.499,07. Veja os números sorteados: 47 - 60 - 36 - 46 - 33 - 44 O sorteio da Mega-Sena foi realizado na manhã deste domingo (6), em São Paulo. Uma aposta regist",
       "category": "Mundo"
     },
     {
-      "title": "Motociclistas se vestem de Papai Noel em evento beneficente na Polônia",
-      "url": "https://www.cnnbrasil.com.br/internacional/motociclistas-se-vestem-de-papai-noel-em-evento-beneficente-na-polonia/",
-      "source": "CNN Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-06T19:33:05+00:00",
-      "summary": "Campanha anual acontece desde 2003 em cidade costeira e arrecada recursos para merenda escolar e presentes para crianças em orfanatos",
+      "title": "Portugal 2029",
+      "url": "https://observador.pt/opiniao/portugal-2029/",
+      "source": "Observador",
+      "region": "Portugal",
+      "publishedAt": "2026-12-07T00:23:10+00:00",
+      "summary": "Duas crónicas da noite eleitoral de 2029. Ainda podemos escolher qual se cumpre",
       "category": "Mundo"
     },
     {
-      "title": "F1: Norris é punido, e McLaren perde P3 nos Construtores para Red Bull",
-      "url": "https://www.cnnbrasil.com.br/esportes/automobilismo/f1-norris-e-punido-e-mclaren-perde-p3-nos-construtores-para-red-bull/",
-      "source": "CNN Brasil",
+      "title": "Aeroporto Internacional de SP monta árvore de Natal gigante no meio de pista de pousos e decolagens",
+      "url": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/06/aeroporto-internacional-de-sp-monta-arvore-de-natal-gigante-no-meio-de-pista-de-pousos-e-decolagens.ghtml",
+      "source": "G1",
       "region": "Brasil",
-      "publishedAt": "2026-12-06T19:26:59+00:00",
-      "summary": "Piloto britânico recebeu 5 segundos de penalidade por incidente com Russell, o que alterou a classificação final do campeonato de equipes",
+      "publishedAt": "2026-12-07T00:20:56+00:00",
+      "summary": "Concessionária monta árvore de Natal com 30 veículos na pista do Aeroporto de Guarulhos O Aeroporto Internacional de São Paulo, em Guarulhos, na Grande São Paulo, montou uma árvore de Natal gigante em uma pista de pousos e decolagens. A estrutura tem 98 metros de comprimento por 45 metros de largura e foi formada com c",
+      "category": "Mundo"
+    },
+    {
+      "title": "'Instinto de mãe': mulher protege filha de 2 anos durante queda em buraco em SP",
+      "url": "https://g1.globo.com/fantastico/noticia/2026/12/06/instinto-de-mae-mulher-protege-filha-de-2-anos-durante-queda-em-buraco-em-sp.ghtml",
+      "source": "G1",
+      "region": "Brasil",
+      "publishedAt": "2026-12-07T00:20:21+00:00",
+      "summary": "Calçada cede e engole mãe com filha no colo em Sumaré, SP. Uma família caiu em um buraco depois que uma calçada desabou em frente a uma padaria em Sumaré (SP). O acidente foi registrado por uma câmera de segurança. Uma menina de apenas dois anos estava no colo da mãe no momento da queda. As imagens mostram o momento em",
       "category": "Esportes"
     },
     {
-      "title": "19h TAP: partidos querem explicações sobre a venda total",
-      "url": "https://www.rtp.pt/noticias/noticiario-antena1/19h-tap-partidos-querem-explicacoes-sobre-a-venda-total_a1_1783778",
+      "title": "River Plate goleia o Independiente por 6 a 1 e vai à final do Argentino",
+      "url": "https://www.cnnbrasil.com.br/esportes/futebol/futebol-internacional/river-plate-goleia-o-independiente-por-6-a-1-e-vai-a-final-do-argentino/",
+      "source": "CNN Brasil",
+      "region": "Brasil",
+      "publishedAt": "2026-12-07T00:17:21+00:00",
+      "summary": "MIllonarios mantiveram vivo o sonho de disputar a Copa Libertadores em 2027",
+      "category": "Esportes"
+    },
+    {
+      "title": "O eunuco e o seu passaporte",
+      "url": "https://observador.pt/opiniao/o-eunuco-e-o-seu-passaporte/",
+      "source": "Observador",
+      "region": "Portugal",
+      "publishedAt": "2026-12-07T00:15:46+00:00",
+      "summary": "Agora sim, a União está perto de não poluir. Enquanto houver eurocratas, o fim será o verde regresso ao burro. Até ao dia em que o think tank que pensa pelo eunuco descobrir que também emite metano.",
+      "category": "Economia"
+    },
+    {
+      "title": "Novorizontino aposta em manutenção de Enderson para evitar “efeito ioiô”",
+      "url": "https://www.cnnbrasil.com.br/esportes/futebol/novorizontino-aposta-em-manutencao-de-enderson-para-evitar-efeito-ioio/",
+      "source": "CNN Brasil",
+      "region": "Brasil",
+      "publishedAt": "2026-12-07T00:15:31+00:00",
+      "summary": "Em entrevista ao CNN Esportes S/A deste domingo (6), executivo de futebol do clube paulista explicou os motivos para manter Enderson Moreira no comando da equipe",
+      "category": "Esportes"
+    },
+    {
+      "title": "00h. Palmeiras vence Copa do Brasil e bate Grémio por 2-1",
+      "url": "https://observador.pt/programas/noticiario/00h-palmeiras-vence-copa-do-brasil-e-bate-gremio-por-2-1/",
+      "source": "Observador",
+      "region": "Portugal",
+      "publishedAt": "2026-12-07T00:15:30+00:00",
+      "summary": "A equipa comandada por Abel Ferreira garantiu o terceiro título da temporada, depois do Campeonato Paulista e da Taça Libertadores. Ainda, Acampada de Lisboa promete voltar a pernoitar no sábado.",
+      "category": "Esportes"
+    },
+    {
+      "title": "'Cinco dias na UTI não é fácil': participantes relatam drama após corrida na lama em SP",
+      "url": "https://g1.globo.com/fantastico/noticia/2026/12/06/cinco-dias-na-uti-nao-e-facil-participantes-relatam-drama-apos-corrida-na-lama-em-sp.ghtml",
+      "source": "G1",
+      "region": "Brasil",
+      "publishedAt": "2026-12-07T00:15:11+00:00",
+      "summary": "'Cinco dias na UTI não é fácil': participantes relatam drama após corrida na lama em SP Uma corrida de obstáculos realizada em Atibaia (SP) deixou pelo menos 32 participantes com suspeita de leptospirose. A prova, organizada pela empresa Brutus Race, aconteceu no dia 8 de novembro e reuniu cerca de 6 mil pessoas. Algun",
+      "category": "Economia"
+    },
+    {
+      "title": "Açores: prevenção? É mais fácil culpar o IPMA",
+      "url": "https://observador.pt/opiniao/acores-prevencao-e-mais-facil-culpar-o-ipma/",
+      "source": "Observador",
+      "region": "Portugal",
+      "publishedAt": "2026-12-07T00:12:21+00:00",
+      "summary": "O foco deve estar na verdadeira prevenção, a prevenção estrutural. Mas culpar o IPMA é, evidentemente, muito mais fácil.",
+      "category": "Mundo"
+    },
+    {
+      "title": "A palavra do professor já não faz prova",
+      "url": "https://observador.pt/opiniao/a-palavra-do-professor-ja-nao-faz-prova/",
+      "source": "Observador",
+      "region": "Portugal",
+      "publishedAt": "2026-12-07T00:11:59+00:00",
+      "summary": "Um aluno copia e o professor tem de provar. Um aluno queixa-se e o professor é investigado. Desmonto a lei que transformou a sala de aula num tribunal onde o réu é sempre quem ensina.",
+      "category": "Mundo"
+    },
+    {
+      "title": "Paulo Dantas renuncia ao governo de Alagoas um mês antes do fim do mandato",
+      "url": "https://g1.globo.com/al/alagoas/noticia/2026/12/06/governador-de-alagoas-renuncia.ghtml",
+      "source": "G1",
+      "region": "Brasil",
+      "publishedAt": "2026-12-07T00:08:52+00:00",
+      "summary": "Governador Paulo Dantas e ministro Silvio Almeida oficializam adesão de Alagoas ao Plano Nacional dos Direitos da Pessoa com Deficiência Governador Paulo Dantas e ministro Silvio Almeida oficializam adesão de Alagoas ao Plano Nacional dos Direitos da Pessoa com Deficiência O governador de Alagoas, Paulo Dantas (MDB), r",
+      "category": "Política"
+    },
+    {
+      "title": "Dois meses de renda custam mais do que um ano de propinas.",
+      "url": "https://observador.pt/opiniao/dois-meses-de-renda-custam-mais-do-que-um-ano-de-propinas-porque-discutimos-o-preco-errado/",
+      "source": "Observador",
+      "region": "Portugal",
+      "publishedAt": "2026-12-07T00:08:34+00:00",
+      "summary": "Aos deputados que votaram pelo congelamento deixo uma pergunta: que resposta dão ao estudante que conseguiu uma vaga, pode pagar a propina, mas não tem dinheiro para o quarto?",
+      "category": "Mundo"
+    },
+    {
+      "title": "A proteção dos animais faz-se de avanços ecompromissos",
+      "url": "https://observador.pt/opiniao/a-protecao-dos-animais-faz-se-de-avancos-compromissos-e-acao/",
+      "source": "Observador",
+      "region": "Portugal",
+      "publishedAt": "2026-12-07T00:07:00+00:00",
+      "summary": "É essencial educar para o respeito e a responsabilidade. Ter um animal é um compromisso que pode durar 15 ou mais anos.",
+      "category": "Mundo"
+    },
+    {
+      "title": "Portugal como primeira base comercial",
+      "url": "https://observador.pt/opiniao/portugal-pode-ser-uma-primeira-base-comercial-nao-e-um-atalho/",
+      "source": "Observador",
+      "region": "Portugal",
+      "publishedAt": "2026-12-07T00:06:05+00:00",
+      "summary": "Para empresários do Golfo, constituir uma entidade em Portugal pode parecer o começo. O trabalho difícil é outro: diagnóstico, relações e uma aterragem suave.",
+      "category": "Esportes"
+    },
+    {
+      "title": "Adelino não era “o outro”",
+      "url": "https://observador.pt/opiniao/adelino-nao-era-o-outro-que-ia-com-sa-carneiro-2/",
+      "source": "Observador",
+      "region": "Portugal",
+      "publishedAt": "2026-12-07T00:05:43+00:00",
+      "summary": "Quarenta e seis anos depois de Camarate, Adelino Amaro da Costa continua a ser demasiado lembrado pela forma como morreu e demasiado pouco pela forma como pensou e fez política.",
+      "category": "Mundo"
+    },
+    {
+      "title": "Após risco de deslizamento, prefeitura entrega obra em encosta na Rocinha",
+      "url": "https://www.cnnbrasil.com.br/nacional/sudeste/rj/apos-risco-de-deslizamento-prefeitura-entrega-obra-em-encosta-na-rocinha/",
+      "source": "CNN Brasil",
+      "region": "Brasil",
+      "publishedAt": "2026-12-06T23:38:35+00:00",
+      "summary": "Intervenção na comunidade custou quase quatro milhões de reais; segundo gestão municipal reforma pode beneficiar cerca de mil moradores",
+      "category": "Mundo"
+    },
+    {
+      "title": "Netanyahu diz que governo de Eisenkot é controlado por “inimigos do Estado”",
+      "url": "https://www.cnnbrasil.com.br/internacional/netanyahu-diz-que-governo-de-eisenkot-e-controlado-por-inimigos-do-estado/",
+      "source": "CNN Brasil",
+      "region": "Brasil",
+      "publishedAt": "2026-12-06T23:34:10+00:00",
+      "summary": "Bloco liderado por Eisenkot busca aprovação no Knesset em votação decisiva agendada para os próximos dias",
+      "category": "Política"
+    },
+    {
+      "title": "23h Netanyahu fica de fora, o novo governo de Gadi Eisenkot deve ser votado no parlamento israelita nos próximos dias",
+      "url": "https://www.rtp.pt/noticias/noticiario-antena1/23h-netanyahu-fica-de-fora-o-novo-governo-de-gadi-eisenkot-deve-ser-votado-no-parlamento-israelita-nos-proximos-dias_a1_1783819",
       "source": "RTP Notícias",
       "region": "Portugal",
-      "publishedAt": "2026-12-06T19:25:02+00:00",
+      "publishedAt": "2026-12-06T23:29:02+00:00",
       "summary": "",
       "category": "Política"
     },
     {
-      "title": "Gadi Eisenkot anuncia formação de novo governo em Israel",
-      "url": "https://www.cnnbrasil.com.br/internacional/gadi-eisenkot-anuncia-formacao-de-novo-governo-em-israel/",
+      "title": "Apoio de partidos árabes pode tirar Netanyahu do poder, diz especialista",
+      "url": "https://www.cnnbrasil.com.br/internacional/apoio-de-partidos-arabes-pode-tirar-netanyahu-do-poder-diz-especialista/",
       "source": "CNN Brasil",
       "region": "Brasil",
-      "publishedAt": "2026-12-06T19:22:49+00:00",
-      "summary": "Movimento liderado pelo ex-chefe militar pode encerrar o ciclo de Benjamin Netanyahu no poder após a votação do Knesset",
+      "publishedAt": "2026-12-06T23:24:28+00:00",
+      "summary": "Eisenkot anuncia formação de novo governo em Israel; Vitelio Brustolin explica como partidos árabes podem garantir maioria parlamentar",
       "category": "Política"
     },
     {
-      "title": "Rio Ave e Casa Pia voltam a empatar e seguem no fundo",
-      "url": "https://observador.pt/2026/12/06/i-liga-rio-ave-e-casa-pia-voltam-a-empatar-e-continuam-no-fundo-da-classificacao/",
-      "source": "Observador",
+      "title": "Atl. Madrid derrotado pelo Bétis em jogo com 11 golos",
+      "url": "https://www.rtp.pt/noticias/futebol-internacional/atl-madrid-derrotado-pelo-betis-em-jogo-com-11-golos_d1783818",
+      "source": "RTP Notícias",
       "region": "Portugal",
-      "publishedAt": "2026-12-06T19:20:18+00:00",
-      "summary": "O Casa Pia, que somou o terceiro empate seguido e o quarto jogo sem vencer, permanece no 15.º lugar, um acima do Rio Ave, que conta nove pontos.",
+      "publishedAt": "2026-12-06T23:01:35+00:00",
+      "summary": "O Betis venceu por 6-5 em casa do Atlético de Madrid, em jogo de reviravoltas da 15.ª jornada da liga espanhola, liderada por FC Barcelona, com o golo decisivo arrancado por Abde, aos 90+9 minutos.",
       "category": "Esportes"
     },
     {
-      "title": "Fifa apresenta Zanara, mascote da Copa do Mundo Feminina 2027",
-      "url": "https://www.cnnbrasil.com.br/esportes/futebol/copa-do-mundo/fifa-apresenta-zanara-mascote-da-copa-do-mundo-feminina-2027/",
-      "source": "CNN Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-06T19:12:45+00:00",
-      "summary": "Arara-azul, animal típico da Mata Atlântica, foi revelada ao público; Mundial sediado no Brasil será o primeiro da história na América do Sul",
-      "category": "Mundo"
+      "title": "Marselha sobe ao segundo lugar em França",
+      "url": "https://www.rtp.pt/noticias/futebol-internacional/marselha-sobe-ao-segundo-lugar-em-franca_d1783816",
+      "source": "RTP Notícias",
+      "region": "Portugal",
+      "publishedAt": "2026-12-06T22:48:04+00:00",
+      "summary": "Com um golo aos 90+4, o Marselha venceu o Nice e subiu ao segundo lugar da Liga francesa, numa 13.ª jornada aproveitada pelo Lyon para ascender a quarto.",
+      "category": "Esportes"
     },
     {
-      "title": "19h. TAP. Raimundo critica \"desastre das privatizações\"",
-      "url": "https://observador.pt/programas/noticiario/as-noticias-das-19h-2241/",
-      "source": "Observador",
+      "title": "Polónia interceta avião russo no mar Báltico pela 4ª vez numa semana",
+      "url": "https://www.rtp.pt/noticias/mundo/polonia-interceta-aviao-russo-no-mar-baltico-pela-4a-vez-numa-semana_n1783779",
+      "source": "RTP Notícias",
       "region": "Portugal",
-      "publishedAt": "2026-12-06T19:12:39+00:00",
-      "summary": "Palavras do líder do PCP na abertura de um espetáculo comemorativo dos 90 anos do nascimento do poeta Ary dos Santos. Ainda, Portugal já conhece os caminhos para a qualificação para o Europeu de 2028.",
+      "publishedAt": "2026-12-06T22:43:31+00:00",
+      "summary": "Caças polacos intercetaram hoje um avião militar de reconhecimento russo sobre o mar Báltico, pela quarta vez numa semana, avançou o ministro da Defesa polaco, Wladyslav Kosiniak-Kamysz, explicando que constituía uma ameaça para outras aeronaves.",
+      "category": "Política"
+    },
+    {
+      "title": "Palmeiras derrota Grêmio e fatura pentacampeonato na Copa do Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/palmeiras-derrota-gremio-e-fatura-pentacampeonato-na-copa-do-brasil",
+      "source": "Agência Brasil",
+      "region": "Brasil",
+      "publishedAt": "2026-12-06T22:40:00+00:00",
+      "summary": "O Palmeiras conquistou o pentacampeonato da Copa do Brasil neste domingo (6), após vencer o Grêmio por 2 a 1, diante de 67 mil torcedores que lotaram o Estádio Mané Garrincha, em Brasília, na primeira final única da história do torneio. O Verdão construiu o placar no primeiro tempo, com gols de Flaco López, de penalti,",
+      "category": "Esportes"
+    },
+    {
+      "title": "\"Sintra mágica\". Vila transformada para a quadra natalícia",
+      "url": "https://www.rtp.pt/noticias/cultura/sintra-magica-vila-transformada-para-a-quadra-natalicia_v1783815",
+      "source": "RTP Notícias",
+      "region": "Portugal",
+      "publishedAt": "2026-12-06T22:33:52+00:00",
+      "summary": "Os mercados de natal já chegaram à maioria das cidades e vilas portuguesas. Em Sintra, a magia do Natal entra também no Palácio .",
       "category": "Economia"
     },
     {
-      "title": "Estônia realiza exercício militar surpresa em meio à tensão com a Rússia",
-      "url": "https://www.cnnbrasil.com.br/internacional/estonia-realiza-exercicio-militar-surpresa-em-meio-a-tensao-com-a-russia/",
-      "source": "CNN Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-06T19:06:54+00:00",
-      "summary": "Treinamento tem como objetivo testar procedimentos para situações de guerra e de emergência em caso de potenciais ameaças no espaço aéreo da Otan",
-      "category": "Ciência & Tech"
-    },
-    {
-      "title": "PCP classifica privatizações como \"um desastre\"",
-      "url": "https://www.rtp.pt/noticias/economia/pcp-classifica-privatizacoes-como-um-desastre_v1783776",
+      "title": "Susana Godinho bateu recorde de Rosa Mota",
+      "url": "https://www.rtp.pt/noticias/desporto/susana-godinho-bateu-recorde-de-rosa-mota_v1783814",
       "source": "RTP Notícias",
       "region": "Portugal",
-      "publishedAt": "2026-12-06T19:04:47+00:00",
-      "summary": "Já esta tarde, o secretário-geral do PCP num discurso por ocasião dos 90 anos do nascimento de Ary dos Santos, classificou as privatizações como um desastre.",
+      "publishedAt": "2026-12-06T22:33:47+00:00",
+      "summary": "Caiu um dos recordes mais antigos do atletismo português. Susana Godinho Santos bateu, em Valência, o recorde nacional da maratona, que pertencia a Rosa Mota há 41 anos.",
       "category": "Mundo"
     },
     {
-      "title": "Privatização TAP. Sindicato considera cedo demais falar em venda total",
-      "url": "https://www.rtp.pt/noticias/economia/privatizacao-tap-sindicato-considera-cedo-demais-falar-em-venda-total_v1783775",
+      "title": "Reportagem especial. Nova lei da Educação cria receios de exclusão",
+      "url": "https://www.rtp.pt/noticias/pais/reportagem-especial-nova-lei-da-educacao-cria-receios-de-exclusao_v1783812",
       "source": "RTP Notícias",
       "region": "Portugal",
-      "publishedAt": "2026-12-06T19:02:47+00:00",
-      "summary": "O Sindicato Nacional do Pessoal de Voo da Aviação Civil considera ser cedo demais para avançar já para uma privatização total.",
+      "publishedAt": "2026-12-06T22:31:47+00:00",
+      "summary": "A nova lei da Educação Inclusiva vai entrar em vigor em janeiro mas para a Fenprof está aberta a porta à exclusão.",
       "category": "Mundo"
     },
     {
-      "title": "Empate no dérbi londrino entre Tottenham e Arsenal",
-      "url": "https://www.rtp.pt/noticias/futebol-internacional/empate-no-derbi-londrino-entre-tottenham-e-arsenal_d1783774",
+      "title": "22h Gadi Eisenkot diz-se pronto para apresentar um novo governo para Israel e Netanyahu fica de fora",
+      "url": "https://www.rtp.pt/noticias/noticiario-antena1/22h-gadi-eisenkot-diz-se-pronto-para-apresentar-um-novo-governo-para-israel-e-netanyahu-fica-de-fora_a1_1783810",
       "source": "RTP Notícias",
       "region": "Portugal",
-      "publishedAt": "2026-12-06T18:54:16+00:00",
-      "summary": "Um golo de Gabriel Magalhães permitiu ao campeão e líder Arsenal empatar em casa do Tottenham (1-1), em jogo da 14.ª jornada da Liga inglesa.",
-      "category": "Esportes"
+      "publishedAt": "2026-12-06T22:29:03+00:00",
+      "summary": "",
+      "category": "Política"
     },
     {
-      "title": "Dirigentes do Manchester City tentaram enganar comissão, diz Premier League",
-      "url": "https://www.cnnbrasil.com.br/esportes/futebol/futebol-internacional/futebol-ingles/dirigentes-do-manchester-city-tentaram-enganar-comissao-diz-premier-league/",
-      "source": "CNN Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-06T18:51:59+00:00",
-      "summary": "Relatório de 958 páginas aponta que Simon Pearce e Ferran Soriano omitiram informações sobre esquema de financiamento que teria inflado receitas do clube em mais de 830 milhões de libras",
-      "category": "Mundo"
-    },
-    {
-      "title": "Morreu médico Joaquim Machado Caetano, pioneiro da imunologia em Portugal",
-      "url": "https://www.rtp.pt/noticias/pais/morreu-medico-joaquim-machado-caetano-pioneiro-da-imunologia-em-portugal_n1783773",
+      "title": "Centros de dados nos EUA. Impacto negativo na qualidade do ar e no ruído",
+      "url": "https://www.rtp.pt/noticias/mundo/centros-de-dados-nos-eua-impacto-negativo-na-qualidade-do-ar-e-no-ruido_v1783809",
       "source": "RTP Notícias",
       "region": "Portugal",
-      "publishedAt": "2026-12-06T18:50:27+00:00",
-      "summary": "O médico e investigador Joaquim Machado Caetano, que introduziu a imunologia moderna e a histocompatibilidade em Portugal, criando as bases para se fazer transplantação de órgãos no país, morreu na sexta-feira, anunciou hoje a família.",
+      "publishedAt": "2026-12-06T22:28:52+00:00",
+      "summary": "Cada vez há mais centros de dados nos Estados Unidos e as populações queixam-se do impacto negativo na qualidade do ar e do ruído. Na Virgínia, pessoas já foram hospitalizadas com complicações pulmonares como contam os correspondentes Cândida Pinto e Ricardo Guerreiro.",
       "category": "Saúde"
     },
     {
-      "title": "Arranha-ceús em Riade atingido em ataque dos Houthis do Iémen",
-      "url": "https://www.rtp.pt/noticias/mundo/arranha-ceus-em-riade-atingido-em-ataque-dos-houthis-do-iemen_n1783761",
+      "title": "Festa das luzes em Belmonte. Durante 8 dias é celebrada herança judaica",
+      "url": "https://www.rtp.pt/noticias/pais/festa-das-luzes-em-belmonte-durante-8-dias-e-celebrada-heranca-judaica_v1783808",
       "source": "RTP Notícias",
       "region": "Portugal",
-      "publishedAt": "2026-12-06T18:35:53+00:00",
-      "summary": "A Torre al-Faisaliah, um edifício icónico em Riade, foi atingida por um ataque de drone levado a cabo pelos Houthis do Iémen, que tinham ameaçado a Arábia Saudita em retaliação pelos ataques aéreos.",
+      "publishedAt": "2026-12-06T22:28:47+00:00",
+      "summary": "Belmonte está a celebrar a tradição judaica da Festa das Luzes. É o Hanuká.",
       "category": "Mundo"
     },
     {
-      "title": "Morreu Joaquim Machado Caetano, pioneiro da imunologia",
-      "url": "https://observador.pt/2026/12/06/morreu-medico-joaquim-machado-caetano-pioneiro-da-imunologia-em-portugal/",
-      "source": "Observador",
-      "region": "Portugal",
-      "publishedAt": "2026-12-06T18:32:13+00:00",
-      "summary": "Joaquim Machado Caetano foi recebido em 2010 pelo então Presidente da República, Aníbal Cavaco Silva",
+      "title": "Governo discute neste domingo ações contra queimadas",
+      "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/governo-discute-neste-domingo-acoes-contra-queimadas",
+      "source": "Agência Brasil",
+      "region": "Brasil",
+      "publishedAt": "2026-12-06T21:02:00+00:00",
+      "summary": "A região do Polo Tapajós, no Norte do país , está no centro da atenção dos governos estadual e federal para o combate às queimadas . Localizada no oeste do Pará, entre os municípios paraenses de Santarém e Belterra, é conhecida pelas praias de rio e pela extensa área de floresta. Além das ações de campo nos parques e á",
       "category": "Política"
+    },
+    {
+      "title": "Faixa infantil TV Brasil Animada terá conteúdos inéditos",
+      "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/faixa-infantil-tv-brasil-animada-tera-conteudos-ineditos",
+      "source": "Agência Brasil",
+      "region": "Brasil",
+      "publishedAt": "2026-12-06T21:00:00+00:00",
+      "summary": "A TV Brasil estreia produções nesta segunda-feira (7) na faixa infantil TV Brasil Animada , a partir das 7h. A emissora pública apresenta as obras de animação inéditas O Tubarão Martelo e os Habitantes do Fundo do Mar e Educadinho . No ar de segunda a sábado, a TV Brasil Animada exibe mais de cinco horas diárias de con",
+      "category": "Cultura"
+    },
+    {
+      "title": "BB alcança resultado histórico em avaliação socioambiental",
+      "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/bb-alcanca-resultado-historico-em-avaliacao-socioambiental",
+      "source": "Agência Brasil",
+      "region": "Brasil",
+      "publishedAt": "2026-12-06T20:42:00+00:00",
+      "summary": "O Banco do Brasil (BB) alcançou seu melhor desempenho histórico numa das principais plataformas internacionais de avaliação da gestão ambiental de empresas. No resultado de 2026 do Carbon Disclosure Project (CDP), a instituição manteve a nota máxima no quesito mudanças climáticas pelo terceiro ano consecutivo e avançou",
+      "category": "Economia"
+    },
+    {
+      "title": "Exército israelense mata líder da ala armada do Hamas em Gaza",
+      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/exercito-israelense-mata-lider-da-ala-armada-do-hamas-em-gaza",
+      "source": "Agência Brasil",
+      "region": "Brasil",
+      "publishedAt": "2026-12-06T20:04:00+00:00",
+      "summary": "As forças armadas de Israel informaram neste domingo (6) que mataram o líder da ala armada do Hamas em um ataque na madrugada em Gaza . Segundo moradores locais e profissionais de saúde, o ataque causou a morte de seis pessoas, incluindo duas crianças. O líder do Hamas Nafez Sbeih foi morto no ataque aéreo à cidade de ",
+      "category": "Saúde"
+    },
+    {
+      "title": "EUA: Exército fuzila Nidal Hasan, autor de tiroteio em base militar",
+      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/eua-exercito-fuzila-nidal-hasan-autor-de-tiroteio-em-base-militar",
+      "source": "Agência Brasil",
+      "region": "Brasil",
+      "publishedAt": "2026-12-06T19:39:00+00:00",
+      "summary": "Um pelotão de fuzilamento executou o atirador de Fort Hood, Nidal Hasan, de 56 anos, pelo massacre que ele cometeu em 2009, marcando a primeira vez em 65 anos que as Forças Armadas dos EUA executam um soldado. A execução – a primeira realizada pelo Exército por meio de pelotão de fuzilamento desde a Segunda Guerra Mund",
+      "category": "Mundo"
     },
     {
       "title": "Lula diz que Brasil nunca esteve tão preparado para enfrentar El Niño",
@@ -368,33 +494,6 @@
       "region": "Brasil",
       "publishedAt": "2026-12-06T18:24:00+00:00",
       "summary": "O presidente Luiz Inácio Lula da Silva afirmou neste domingo (6) que o Brasil nunca esteve tão preparado para enfrentar o El Niño . A declaração foi feita neste domingo (6) durante uma live com o deputado federal André Janones. Lula afirmou que, no último ano, o governo fez reuniões com 24 ministérios, Defesa Civil e f",
-      "category": "Política"
-    },
-    {
-      "title": "Portugal com dois caminhos para chegar à fase final do Europeu2028",
-      "url": "https://www.rtp.pt/noticias/selecao-nacional/portugal-com-dois-caminhos-para-chegar-a-fase-final-do-europeu2028_d1783772",
-      "source": "RTP Notícias",
-      "region": "Portugal",
-      "publishedAt": "2026-12-06T18:23:03+00:00",
-      "summary": "O caminho de Portugal para chegar ao Euro2028 pode passar por Eslovénia e Islândia, caso tenha sucesso na Liga das Nações, ou então por um grupo de cinco equipas, se for derrotado pelos Países Baixos nos quartos de final da competição, em março do próximo ano.",
-      "category": "Economia"
-    },
-    {
-      "title": "18h Espanha: lider do PP admite negociações para coligação com o Vox",
-      "url": "https://www.rtp.pt/noticias/noticiario-antena1/18h-espanha-lider-do-pp-admite-negociacoes-para-coligacao-com-o-vox_a1_1783771",
-      "source": "RTP Notícias",
-      "region": "Portugal",
-      "publishedAt": "2026-12-06T18:20:02+00:00",
-      "summary": "",
-      "category": "Esportes"
-    },
-    {
-      "title": "18h. Galiza. Encontrados destroços de avioneta portuguesa",
-      "url": "https://observador.pt/programas/noticiario/as-noticias-das-18h-2205/",
-      "source": "Observador",
-      "region": "Portugal",
-      "publishedAt": "2026-12-06T18:13:10+00:00",
-      "summary": "A aeronave caiu ao largo de Pontevedra, com três pessoas a bordo. Ainda, Governo defende avanço imediato para a privatização de 100% da TAP.",
       "category": "Política"
     },
     {
@@ -407,24 +506,6 @@
       "category": "Ciência & Tech"
     },
     {
-      "title": "Natal: os cartões, o advento e os retratos da realeza",
-      "url": "https://observador.pt/2026/12/06/cartao-advento-e-retratos-do-reino-unido-a-dinamarca-como-as-familias-reais-assinalam-a-chegada-do-natal/",
-      "source": "Observador",
-      "region": "Portugal",
-      "publishedAt": "2026-12-06T18:00:04+00:00",
-      "summary": "Carlos III e Camila já têm um cartão de Natal a circular enquanto os dinamarqueses assinalam cada domingo do mês com um membro da família e os Países Baixos revelam os seus novos retratos oficiais.",
-      "category": "Mundo"
-    },
-    {
-      "title": "Le Pen propõe aliança entre França, Itália e Espanha",
-      "url": "https://observador.pt/2026/12/06/le-pen-propoe-alianca-entre-franca-italia-e-espanha-para-reformar-a-ue/",
-      "source": "Observador",
-      "region": "Portugal",
-      "publishedAt": "2026-12-06T17:52:43+00:00",
-      "summary": "Recebida com uma forte ovação, Le Pen discursou no Atreju, o fórum anual do partido Irmãos de Itália (FdI), da primeira-ministra italiana, Giorgia Meloni, que acompanhou a intervenção na primeira fila",
-      "category": "Política"
-    },
-    {
       "title": "STF forma maioria a favor da Lei da Dosimetria",
       "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/stf-forma-maioria-favor-da-lei-da-dosimetria",
       "source": "Agência Brasil",
@@ -434,24 +515,6 @@
       "category": "Política"
     },
     {
-      "title": "Portugal conhece adversários na qualificação para Euro-2028",
-      "url": "https://observador.pt/2026/12/06/c-em-caso-de-vitoria-com-4-equipas-g-em-caso-de-derrota-com-5-equipas-os-possiveis-grupos-de-portugal-na-qualificacao-para-o-euro-2028/",
-      "source": "Observador",
-      "region": "Portugal",
-      "publishedAt": "2026-12-06T17:49:49+00:00",
-      "summary": "Portugal vai defrontar os Países Baixos em março, com dois jogos nos dias 27 e 30. Só depois Jorge Jesus ficará a conhecer o grupo de qualificação para o Europeu",
-      "category": "Economia"
-    },
-    {
-      "title": "3 portugueses desaparecidos em queda de avioneta na Galiza",
-      "url": "https://observador.pt/2026/12/06/avioneta-vinda-de-portugal-cai-na-galiza-com-tres-pessoas-a-bordo-operacao-de-busca-esta-em-curso/",
-      "source": "Observador",
-      "region": "Portugal",
-      "publishedAt": "2026-12-06T17:29:08+00:00",
-      "summary": "A aeronave é do modelo Tecnam P2006T",
-      "category": "Mundo"
-    },
-    {
       "title": "Com foco na economia, Lula diz que fará deste o “melhor mandato”",
       "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/com-foco-na-economia-lula-diz-que-fara-deste-o-melhor-mandato",
       "source": "Agência Brasil",
@@ -459,69 +522,6 @@
       "publishedAt": "2026-12-06T17:27:00+00:00",
       "summary": "O presidente Luiz Inácio Lula da Silva afirmou que pretende fazer deste “o melhor mandato” e que um dos objetivos é fazer a economia do Brasil voltar a crescer. A declaração ocorreu durante uma live feita neste domingo (6) com o deputado André Janones . Lula também defendeu a escolha de alguns dos nomes já anunciados p",
       "category": "Política"
-    },
-    {
-      "title": "Especial Natal. Como era o mundo em que Jesus nasceu?",
-      "url": "https://observador.pt/programas/as-historias-da-biblia/especial-natal-como-era-o-mundo-em-que-jesus-nasceu-2/",
-      "source": "Observador",
-      "region": "Portugal",
-      "publishedAt": "2026-12-06T17:19:11+00:00",
-      "summary": "O domínio romano, os pesados impostos, a revolta política e as desigualdades sociais. O que sabemos sobre o mundo do século I? Novo episódio da temporada especial de Natal de \"As Histórias da Bíblia\".",
-      "category": "Clima"
-    },
-    {
-      "title": "Lula diz que Brasil trabalha para zerar apostas on-line",
-      "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-diz-que-brasil-trabalha-para-zerar-apostas-line",
-      "source": "Agência Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-06T16:51:00+00:00",
-      "summary": "O presidente Luiz Inácio Lula da Silva afirmou neste domingo (6) que o governo vai zerar as apostas on-line no Brasil, as chamadas bets. Segundo ele, a polícia federal tem trabalhado para impedir novos sites de apostas que surgiram após a proibição das apostas no país . “As pessoas vão voltar a gastar o dinheiro com o ",
-      "category": "Política"
-    },
-    {
-      "title": "Recordar TV resgata apresentação histórica de Belchior",
-      "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/recordar-tv-resgata-apresentacao-historica-de-belchior",
-      "source": "Agência Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-06T16:01:00+00:00",
-      "summary": "Um dos grandes nomes da música popular brasileira, o cantor e compositor Belchior é destaque da edição inédita do Recordar TV que a TV Brasil exibe neste domingo (6), às 19h. A atração resgata uma apresentação do artista gravada em 1988 pela extinta TVE do Rio de Janeiro, no Teatro João Caetano, na capital fluminense. ",
-      "category": "Cultura"
-    },
-    {
-      "title": "Aposta do Ceará leva prêmio da Mega-Sena; veja dezenas sorteadas",
-      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/aposta-do-ceara-leva-premio-da-mega-sena-veja-dezenas-sorteadas",
-      "source": "Agência Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-06T15:19:00+00:00",
-      "summary": "Uma aposta simples feita na Casa Lotérica Estrela da Manhã, na cidade de Brejo Santo (CE) , acertou as seis dezenas do Concurso 3.095 da Mega-Sena sorteadas neste domingo (6). O ganhador receberá o prêmio de R$ 128.180.747,88. Notícias relacionadas: Mega-Sena acumula para R$ 130 milhões; confira os números sorteados. O",
-      "category": "Mundo"
-    },
-    {
-      "title": "Sete municípios têm eleições suplementares neste domingo",
-      "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/sete-municipios-tem-eleicoes-suplementares-neste-domingo",
-      "source": "Agência Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-06T15:11:00+00:00",
-      "summary": "Sete cidades têm eleições suplementares para prefeitos e vice-prefeitos neste domingo (6). Os eleitores de Conchas e Sarutaiá (SP), Buritis, Grupiara e Santo Antônio do Rio Abaixo (MG), Nova Olinda (MA) e São Miguel do Gostoso (RN) podem comparecer às seções eleitorais até as 17h. As novas eleições foram convocadas apó",
-      "category": "Política"
-    },
-    {
-      "title": "Grêmio x Palmeiras: Rádio Nacional transmite final da Copa do Brasil",
-      "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/gremio-x-palmeiras-radio-nacional-transmite-final-da-copa-do-brasil",
-      "source": "Agência Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-06T14:59:00+00:00",
-      "summary": "Neste domingo (6), a Rádio Nacional leva ao ar a grande final da Copa do Brasil 2026 entre Grêmio e Palmeiras. A transmissão começa às 15h30, com pré-jogo especial da partida na Arena Mané Garrincha, em Brasília, local da primeira decisão em jogo único nas 38 edições do torneio. As equipes chegam à decisão em momentos ",
-      "category": "Esportes"
-    },
-    {
-      "title": "Estudantes usam tecnologia para enfrentar problemas locais",
-      "url": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/estudantes-usam-tecnologia-para-enfrentar-problemas-locais",
-      "source": "Agência Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-06T14:33:00+00:00",
-      "summary": "Redes públicas de ensino do Pará, da Bahia e do Piauí estão desenvolvendo estratégias para incorporar tecnologias digitais e inteligência artificial nas escolas a partir das necessidades de cada território. As experiências foram apresentadas durante painel da Digital Learning Week Brasil , no Rio de Janeiro, no primeir",
-      "category": "Ciência & Tech"
     }
   ],
   "sources": [
