@@ -1,275 +1,491 @@
 {
-  "updatedAt": "2026-12-09T00:43:33.183301+00:00",
+  "updatedAt": "2026-12-09T12:42:42.300974+00:00",
   "items": [
     {
-      "title": "Resultados das Loterias Caixa",
-      "url": "https://g1.globo.com/loterias/sorteios-caixa/ao-vivo/resultado-loterias-caixa.ghtml",
-      "source": "G1",
-      "region": "Brasil",
-      "publishedAt": "2026-12-09T00:30:16+00:00",
-      "summary": "Resultados das Loterias Caixa O g1 transmite todos os sorteios das Loterias Caixa de domingo a segunda. Favorite esta página e acompanhe todos os sorteios.. Os sorteios acontecem de domingo a sexta, exceto em feriados - veja aqui os horários.",
-      "category": "Mundo"
-    },
-    {
-      "title": "Dois professores brasileiros estão entre os 50 finalistas do 'Nobel da Educação'",
-      "url": "https://g1.globo.com/jornal-nacional/noticia/2026/12/08/dois-professores-brasileiros-estao-entre-os-50-finalistas-do-nobel-da-educacao.ghtml",
-      "source": "G1",
-      "region": "Brasil",
-      "publishedAt": "2026-12-09T00:30:15+00:00",
-      "summary": "Da internet ao presídio: brasileiros disputam o Nobel da Educação Dois professores brasileiros estão entre os 50 finalistas de um prêmio conhecido como o Nobel da Educação. A sala de aula do professor Paulo Jubilut não tem fronteiras. De Florianópolis, ele ensina biologia para estudantes de todo o Brasil. As aulas grat",
-      "category": "Ciência & Tech"
-    },
-    {
-      "title": "Resumão diário do JN: Bicheiro Vinicius Drumond é assassinado no Rio; comissão da Câmara aprova redução da maioridade penal para 16 anos",
-      "url": "https://g1.globo.com/jornal-nacional/noticia/2026/12/08/resumao-diario-do-jn-bicheiro-vinicius-drumond-e-assassinado-no-rio-comissao-da-camara-aprova-reducao-da-maioridade-penal-para-16-anos.ghtml",
-      "source": "G1",
-      "region": "Brasil",
-      "publishedAt": "2026-12-09T00:29:29+00:00",
-      "summary": "Você pode ouvir o Resumão Diário no g1, na playlist Caminho Diário, do Spotify, no Castbox, no Google Podcasts, no Apple Podcasts, no Deezer ou no aplicativo de sua preferência. Siga o Resumão Diário no seu agregador de áudio favorito para ser avisado sempre que tiver novo episódio no ar. A guerra do jogo do bicho teve",
-      "category": "Política"
-    },
-    {
-      "title": "Casos de Covid-19 aumentam 265% em uma semana em cidade na Bahia",
-      "url": "https://g1.globo.com/ba/bahia/saudenabahia/noticia/2026/12/08/casos-de-covid-19-aumentam-em-vitoria-da-conquista.ghtml",
-      "source": "G1",
-      "region": "Brasil",
-      "publishedAt": "2026-12-09T00:27:32+00:00",
-      "summary": "Casos de Covid-19 crescem em Vitória da Conquista O número de casos confirmados de Covid-19 aumentou 265% em uma semana em Vitória da Conquista, terceira maior cidade da Bahia. Segundo a Secretaria Municipal de Saúde, foram registrados 292 casos positivos entre 29 de novembro e 5 de dezembro, contra 80 confirmações na ",
-      "category": "Saúde"
-    },
-    {
-      "title": "Todos Pela Educação critica uso de verba do Fundeb em PEC do ajuste fiscal",
-      "url": "https://www.cnnbrasil.com.br/politica/todos-pela-educacao-critica-uso-de-verba-do-fundeb-em-pec-do-ajuste-fiscal/",
-      "source": "CNN Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-09T00:27:12+00:00",
-      "summary": "Organização afirma que proposta transfere custos do tempo integral para estados e municípios e reduz repasses federais para redes mais vulneráveis",
-      "category": "Clima"
-    },
-    {
-      "title": "Intervalo",
-      "url": "https://observador.pt/opiniao/intervalo-2/",
+      "title": "Anthropic proíbe uso do Claude para quebrar criptografia",
+      "url": "https://observador.pt/2026/12/09/anthropic-impede-uso-do-claude-para-quebrar-sistemas-de-criptografia/",
       "source": "Observador",
       "region": "Portugal",
-      "publishedAt": "2026-12-09T00:26:39+00:00",
-      "summary": "A passagem do tempo por nós e pelas coisas limpa-nos o olhar e reconduz-nos ao essencial. Naquele tarde foi como se estivesse a ver o filme pela primeira vez. Numa redescoberta amadurecida.",
-      "category": "Clima"
-    },
-    {
-      "title": "O que aconteceu com André Ventura?",
-      "url": "https://observador.pt/opiniao/o-que-aconteceu-com-andre-ventura/",
-      "source": "Observador",
-      "region": "Portugal",
-      "publishedAt": "2026-12-09T00:25:06+00:00",
-      "summary": "Ou o Chega muda e mostra que é capaz de ser como o partido de Abascal, ou voltará a ser um pequeno partido.",
-      "category": "Política"
-    },
-    {
-      "title": "Das Presidências (re)Abertas, aos novos “Ocupas”…",
-      "url": "https://observador.pt/opiniao/das-presidencias-reabertas-aos-novos-ocupas/",
-      "source": "Observador",
-      "region": "Portugal",
-      "publishedAt": "2026-12-09T00:24:31+00:00",
-      "summary": "Meio século volvido sobre o PREC, há quem queira recuperá-lo, seja através de “acampamentos” nas principais praças de Lisboa, Porto e de outras cidades, seja agora com este movimento de novos “ocupas”",
-      "category": "Mundo"
-    },
-    {
-      "title": "Professor é preso no Acre suspeito de abuso contra aluna de 9 anos após mãe flagrar mensagens",
-      "url": "https://g1.globo.com/ac/acre/noticia/2026/12/08/professor-e-preso-no-acre-suspeito-de-abuso-contra-aluna-de-9-anos-apos-mae-flagrar-mensagens.ghtml",
-      "source": "G1",
-      "region": "Brasil",
-      "publishedAt": "2026-12-09T00:24:27+00:00",
-      "summary": "Justiça determinou a prisão preventiva e a busca do aparelho celular do suspeito Polícia Civil do Acre Um professor foi preso suspeito de estupro de vulnerável contra uma aluna de 9 anos, em Santa Rosa do Purus, no interior do Acre, nesta terça-feira (8). Segundo a Polícia Civil, a mãe da vítima encontrou capturas de t",
-      "category": "Mundo"
-    },
-    {
-      "title": "Lisnard: um liberal-conservador no Eliseu?",
-      "url": "https://observador.pt/opiniao/lisnard-um-liberal-conservador-no-eliseu/",
-      "source": "Observador",
-      "region": "Portugal",
-      "publishedAt": "2026-12-09T00:23:46+00:00",
-      "summary": "O mais interessante em Lisnard são as posições marcadamente liberal-conservadoras num país em que essa linha de pensamento se encontra hoje muito pouco presente",
-      "category": "Mundo"
-    },
-    {
-      "title": "Pacote fiscal deveria exigir esforço dentro do setor público, diz Aod Cunha",
-      "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/pacote-fiscal-deveria-exigir-esforco-dentro-do-setor-publico-diz-aod-cunha/",
-      "source": "CNN Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-09T00:23:37+00:00",
-      "summary": "Colunista do CNN Money avalia medidas fiscais do governo Lula e critica ausência de cortes nos gastos do setor público",
-      "category": "Política"
-    },
-    {
-      "title": "Apita o comboio e sai da frente: é o Seguro!",
-      "url": "https://observador.pt/opiniao/apita-o-comboio-e-sai-da-frente-e-o-seguro/",
-      "source": "Observador",
-      "region": "Portugal",
-      "publishedAt": "2026-12-09T00:21:31+00:00",
-      "summary": "O Presidente foi de comboio a Beja, acompanhado pelo embaraço. E, na Universidade Sénior, defendeu que a coesão social exige uma “boa ferrovia”. A plateia riu tanto que voaram três dentaduras.",
-      "category": "Política"
-    },
-    {
-      "title": "Pesquisa mostra aumento do uso de IA na saúde; 30% dos profissionais usam",
-      "url": "https://www.cnnbrasil.com.br/saude/pesquisa-mostra-aumento-do-uso-de-ia-na-saude-30-dos-profissionais-usam/",
-      "source": "CNN Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-09T00:21:22+00:00",
-      "summary": "Estudo revela que grande parte das ferramentas é aplicada de forma não oficial e aponta falta de capacitação como principal obstáculo; apenas 6% das empresas oficializam uso da ferramenta",
+      "publishedAt": "2026-12-09T12:39:43+00:00",
+      "summary": "A Anthropic é a empresa responsável pelo chatbot Claude",
       "category": "Economia"
     },
     {
-      "title": "Homem é preso suspeito de estuprar sobrinha da companheira em Belém",
-      "url": "https://g1.globo.com/pa/para/noticia/2026/12/08/homem-e-preso-suspeito-de-estuprar-sobrinha-da-companheira-em-belem.ghtml",
-      "source": "G1",
-      "region": "Brasil",
-      "publishedAt": "2026-12-09T00:19:01+00:00",
-      "summary": "Suspeito de estupro é preso em flagrante em Belém. Divulgação Um homem foi preso em flagrante, nesta segunda-feira (7), suspeito de estuprar a sobrinha de sua companheira. A prisão foi realizada por agentes da Divisão Especializada no Atendimento à Mulher (Deam) na Avenida Bernardo Sayão, em Belém, após o homem tentar ",
+      "title": "Morreu aos 80 anos em Barcelos a ceramista Júlia Ramalho",
+      "url": "https://observador.pt/2026/12/09/morreu-aos-80-anos-a-ceramista-julia-ramalho-que-elevou-a-arte-popular-de-barcelos/",
+      "source": "Observador",
+      "region": "Portugal",
+      "publishedAt": "2026-12-09T12:37:03+00:00",
+      "summary": "Júlia Ramalho aprendeu a mexer no barro com a avó, a também ceramista Rosa Ramalho",
       "category": "Mundo"
     },
     {
-      "title": "IA ajuda resolver problema matemático com mais de 150 anos sem resposta; descoberta choca quem trabalha com cálculos",
-      "url": "https://g1.globo.com/jornal-nacional/noticia/2026/12/08/ia-ajuda-resolver-problema-matematico-com-mais-de-150-anos-sem-resposta-descoberta-choca-quem-trabalha-com-calculos.ghtml",
+      "title": "Ibama bloqueia 1,2 mil imóveis por fogo ilegal no Pará; estado lidera focos de incêndio no país",
+      "url": "https://g1.globo.com/meio-ambiente/noticia/2026/12/09/ibama-bloqueia-12-mil-imoveis-por-fogo-ilegal-no-para-estado-lidera-focos-de-incendio-no-pais.ghtml",
       "source": "G1",
       "region": "Brasil",
-      "publishedAt": "2026-12-09T00:19:01+00:00",
-      "summary": "IA resolve problema matemático que ficou mais de 150 anos sem solução O presidente da Microsoft afirmou que os modelos de inteligência artificial podem promover avanços relevantes em educação, na saúde e ciência - se usados de forma responsável. Muitos deles já estão acontecendo. Semanas atrás, a inteligência artificia",
+      "publishedAt": "2026-12-09T12:35:21+00:00",
+      "summary": "O Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis (Ibama) bloqueou mais de mil imóveis rurais no Pará por uso criminoso do fogo no estado. Segundo a fiscalização do órgão, foram identificadas mais de 63,4 mil hectares áreas queimadas em propriedades privadas no oeste do estado. O Pará é o estad",
+      "category": "Clima"
+    },
+    {
+      "title": "Operação contra organização criminosa do jogo do bicho prende policial penal de MG e apreende R$ 150 mil",
+      "url": "https://g1.globo.com/mg/triangulo-mineiro/noticia/2026/12/09/operacao-contra-organizacao-criminosa-do-jogo-do-bicho-prende-policial-penal-de-mg-e-apreende-r-150-mil.ghtml",
+      "source": "G1",
+      "region": "Brasil",
+      "publishedAt": "2026-12-09T12:35:19+00:00",
+      "summary": "Operação Quebrando a Banca cumpriu 19 mandados judiciais Gaeco/Divulgação O Ministério Público de Minas Gerais (MPMG), por meio do Grupo de Atuação Especial de Combate ao Crime Organizado (Gaeco) de Uberlândia, no Triângulo Mineiro, realizou na manhã desta quarta-feira (9) a segunda fase da operação Quebrando a Banca. ",
+      "category": "Esportes"
+    },
+    {
+      "title": "Janja defende que mulheres ocupem vagas no STF",
+      "url": "https://g1.globo.com/politica/noticia/2026/12/09/janja-defende-que-mulheres-ocupem-vagas-no-stf.ghtml",
+      "source": "G1",
+      "region": "Brasil",
+      "publishedAt": "2026-12-09T12:34:41+00:00",
+      "summary": "",
       "category": "Política"
     },
     {
-      "title": "00h. EPAL alvo de ataque informático",
-      "url": "https://observador.pt/programas/noticiario/as-noticias-das-00h-2492/",
-      "source": "Observador",
-      "region": "Portugal",
-      "publishedAt": "2026-12-09T00:15:53+00:00",
-      "summary": "A empresa garante que o ciberataque não teve impacto no abastecimento de água. Ainda, os EUA acusaram três pessoas de conspirarem para desviar ilegalmente tecnologia da Nvidia para a China.",
+      "title": "VÍDEOS: Bom Dia Cidade Sul de Minas de quarta-feira, 9 de dezembro de 2026",
+      "url": "https://g1.globo.com/mg/sul-de-minas/edicao/2026/12/09/videos-bom-dia-cidade-sul-de-minas-de-quarta-feira-9-de-dezembro-de-2026.ghtml",
+      "source": "G1",
+      "region": "Brasil",
+      "publishedAt": "2026-12-09T12:33:58+00:00",
+      "summary": "Vídeos do jornal Bom Dia Cidade Sul de Minas de quarta-feira, 9 de dezembro de 2026.",
+      "category": "Mundo"
+    },
+    {
+      "title": "Simulado de emergência bloqueia temporariamente trecho da AM-363 nesta quarta-feira (9), no Amazonas",
+      "url": "https://g1.globo.com/am/amazonas/noticia/2026/12/09/simulado-de-emergencia-bloqueia-temporariamente-trecho-da-am-363-nesta-quarta-feira-9-no-amazonas.ghtml",
+      "source": "G1",
+      "region": "Brasil",
+      "publishedAt": "2026-12-09T12:33:14+00:00",
+      "summary": "Estrada do Itapiranga, no Amazonas Divulgação/Seinfra Um simulado de emergência vai bloquear temporariamente a rodovia AM-363, conhecida como estrada de Itapiranga, nesta quarta-feira (9), das 14h às 16h, no trecho da Comunidade Nossa Senhora de Fátima, em Itapiranga, no interior do Amazonas. Segundo a empresa responsá",
       "category": "Economia"
     },
     {
-      "title": "Vendam a TAP toda. E vendam já",
-      "url": "https://observador.pt/opiniao/vendam-a-tap-toda-e-vendam-ja/",
+      "title": "As notícias das 11h",
+      "url": "https://observador.pt/programas/noticiario/as-noticias-das-11h-1353/",
       "source": "Observador",
       "region": "Portugal",
-      "publishedAt": "2026-12-09T00:15:29+00:00",
-      "summary": "A Lufthansa pôs € 2.552 milhões em cima da mesa pela TAP inteira. Cada mês que o Estado fica como sócio é mais um mês em que o risco é do contribuinte e a gestão é dos outros.",
+      "publishedAt": "2026-12-09T12:33:05+00:00",
+      "summary": "As notícias na Rádio Observador. Aconteça o que acontecer",
       "category": "Mundo"
     },
     {
-      "title": "Uma nova greve, uma nova pena",
-      "url": "https://observador.pt/opiniao/uma-nova-greve-uma-nova-pena/",
+      "title": "TAP. Venda total deve ser discutida antes da UE decidir",
+      "url": "https://observador.pt/2026/12/09/discussao-da-venda-total-da-tap-tem-de-ser-feita-ja-porque-oferta-da-lufthansa-cai-quando-bruxelas-aprovar-privatizacao-parcial/",
       "source": "Observador",
       "region": "Portugal",
-      "publishedAt": "2026-12-09T00:14:45+00:00",
-      "summary": "Vamos no 24º dia onde milhares de reclusos estão condenados a uma nova pena, pelo Sindicato Nacional do Corpo da Guarda Prisional",
-      "category": "Mundo"
+      "publishedAt": "2026-12-09T12:32:48+00:00",
+      "summary": "Miguel Pinto Luz justifica a urgência do debate com a oposição sobre a venda total da TAP pela necessidade de obter uma decisão antes da Comissão Europeia validar a primeira fase da privatização.",
+      "category": "Economia"
     },
     {
-      "title": "As sociedades modernas não gostam da liberdade (Parte1)",
-      "url": "https://observador.pt/opiniao/por-que-razao-as-sociedades-modernas-nao-gostam-da-liberdade-parte-1-genealogia-da-liberdade/",
+      "title": "TCE-AL homenageia Otávio Lessa com a Medalha Ministro Guilherme Palmeira",
+      "url": "https://g1.globo.com/al/alagoas/especial-publicitario/tribunal-de-contas-do-estado-de-alagoas/noticia/2026/12/09/tce-al-homenageia-otavio-lessa-com-a-medalha-ministro-guilherme-palmeira.ghtml",
+      "source": "G1",
+      "region": "Brasil",
+      "publishedAt": "2026-12-09T12:32:06+00:00",
+      "summary": "Honraria reconhece os relevantes serviços prestados à causa pública e a contribuição do conselheiro para o fortalecimento institucional do Tribunal de Contas de Alagoas. O Tribunal de Contas do Estado de Alagoas (TCE-AL) homenageou o conselheiro Otávio Lessa de Geraldo Santos, com a Medalha Ministro Guilherme Palmeira,",
+      "category": "Política"
+    },
+    {
+      "title": "Após enchente, Americana libera vias e inicia limpeza de áreas atingidas",
+      "url": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/09/apos-enchente-americana-libera-vias-e-inicia-limpeza-de-areas-atingidas.ghtml",
+      "source": "G1",
+      "region": "Brasil",
+      "publishedAt": "2026-12-09T12:31:57+00:00",
+      "summary": "Nível do Ribeirão Quilombo baixa para 2,54 metros em Americana O recuo do nível do Ribeirão Quilombo permitiu a liberação de vias e o avanço dos trabalhos de limpeza em Americana (SP), nesta terça-feira (8), após a enchente provocada pelas fortes chuvas que atingiram a cidade entre domingo (6) e segunda-feira (7). O mu",
+      "category": "Clima"
+    },
+    {
+      "title": "Frank Miller (1957-2026): o cavaleiro das trevas",
+      "url": "https://observador.pt/2026/12/09/frank-miller-1957-2026-o-cavaleiro-das-trevas/",
       "source": "Observador",
       "region": "Portugal",
-      "publishedAt": "2026-12-09T00:08:55+00:00",
-      "summary": "Quanto mais a liberdade se expande como princípio jurídico, social e político, mais difícil parece tornar-se a sua habitação existencial.",
+      "publishedAt": "2026-12-09T12:31:40+00:00",
+      "summary": "Se tudo o que Frank Miller fez exerceu, de uma forma ou de outra, enorme influência quer no universo dos comics quer no cinema, será mais ou menos consensual afirmar que a sua obra-prima é \"O Regresso do Cavaleiro das Trevas\"",
       "category": "Cultura"
     },
     {
-      "title": "Senado dos EUA barra tentativa de impedir acordo nuclear com Arábia Saudita",
-      "url": "https://www.cnnbrasil.com.br/internacional/senado-dos-eua-barra/",
-      "source": "CNN Brasil",
+      "title": "Idoso é encontrado morto debaixo de arbusto após desaparecer na zona rural de Rinópolis",
+      "url": "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/09/idoso-e-encontrado-morto-debaixo-de-arbusto-apos-desaparecer-na-zona-rural-de-rinopolis.ghtml",
+      "source": "G1",
       "region": "Brasil",
-      "publishedAt": "2026-12-09T00:08:25+00:00",
-      "summary": "Democratas prometem retomar a questão quando o partido assumir o controle do Congresso; críticos ao acordo promovido por Trump alertam para risco de corrida armamentista no Oriente Médio",
+      "publishedAt": "2026-12-09T12:30:56+00:00",
+      "summary": "Equipes foram mobilizadas para encontrar idosos que estava desaparecido na zona rural de Rinópolis (SP) Defesa Civil O corpo de um homem de 70 anos, que estava desaparecido desde a manhã de segunda-feira (7), foi encontrado nesta terça-feira (8), na zona rural de Rinópolis (SP). Segundo informações do Corpo de Bombeiro",
+      "category": "Mundo"
+    },
+    {
+      "title": "Daniel Alves absolvido: os argumentos da Justiça espanhola para anular condenação por estupro contra o brasileiro e encerrar o caso",
+      "url": "https://g1.globo.com/mundo/noticia/2026/12/09/daniel-alves-absolvido-os-argumentos-da-justica-espanhola-para-anular-condenacao-por-estupro-contra-o-brasileiro-e-encerrar-o-caso.ghtml",
+      "source": "G1",
+      "region": "Brasil",
+      "publishedAt": "2026-12-09T12:30:28+00:00",
+      "summary": "Daniel Alves é absolvido da acusação de estupro pelo Supremo Tribunal da Espanha O ex-jogador brasileiro Daniel Alves foi absolvido nesta quarta-feira (9) pelo Supremo Tribunal da Espanha da acusação de estupro de uma jovem espanhola. Na nova sentença, que conclui o caso no âmbito judicial, os juízes alegaram falta de ",
       "category": "Política"
     },
     {
-      "title": "O Fim do Emprego?",
-      "url": "https://observador.pt/opiniao/o-fim-do-emprego-como-o-conhecemos-nao-mas/",
-      "source": "Observador",
-      "region": "Portugal",
-      "publishedAt": "2026-12-09T00:07:07+00:00",
-      "summary": "Metade do trabalho em Portugal é automatizável e só o Japão nos supera em exposição. Sem política, metas ou responsáveis, o pleno emprego é uma janela que se fecha. Quem pagará a fatura social?",
+      "title": "PF flagra empresa de segurança clandestina em show para 11 mil pessoas",
+      "url": "https://g1.globo.com/pa/santarem-regiao/noticia/2026/12/09/pf-flagra-empresa-de-seguranca-clandestina-em-show-para-11-mil-pessoas.ghtml",
+      "source": "G1",
+      "region": "Brasil",
+      "publishedAt": "2026-12-09T12:29:58+00:00",
+      "summary": "Empresa atuava em situação irregular em Santarém, segundo a Polícia Federal. Divulgação/PF A Polícia Federal (PF) encerrou a atividade de uma empresa de segurança privada que atuava de forma irregular em um show na última segunda-feira (7). O evento tinha capacidade estimada para receber 11 mil pessoas. A empresa não p",
       "category": "Economia"
     },
     {
-      "title": "A TAP é nossa... Por 1.351 milhões",
-      "url": "https://observador.pt/opiniao/a-tap-e-nossa-por-1-351-milhoes/",
+      "title": "IA avança nas escolas portuguesas com novas orientações",
+      "url": "https://observador.pt/programas/mundo-ia/ia-avanca-nas-escolas-portuguesas-com-novas-orientacoes/",
       "source": "Observador",
       "region": "Portugal",
-      "publishedAt": "2026-12-09T00:06:03+00:00",
-      "summary": "Os contribuintes puseram mais de 3.200 milhões na TAP. Mesmo no melhor cenário, a venda sozinha fica uns 650 milhões aquém.",
-      "category": "Mundo"
-    },
-    {
-      "title": "Alemanha elege primeiro governador de extrema direita desde a Segunda Guerra Mundial",
-      "url": "https://g1.globo.com/jornal-nacional/noticia/2026/12/08/alemanha-elege-primeiro-governador-de-extrema-direita-desde-a-segunda-guerra-mundial.ghtml",
-      "source": "G1",
-      "region": "Brasil",
-      "publishedAt": "2026-12-09T00:05:39+00:00",
-      "summary": "Estado alemão terá primeiro governo de extrema-direita desde a Segunda Guerra Pela primeira vez desde o fim da Segunda Guerra Mundial, um partido de extrema direita assumiu o governo de um estado na Alemanha. Milhares de pessoas em um apelo contra a extrema direita: “Não quero ser governada por fascistas”, disse Monika",
-      "category": "Política"
-    },
-    {
-      "title": "Natal",
-      "url": "https://observador.pt/opiniao/quem-e-que-ja-desistiu-de-bater-a-nossa-porta/",
-      "source": "Observador",
-      "region": "Portugal",
-      "publishedAt": "2026-12-09T00:05:02+00:00",
-      "summary": "Na véspera de Natal, uma avó põe mais um prato na mesa e manda chamar um vizinho que diz sempre que não quer dar trabalho. O Natal convida-nos a pensar em alguém pelo nome e a dar o primeiro passo.",
-      "category": "Mundo"
-    },
-    {
-      "title": "Desenvolvedor de Tefé cria jogo online para apresentar trabalho de 42 cientistas da Amazônia",
-      "url": "https://g1.globo.com/am/amazonas/noticia/2026/12/08/desenvolvedor-de-tefe-cria-jogo-online-para-apresentar-trabalho-de-42-cientistas-da-amazonia.ghtml",
-      "source": "G1",
-      "region": "Brasil",
-      "publishedAt": "2026-12-09T00:02:57+00:00",
-      "summary": "Plataforma inclui um ranking de jogadores com maior quantidade de pontos. Divulgação/Instituto Mamirauá Um jogo de perguntas e respostas criado por um jovem de Tefé, no interior do Amazonas, apresentou o trabalho de 42 pesquisadoras do Instituto Mamirauá ao público durante a Semana Nacional de Ciência e Tecnologia (SNC",
+      "publishedAt": "2026-12-09T12:28:30+00:00",
+      "summary": "O Ministério da Educação vai enviar orientações às escolas para a utilização de IA em todas as disciplinas. Lá fora, há alertas da Microsoft sobre modelos de IA e uma vaga de despedimentos no Spotify.",
       "category": "Ciência & Tech"
     },
     {
-      "title": "Mega-Sena, concurso 3.096: veja os números sorteados",
-      "url": "https://g1.globo.com/loterias/mega-sena/noticia/2026/12/08/mega-sena-concurso-3096-confira-os-numeros-sorteados.ghtml",
+      "title": "Cadastro para vagas em creches da rede municipal de Petrolina vai até sexta-feira (11)",
+      "url": "https://g1.globo.com/pe/petrolina-regiao/noticia/2026/12/09/cadastro-para-vagas-em-creches-da-rede-municipal-de-petrolina-vai-ate-sexta-feira-11.ghtml",
       "source": "G1",
       "region": "Brasil",
-      "publishedAt": "2026-12-09T00:02:28+00:00",
-      "summary": "Mega-Sena, concurso 3096: confira os números sorteados O sorteio do concurso 3.096 da Mega-Sena foi realizado na noite desta terça-feira (8), em São Paulo. O prêmio para as apostas que acertarem as seis dezenas é de R$ 3.041.888,95. 📱Favorite o g1 no Google e acompanhe as principais notícias do dia Clique aqui para seg",
+      "publishedAt": "2026-12-09T12:28:14+00:00",
+      "summary": "Aberto período de solicitação de vagas para creches da rede municipal de Petrolina Divulgação/ PMP A Prefeitura de Petrolina, no Sertão de Pernambuco, está com o cadastro aberto para vagas em creches da rede municipal. Pais ou responsáveis por crianças de seis meses a três anos devem fazer o pedido pela internet até se",
+      "category": "Ciência & Tech"
+    },
+    {
+      "title": "Calor e baixa umidade reforçam alerta para prevenção do câncer de pele",
+      "url": "https://g1.globo.com/mt/mato-grosso/especial-publicitario/unimed-cuiaba-unimed-cuiaba-ha-50-anos-cuidando-de-geracoes/noticia/2026/12/09/calor-e-baixa-umidade-reforcam-alerta-para-prevencao-do-cancer-de-pele.ghtml",
+      "source": "G1",
+      "region": "Brasil",
+      "publishedAt": "2026-12-09T12:27:58+00:00",
+      "summary": "Reprodução Assessoria | Unimed Cuiabá O calor intenso e o tempo seco de Cuiabá exigem atenção redobrada com a saúde da pele. A exposição frequente à radiação solar, associada à baixa umidade do ar, reforça a importância da prevenção e da identificação precoce de alterações suspeitas. Quando diagnosticado no início, o c",
+      "category": "Saúde"
+    },
+    {
+      "title": "12h Governo analisa proposta total da Lufthansa pela TAP",
+      "url": "https://www.rtp.pt/noticias/noticiario-antena1/12h-governo-analisa-proposta-total-da-lufthansa-pela-tap_a1_1784265",
+      "source": "RTP Notícias",
+      "region": "Portugal",
+      "publishedAt": "2026-12-09T12:26:03+00:00",
+      "summary": "",
+      "category": "Política"
+    },
+    {
+      "title": "O que nos conta Kate Middleton sobre o cancro? — Debate",
+      "url": "https://observador.pt/programas/contra-corrente/o-que-nos-conta-kate-middleton-sobre-o-cancro-debate/",
+      "source": "Observador",
+      "region": "Portugal",
+      "publishedAt": "2026-12-09T12:24:32+00:00",
+      "summary": "Kate Middleton foi diagnosticada com cancro há dois anos e partilhou agora uma reportagem sobre a sua superação física após os tratamentos. Que esperança nos traz a princesa de Gales?",
       "category": "Mundo"
     },
     {
-      "title": "Febraban diz que alta de imposto para bancos afeta capacidade de empréstimo",
-      "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/febraban-diz-que-alta-de-imposto-para-bancos-afeta-capacidade-de-emprestimo/",
+      "title": "Aveiro. Homem detido por tentativa de homicídio",
+      "url": "https://observador.pt/2026/12/09/policia-judiciaria-detem-homem-suspeito-de-tentar-matar-outro-a-tiro-em-aveiro/",
+      "source": "Observador",
+      "region": "Portugal",
+      "publishedAt": "2026-12-09T12:22:14+00:00",
+      "summary": "PJ apreendeu a arma de fogo utilizada, que se encontrava municiada.",
+      "category": "Mundo"
+    },
+    {
+      "title": "Urgência obstétrica de Portalegre reabriu",
+      "url": "https://observador.pt/2026/12/09/urgencia-obstetrica-de-portalegre-reabriu-sem-registo-de-episodios-graves/",
+      "source": "Observador",
+      "region": "Portugal",
+      "publishedAt": "2026-12-09T12:20:42+00:00",
+      "summary": "A ULS Alto Alentejo informou que o encerramento do Serviço de Obstetrícia e Ginecologia do hospital de Portalegre deveu-se a \"motivos excecionais e inultrapassáveis de operacionalidade\"",
+      "category": "Saúde"
+    },
+    {
+      "title": "Neemias marca 8 pontos e Celtics estão na final da NBA Cup",
+      "url": "https://observador.pt/2026/12/09/neemias-marca-oito-pontos-na-qualificacao-dos-celtics-para-a-final-da-nba-cup/",
+      "source": "Observador",
+      "region": "Portugal",
+      "publishedAt": "2026-12-09T12:19:44+00:00",
+      "summary": "Poste português tem médias de 10,5 pontos, 7,3 ressaltos, 1,9 assistências e 1,0 desarmes de lançamento",
+      "category": "Mundo"
+    },
+    {
+      "title": "Moedas lamenta \"ataque vil e miserável\" de irmão de escritor",
+      "url": "https://observador.pt/2026/12/09/moedas-lamenta-ataque-vil-e-miseravel-de-irmao-de-lobo-antunes/",
+      "source": "Observador",
+      "region": "Portugal",
+      "publishedAt": "2026-12-09T12:19:37+00:00",
+      "summary": "Autarca de Lisboa considera \"lamentável\" que o irmão de Lobo Antunes tenha desviado a atenção de uma inauguração importante para e a cultura para uma \"polémica de redes sociais e de natureza pessoal\".",
+      "category": "Cultura"
+    },
+    {
+      "title": "PSP de Castelo Branco detém 222 pessoas até novembro",
+      "url": "https://observador.pt/2026/12/09/psp-de-castelo-branco-deteve-222-pessoas-ate-ao-final-de-outubro/",
+      "source": "Observador",
+      "region": "Portugal",
+      "publishedAt": "2026-12-09T12:18:34+00:00",
+      "summary": "Comando Distrital de Castelo Branco é constituído pela sede do Comando e pela respetiva Divisão Policial",
+      "category": "Mundo"
+    },
+    {
+      "title": "Suprema Corte dos EUA julga polêmica medida de deportação de Trump",
+      "url": "https://www.cnnbrasil.com.br/internacional/suprema-corte-dos-eua-julga-polemica-medida-de-deportacao-de-trump/",
       "source": "CNN Brasil",
       "region": "Brasil",
-      "publishedAt": "2026-12-09T00:02:03+00:00",
-      "summary": "Entidade avalia que a elevação da CSLL de 20% para 25% pode encarecer o crédito, restringir investimentos e limitar o crescimento econômico do país",
+      "publishedAt": "2026-12-09T12:12:18+00:00",
+      "summary": "Medida permite enviar migrantes para países com os quais não possuem vínculos, sem que eles tenham oportunidade de relatar riscos que poderiam sofrer nesses locais",
       "category": "Mundo"
     },
     {
-      "title": "VÍDEOS: Jornal do Acre 2ª Edição desta terça-feira, 8 de dezembro de 2026",
-      "url": "https://g1.globo.com/ac/acre/playlist/videos-jornal-do-acre-2-edicao-desta-terca-feira-8-de-dezembro-de-2026.ghtml",
-      "source": "G1",
+      "title": "Tribunal russo condena americano a 10 anos de prisão por tráfico de drogas",
+      "url": "https://www.cnnbrasil.com.br/internacional/tribunal-russo-condena-americano-a-10-anos-de-prisao-por-trafico-de-drogas/",
+      "source": "CNN Brasil",
       "region": "Brasil",
-      "publishedAt": "2026-12-08T23:59:15+00:00",
+      "publishedAt": "2026-12-09T12:11:34+00:00",
+      "summary": "Desde a invasão em larga escala da Ucrânia pela Rússia em 2022, o número de trocas diplomáticas de prisioneiros entre os EUA e a Rússia aumentou",
+      "category": "Mundo"
+    },
+    {
+      "title": "Caso envolvendo premiê do Japão levanta debate sobre machismo na política",
+      "url": "https://www.cnnbrasil.com.br/internacional/caso-envolvendo-premie-do-japao-levanta-debate-sobre-machismo-na-politica/",
+      "source": "CNN Brasil",
+      "region": "Brasil",
+      "publishedAt": "2026-12-09T12:02:16+00:00",
+      "summary": "Sanae Takaichi usou fundos de campanha após críticas da própria equipe sobre sua imagem durante a corrida eleitoral; especialistas apontam exigências desiguais sobre a imagem de mulheres no poder",
+      "category": "Mundo"
+    },
+    {
+      "title": "Acompanhados de 12 mulheres, astros do Chelsea são barrados em hotel",
+      "url": "https://www.cnnbrasil.com.br/esportes/futebol/futebol-internacional/futebol-ingles/acompanhados-de-12-mulheres-astros-do-chelsea-sao-barrados-em-hotel/",
+      "source": "CNN Brasil",
+      "region": "Brasil",
+      "publishedAt": "2026-12-09T11:59:45+00:00",
+      "summary": "De acordo com o jornal britânico \"The Sun\", Cole Palmer e Morgan Rogers tentaram entrar com um grupo de amigos e mulheres em um estabelecimento cinco estrelas e tiveram acesso negado",
+      "category": "Mundo"
+    },
+    {
+      "title": "Grêmio demonstra otimismo por renovação com Renato Gaúcho",
+      "url": "https://www.cnnbrasil.com.br/esportes/futebol/gremio/gremio-demonstra-otimismo-por-renovacao-com-renato-gaucho/",
+      "source": "CNN Brasil",
+      "region": "Brasil",
+      "publishedAt": "2026-12-09T11:58:57+00:00",
+      "summary": "Clube busca manter o técnico para a temporada de 2027, quando disputará a Copa Libertadores",
+      "category": "Clima"
+    },
+    {
+      "title": "Portugal reembolsa antecipadamente 2.400 milhões em empréstimos do tempo da troika",
+      "url": "https://www.rtp.pt/noticias/economia/portugal-reembolsa-antecipadamente-2-400-milhoes-em-emprestimos-do-tempo-da-troika_n1784254",
+      "source": "RTP Notícias",
+      "region": "Portugal",
+      "publishedAt": "2026-12-09T11:53:24+00:00",
+      "summary": "Portugal reembolsou hoje, de forma antecipada, 2.400 milhões de euros relativos a empréstimos do Mecanismo Europeu de Estabilização Financeira (MEEF) contraídos no tempo da troika que venciam em 2027 e 2029.",
+      "category": "Economia"
+    },
+    {
+      "title": "Putin diz que Rússia tomará regiões de Zaporizhzhia e Donetsk, na Ucrânia",
+      "url": "https://www.cnnbrasil.com.br/internacional/putin-diz-que-russia-tomara-regioes-de-zaporizhzhia-e-donetsk-na-ucrania/",
+      "source": "CNN Brasil",
+      "region": "Brasil",
+      "publishedAt": "2026-12-09T11:51:05+00:00",
+      "summary": "Ele afirmou que as tropas russas estão próximas da cidade de Zaporizhzhia, que tinha uma população de 700 mil habitantes antes da guerra, e se preparam para invadi-la",
+      "category": "Mundo"
+    },
+    {
+      "title": "Governo cria política nacional para fortalecer produção de borracha natural",
+      "url": "https://www.cnnbrasil.com.br/agro/governo-cria-politica-nacional-para-fortalecer-producao-de-borracha-natural/",
+      "source": "CNN Brasil",
+      "region": "Brasil",
+      "publishedAt": "2026-12-09T11:50:46+00:00",
+      "summary": "Decreto prevê ações para ampliar a competitividade, a produtividade e a autossuficiência do setor, com foco no desenvolvimento sustentável da cadeia produtiva",
+      "category": "Política"
+    },
+    {
+      "title": "Suprema Corte da Espanha mantém absolvição de Daniel Alves por estupro",
+      "url": "https://www.cnnbrasil.com.br/nacional/brasil/suprema-corte-da-espanha-mantem-absolvicao-de-daniel-alves-por-estupro/",
+      "source": "CNN Brasil",
+      "region": "Brasil",
+      "publishedAt": "2026-12-09T11:47:29+00:00",
+      "summary": "Decisão rejeitou recursos do Ministério Público e da acusação particular contra a sentença que absolveu o ex-jogador em segunda instância; caso envolve denúncia de violência sexual em uma boate de Barcelona, em 2022",
+      "category": "Mundo"
+    },
+    {
+      "title": "Cosan fecha acordo para vender 10% da Rumo para Cofco Brasil por R$ 3,42 bi",
+      "url": "https://www.cnnbrasil.com.br/infra/cosan-fecha-acordo-para-vender-10-da-rumo-para-cofco-brasil-por-r-342-bi/",
+      "source": "CNN Brasil",
+      "region": "Brasil",
+      "publishedAt": "2026-12-09T11:45:51+00:00",
+      "summary": "O valor total da operação será dividido em duas etapas; Cosan terá participação total de 20,26% do capital social da empresa",
+      "category": "Economia"
+    },
+    {
+      "title": "Corinthians tem concorrência para renovar com Fabrizio Angileri",
+      "url": "https://www.cnnbrasil.com.br/esportes/futebol/corinthians/corinthians-tem-concorrencia-para-renovar-com-fabrizio-angileri/",
+      "source": "CNN Brasil",
+      "region": "Brasil",
+      "publishedAt": "2026-12-09T11:42:18+00:00",
+      "summary": "Lateral tem contrato até 31 de dezembro e desperta interesse de cinco clubes; Seedorf deseja a permanência do jogador",
+      "category": "Mundo"
+    },
+    {
+      "title": "UE adia decisão sobre frango brasileiro e leva tema a comitê de apelação",
+      "url": "https://www.cnnbrasil.com.br/agro/ue-adia-decisao-sobre-frango-brasileiro-e-leva-tema-a-comite-de-apelacao/",
+      "source": "CNN Brasil",
+      "region": "Brasil",
+      "publishedAt": "2026-12-09T11:41:16+00:00",
+      "summary": "França, Itália e outros quatro países se abstiveram na votação; sem maioria, tema será analisado por comitê de apelação em janeiro",
+      "category": "Mundo"
+    },
+    {
+      "title": "Palmeiras tenta superar desgaste para seguir vivo no sonho do Mundial",
+      "url": "https://www.cnnbrasil.com.br/esportes/futebol/futebol-internacional/palmeiras-tenta-superar-desgaste-para-seguir-vivo-no-sonho-do-mundial/",
+      "source": "CNN Brasil",
+      "region": "Brasil",
+      "publishedAt": "2026-12-09T11:40:00+00:00",
+      "summary": "Verdão chega ao Oriente Médio após títulos da Libertadores e Copa do Brasil",
+      "category": "Mundo"
+    },
+    {
+      "title": "Neemias Queta marca oito pontos na qualificação dos Celtics para a final da NBA Cup",
+      "url": "https://www.rtp.pt/noticias/basquetebol/neemias-queta-marca-oito-pontos-na-qualificacao-dos-celtics-para-a-final-da-nba-cup_d1784253",
+      "source": "RTP Notícias",
+      "region": "Portugal",
+      "publishedAt": "2026-12-09T11:29:51+00:00",
+      "summary": "O basquetebolista português Neemias Queta marcou na terça-feira oito pontos na primeira qualificação dos Boston Celtics para a final da NBA Cup, na qual vão encontrar os San Antonio Spurs.",
+      "category": "Mundo"
+    },
+    {
+      "title": "11h TAP: oferta da Lufthansa obriga a decisão em seis meses",
+      "url": "https://www.rtp.pt/noticias/noticiario-antena1/11h-tap-oferta-da-lufthansa-obriga-a-decisao-em-seis-meses_a1_1784252",
+      "source": "RTP Notícias",
+      "region": "Portugal",
+      "publishedAt": "2026-12-09T11:25:03+00:00",
       "summary": "",
       "category": "Mundo"
     },
     {
-      "title": "Corpo em estado avançado de decomposição é encontrado em área de mata no interior de SP",
-      "url": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/08/corpo-em-estado-avancado-de-decomposicao-e-encontrado-em-area-de-mata-no-interior-de-sp.ghtml",
-      "source": "G1",
+      "title": "\"Não é nenhum episódio com impacto nos tribunais\". Ministra da Justiça deixa garantias após ciberataque",
+      "url": "https://www.rtp.pt/noticias/pais/nao-e-nenhum-episodio-com-impacto-nos-tribunais-ministra-da-justica-deixa-garantias-apos-ciberataque_n1784249",
+      "source": "RTP Notícias",
+      "region": "Portugal",
+      "publishedAt": "2026-12-09T11:22:43+00:00",
+      "summary": "A ministra da Justiça, Rita Alarcão Júdice, garantiu que “já está tudo reposto” no funcionamento da plataforma digital da Justiça e que não houve qualquer interferência com o Citius, a plataforma associada aos tribunais. Afirmou estar disponível para ir ao Parlamento para prestar esclarecimentos.",
+      "category": "Ciência & Tech"
+    },
+    {
+      "title": "Parte de Nós. A nova vida de uma família afegã",
+      "url": "https://www.rtp.pt/noticias/pais/parte-de-nos-a-nova-vida-de-uma-familia-afega_v1784251",
+      "source": "RTP Notícias",
+      "region": "Portugal",
+      "publishedAt": "2026-12-09T11:19:47+00:00",
+      "summary": "",
+      "category": "Cultura"
+    },
+    {
+      "title": "Prisão preventiva para nove suspeitos de tráfico de droga detidos em Alcobaça",
+      "url": "https://www.rtp.pt/noticias/pais/prisao-preventiva-para-nove-suspeitos-de-trafico-de-droga-detidos-em-alcobaca_n1784246",
+      "source": "RTP Notícias",
+      "region": "Portugal",
+      "publishedAt": "2026-12-09T11:13:55+00:00",
+      "summary": "Os nove homens suspeitos de integrarem um grupo criminoso que fazia entrar na Europa elevadas quantidades de droga, detidos numa operação que apreendeu três toneladas de cocaína em Alcobaça, ficaram em prisão preventiva, disse hoje fonte judicial.",
+      "category": "Economia"
+    },
+    {
+      "title": "Palácio da Alvorada recebe população com programação musical gratuita",
+      "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/palacio-do-alvorada-recebe-populacao-com-programacao-musical-gratuita",
+      "source": "Agência Brasil",
       "region": "Brasil",
-      "publishedAt": "2026-12-08T23:58:30+00:00",
-      "summary": "Ocorrência foi atendida pela Polícia Militar (IMAGEM ILUSTRATIVA) Divulgação/Polícia Militar Um corpo foi encontrado nesta terça-feira (8) em uma região de mata em Miracatu, no interior de São Paulo. Segundo a Polícia Civil, ainda não foi possível identificar a vítima. O corpo foi encontrado na Rua Galdino Gonçalves, n",
+      "publishedAt": "2026-12-09T11:06:00+00:00",
+      "summary": "A partir do dia 12 de dezembro, o Palácio do Alvorada abrirá as portas para a população com uma programação musical gratuita a céu aberto. O projeto Natal Alvorada acontece até o dia 5 de janeiro e prevê apresentações de artistas da região, corais e pequenas orquestras. Notícias relacionadas: Inauguração da Árvore de N",
       "category": "Mundo"
     },
     {
-      "title": "Artesp reforça vistoria diária nas estações de trem e metrô em SP",
-      "url": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/artesp-reforca-vistoria-diaria-nas-estacoes-de-trem-e-metro-em-sp/",
-      "source": "CNN Brasil",
+      "title": "Falta de professores. \"Temos de atuar na valorização da profissão\", defende ministro",
+      "url": "https://www.rtp.pt/noticias/pais/falta-de-professores-temos-de-atuar-na-valorizacao-da-profissao-defende-ministro_n1784247",
+      "source": "RTP Notícias",
+      "region": "Portugal",
+      "publishedAt": "2026-12-09T11:05:33+00:00",
+      "summary": "O ministro da Educação, Fernando Alexandre, reconhece que continuam a faltar professores em alguns agrupamentos escolares e defende que a maneira de atrair jovens para a profissão é valorizando os docentes.",
+      "category": "Política"
+    },
+    {
+      "title": "Copom deve manter Selic em 13,75% na última reunião do ano",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/copom-deve-manter-selic-em-1375-na-ultima-reuniao-do-ano",
+      "source": "Agência Brasil",
       "region": "Brasil",
-      "publishedAt": "2026-12-08T23:58:02+00:00",
-      "summary": "Ações presenciais buscam avaliar limpeza, funcionamento de equipamentos e comunicação oferecida aos passageiros pelas concessionárias",
+      "publishedAt": "2026-12-09T10:48:00+00:00",
+      "summary": "Em meio à alta do dólar e às incertezas econômicas, o Comitê de Política Monetária (Copom) do Banco Central (BC) faz nesta quarta-feira (9) a última reunião do ano. Mesmo com a alta recente do dólar, analistas de mercado acreditam na sexta redução seguida de juros. Atualmente em 13,75% ao ano, a Taxa Selic (juros básic",
+      "category": "Economia"
+    },
+    {
+      "title": "Editais do concurso do Theatro Municipal do Rio devem sair em janeiro",
+      "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/editais-do-concurso-do-theatro-municipal-do-rio-devem-sair-em-janeiro",
+      "source": "Agência Brasil",
+      "region": "Brasil",
+      "publishedAt": "2026-12-09T10:32:00+00:00",
+      "summary": "Os editais do concurso com 110 vagas para a contratação de futuros integrantes do Corpo de Baile, da orquestra, do coro e de técnicos de palco e administrativos do Theatro Municipal do Rio de Janeiro devem ser divulgados em janeiro de 2027. A expectativa é da presidente da Fundação Theatro Municipal, Clara Paulino. O p",
+      "category": "Política"
+    },
+    {
+      "title": "Vai começar o Tribeca Festival Lisboa",
+      "url": "https://www.rtp.pt/noticias/cultura/vai-comecar-o-tribeca-festival-lisboa_n1784244",
+      "source": "RTP Notícias",
+      "region": "Portugal",
+      "publishedAt": "2026-12-09T10:30:12+00:00",
+      "summary": "O cinema é o prato principal do Tribeca. A ele juntam-se conversas, podcasts, momentos de humor, de música e espetáculos ao vivo.",
       "category": "Cultura"
+    },
+    {
+      "title": "Navio oceanográfico reforça buscas por portugueses desaparecidos na Galiza",
+      "url": "https://www.rtp.pt/noticias/pais/navio-oceanografico-reforca-buscas-por-portugueses-desaparecidos-na-galiza_n1784237",
+      "source": "RTP Notícias",
+      "region": "Portugal",
+      "publishedAt": "2026-12-09T10:22:37+00:00",
+      "summary": "\"Foi solicitado um navio oceanográfico do Conselho Superior de Investigações Científicas, equipado com sonar para rastrear o leito marinho, sendo a sua chegada ao local esperada para as próximas horas\".",
+      "category": "Ciência & Tech"
+    },
+    {
+      "title": "10h Ministro avisa que proposta da Lufthansa tem prazo de validade",
+      "url": "https://www.rtp.pt/noticias/noticiario-antena1/10h-ministro-avisa-que-proposta-da-lufthansa-tem-prazo-de-validade_a1_1784240",
+      "source": "RTP Notícias",
+      "region": "Portugal",
+      "publishedAt": "2026-12-09T10:21:03+00:00",
+      "summary": "",
+      "category": "Política"
+    },
+    {
+      "title": "Spotify anuncia corte de cerca de 400 postos de trabalho",
+      "url": "https://www.rtp.pt/noticias/cultura/spotify-anuncia-corte-de-cerca-de-400-postos-de-trabalho_n1784233",
+      "source": "RTP Notícias",
+      "region": "Portugal",
+      "publishedAt": "2026-12-09T10:15:42+00:00",
+      "summary": "A gigante do streaming de música Spotify anunciou hoje que vai reduzir o seu quadro de funcionários em 5%, eliminando aproximadamente 400 postos no âmbito de uma grande reestruturação.",
+      "category": "Cultura"
+    },
+    {
+      "title": "Mais de 500 celulares são recuperados em operação no Rio",
+      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/mais-de-500-celulares-sao-recuperados-em-operacao-no-rio",
+      "source": "Agência Brasil",
+      "region": "Brasil",
+      "publishedAt": "2026-12-09T10:02:00+00:00",
+      "summary": "Agentes da Delegacia de Roubos e Furtos (DRF), com o apoio da Delegacia de Repressão a Entorpecentes (DRE), apreenderam, nessa terça-feira (8), mais de 500 aparelhos celulares numa operação contra investigados por receptação e desbloqueio de celulares roubados e furtados. Os agentes cumpriram sete mandados de busca e a",
+      "category": "Mundo"
+    },
+    {
+      "title": "Pacote fiscal: Câmara aprova urgência para PL que taxa big techs",
+      "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/pacote-fiscal-camara-aprova-urgencia-para-pl-que-taxa-big-techs",
+      "source": "Agência Brasil",
+      "region": "Brasil",
+      "publishedAt": "2026-12-09T01:09:00+00:00",
+      "summary": "O plenário da Câmara dos Deputados aprovou, nesta terça-feira (8), o regime de urgência do projeto de lei (PL) 6155/2026, que traz medidas de parte do novo pacote fiscal do governo federal , apresentado um dia antes. Foram 318 votos favoráveis e 153 contrários. O pedido de urgência foi apresentado pelo líder do governo",
+      "category": "Política"
+    },
+    {
+      "title": "Mega-Sena acumula para R$ 7 milhões; confira os números sorteados",
+      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/mega-sena-acumula-para-r-7-milhoes-confira-os-numeros-sorteados",
+      "source": "Agência Brasil",
+      "region": "Brasil",
+      "publishedAt": "2026-12-09T00:32:00+00:00",
+      "summary": "Nenhum apostador acertou as seis dezenas do Concurso 3.096 da Mega-Sena, realizado nesta terça-feira (8). O prêmio acumulou e está estimado em R$ 7 milhões para o próximo sorteio. Os números sorteados foram: 28 - 30 - 36 - 44 - 53 - 59 15 apostas acertaram cinco dezenas e irão receber R$ 50.698,15 cada 1.350 apostas ac",
+      "category": "Mundo"
     },
     {
       "title": "Entenda o que muda com a PEC que reduz a maioridade penal",
@@ -290,15 +506,6 @@
       "category": "Política"
     },
     {
-      "title": "Com três vetos, Lula sanciona lei de renegociação de dívidas rurais",
-      "url": "https://www.cnnbrasil.com.br/agro/com-tres-vetos-lula-sanciona-lei-de-renegociacao-de-dividas-rurais/",
-      "source": "CNN Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-08T23:48:54+00:00",
-      "summary": "Trechos vetados são relacionados a condições especiais para uso de CCBs (Cédulas de Crédito Bancário) e uso de fundos constitucionais",
-      "category": "Mundo"
-    },
-    {
       "title": "Receita Federal apreende R$ 40 milhões em perfumes falsificados no Rio",
       "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/receita-federal-apreende-r-40-milhoes-em-perfumes-falsificados-no-rio",
       "source": "Agência Brasil",
@@ -308,15 +515,6 @@
       "category": "Economia"
     },
     {
-      "title": "Ministros sobrevoam áreas afetadas por queimadas e anunciam medidas no PA",
-      "url": "https://www.cnnbrasil.com.br/nacional/norte/pa/ministros-sobrevoam-areas-afetadas-por-queimadas-e-anunciam-medidas-no-pa/",
-      "source": "CNN Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-08T23:39:21+00:00",
-      "summary": "Governo federal anunciou o embargo de 60 mil hectares de terras queimadas ilegalmente, o envio de mais de 50 agentes da Polícia Federal e o reforço de militares para combater os incêndios no oeste do estado",
-      "category": "Política"
-    },
-    {
       "title": "Maioria das mulheres já sofreu assédio ou violência no trabalho",
       "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/maioria-das-mulheres-ja-sofreu-assedio-ou-violencia-no-trabalho",
       "source": "Agência Brasil",
@@ -324,204 +522,6 @@
       "publishedAt": "2026-12-08T23:37:00+00:00",
       "summary": "Mais da metade das brasileiras (55%) afirma já ter sofrido discriminação, constrangimento, violência ou assédio no trabalho pelo fato de ser mulher, e em metade dos casos (50%) o agressor não sofreu punição. Os dados são da pesquisa Violência e assédio contra as mulheres no trabalho, lançada nesta segunda-feira (7) pel",
       "category": "Ciência & Tech"
-    },
-    {
-      "title": "23h A EPAL foi alvo de um ataque informático",
-      "url": "https://www.rtp.pt/noticias/noticiario-antena1/23h-a-epal-foi-alvo-de-um-ataque-informatico_a1_1784180",
-      "source": "RTP Notícias",
-      "region": "Portugal",
-      "publishedAt": "2026-12-08T23:33:02+00:00",
-      "summary": "",
-      "category": "Mundo"
-    },
-    {
-      "title": "Agência Brasil ganha o primeiro lugar no Prêmio CAU/DF de Jornalismo",
-      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/agencia-brasil-ganha-o-primeiro-lugar-no-premio-caudf-de-jornalismo",
-      "source": "Agência Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-08T23:29:00+00:00",
-      "summary": "A reportagem Arquitetura de Brasília é racista e excludente, defendem pesquisadores , do jornalista Luiz Cláudio Ferreira conquistou o primeiro lugar na categoria Texto do Prêmio CAU/DF de Jornalismo. Publicada no dia 20 de novembro, Dia da Consciência Negra, a reportagem da Agência Brasil ouviu pesquisadores que apont",
-      "category": "Ciência & Tech"
-    },
-    {
-      "title": "Dólar sobe a R$ 5,72 com reação ao pacote fiscal",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-sobe-r-572-com-reacao-pacote-fiscal",
-      "source": "Agência Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-08T23:29:00+00:00",
-      "summary": "O dólar fechou em alta nesta terça-feira (8), cotado a R$ 5,7245 , após superar R$ 5,80 durante o pregão. No mercado de ações, o Ibovespa recuou cerca de 0,7%, aos 167,7 mil pontos , no menor patamar desde 25 de novembro. O petróleo encerrou em alta, com os preços sustentados pelas tensões no Oriente Médio e pela recup",
-      "category": "Economia"
-    },
-    {
-      "title": "Nova lei determina monitoramento em tempo real de estoques do SUS",
-      "url": "https://www.cnnbrasil.com.br/politica/nova-lei-determina-monitoramento-em-tempo-real-de-estoques-do-sus/",
-      "source": "CNN Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-08T23:28:36+00:00",
-      "summary": "Legislação sancionada pelo presidente Lula (PT) na semana passada estabelece que o sistema deverá reunir dados por estado e Distrito Federal",
-      "category": "Política"
-    },
-    {
-      "title": "Infraestrutura critica taxação de debêntures e vê contradição em PEC",
-      "url": "https://www.cnnbrasil.com.br/infra/infraestrutura-critica-taxacao-de-debentures-e-ve-contradicao-em-pec/",
-      "source": "CNN Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-08T23:26:11+00:00",
-      "summary": "Aliança pela Infraestrutura afirma que cobrança de IOF sobre títulos pode encarecer crédito, reduzir investimentos e comprometer projetos de longo prazo",
-      "category": "Mundo"
-    },
-    {
-      "title": "Palmeiras estreia nesta sexta na Copa Intercontinenal contra o Toluca",
-      "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/palmeiras-estreia-nesta-sexta-na-copa-intercontinental-contra-o-toluca",
-      "source": "Agência Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-08T23:20:00+00:00",
-      "summary": "Três dias após faturar o pentacampeonato da Copa do Brasil, o Palmeiras inicia a busca pelo título inédito na Copa Intercontinental da Fifa. A estreia será contra o Toluca, do México, às 14h (horário de Brasília) desta quarta-feira (9), no Estádio Jassim Bin Hamad, em Doha (Catar). O duelo colocará frente a frente o Ve",
-      "category": "Esportes"
-    },
-    {
-      "title": "Praticante de bodyboard leva susto nos EUA após tubarão morder prancha",
-      "url": "https://www.cnnbrasil.com.br/internacional/praticante-de-bodyboard-leva-susto-nos-eua-apos-tubarao-morder-prancha/",
-      "source": "CNN Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-08T23:17:22+00:00",
-      "summary": "Testemunhas afirmaram que animal era um tubarão-branco possivelmente com cerca de 4,5 metros de comprimento; placas foram instaladas orientando que a população não entre na água",
-      "category": "Mundo"
-    },
-    {
-      "title": "Nova frente parlamentar de energia e mineração será lançada no Congresso",
-      "url": "https://www.cnnbrasil.com.br/infra/nova-frente-parlamentar-de-energia-e-mineracao-sera-lancada-no-congresso/",
-      "source": "CNN Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-08T23:17:09+00:00",
-      "summary": "Deputado Fábio Garcia (União-MT) vai presidir a iniciativa; por sua vez, o Instituto que servirá como braço técnico da Frente, será comandado por Arnaldo Jardim",
-      "category": "Política"
-    },
-    {
-      "title": "Bayern é ‘humilhado’ em casa numa noite em que Sporting empatou no difícil campo romano",
-      "url": "https://www.rtp.pt/noticias/liga-dos-campeoes/bayern-e-humilhado-em-casa-numa-noite-em-que-sporting-empatou-no-dificil-campo-romano_d1784179",
-      "source": "RTP Notícias",
-      "region": "Portugal",
-      "publishedAt": "2026-12-08T22:58:32+00:00",
-      "summary": "O Sporting conseguiu esta terça-feira um importante empate na visita à Roma, numa sexta jornada da fase de liga da Liga dos Campeões de futebol em que o Bayern Munique sofreu a sua pior derrota caseira na principal prova europeia de clubes.",
-      "category": "Economia"
-    },
-    {
-      "title": "Contraventor Vinícius Drumond é executado em shopping no Rio",
-      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/contraventor-vinicius-drumond-e-executado-em-shopping-no-rio",
-      "source": "Agência Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-08T22:36:00+00:00",
-      "summary": "O contraventor Vinícius Pereira Drumond, de 38 anos, foi assassinado a tiros no final da manhã desta terça-feira (8) no estacionamento do subsolo do Shopping Vogue Square, na Barra da Tijuca, bairro da Zona Sudoeste do Rio de Janeiro. Vinícius era filho de Luiz Pacheco Drumond, o Luizinho, ex-integrante da cúpula do Jo",
-      "category": "Mundo"
-    },
-    {
-      "title": "INSS divulga calendário de pagamentos para 2027",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/inss-divulga-calendario-de-pagamentos-para-2027",
-      "source": "Agência Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-08T22:30:00+00:00",
-      "summary": "Os cerca de 35 milhões de beneficiários do Instituto Nacional do Seguro Social (INSS) já podem conferir a data de pagamento das aposentadorias, dos auxílios e das pensões em 2027. A autarquia divulgou, nesta terça-feira (8), o calendário de depósitos para todo o próximo ano. Os depósitos seguirão a sequência de anos an",
-      "category": "Mundo"
-    },
-    {
-      "title": "Ministério da Defesa aumenta efetivo de combate a incêndios no Pará",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ministerio-da-defesa-aumenta-efetivo-de-combate-incendios-no-para",
-      "source": "Agência Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-08T22:22:00+00:00",
-      "summary": "O Ministério da Defesa e das Forças Armadas anunciou nesta terça-feira (8) um reforço de 120 militares da Marinha, do Exército e da Força Aérea Brasileira (FAB) para apoiar o combate aos incêndios no estado do Pará. Segundo balanço do governo, as Forças Armadas já lançaram 996 mil litros de água na região do município ",
-      "category": "Política"
-    },
-    {
-      "title": "Wolverhampton de César Peixoto vence fora e isola-se no 'Championship'",
-      "url": "https://www.rtp.pt/noticias/futebol-internacional/wolverhampton-de-cesar-peixoto-vence-fora-e-isola-se-no-championship_d1784178",
-      "source": "RTP Notícias",
-      "region": "Portugal",
-      "publishedAt": "2026-12-08T22:15:42+00:00",
-      "summary": "O Wolverhampton, do treinador português César Peixoto, foi vencer hoje ao recinto do Queen Park Rangers, por 1-0, isolando-se no comando da segunda divisão do futebol inglês, à 20.ª jornada, aproveitando o empate do West Bromwich.",
-      "category": "Esportes"
-    },
-    {
-      "title": "Rui Alves descarta recandidatura à presidência do Nacional",
-      "url": "https://www.rtp.pt/noticias/outras-modalidades/rui-alves-descarta-recandidatura-a-presidencia-do-nacional_d1784175",
-      "source": "RTP Notícias",
-      "region": "Portugal",
-      "publishedAt": "2026-12-08T21:56:13+00:00",
-      "summary": "O presidente do Nacional, Rui Alves, à frente dos destinos do clube da I Liga portuguesa de futebol desde 1994, disse hoje que não pensa recandidatar-se no próximo ato eleitoral dos madeirenses, em junho de 2027.",
-      "category": "Política"
-    },
-    {
-      "title": "EPAL alvo de ciberataque sem impacto no abastecimento de água",
-      "url": "https://www.rtp.pt/noticias/pais/epal-alvo-de-ciberataque-sem-impacto-no-abastecimento-de-agua_n1784174",
-      "source": "RTP Notícias",
-      "region": "Portugal",
-      "publishedAt": "2026-12-08T21:54:44+00:00",
-      "summary": "O Grupo Águas de Portugal (EPAL) revelou hoje ter sido alvo de um ataque informático que \"afetou parte dos sistemas de informação da empresa\", sem pôr em causa \"o abastecimento e a qualidade de água\".",
-      "category": "Economia"
-    },
-    {
-      "title": "Netanyahu apela a manifestação na quarta-feira para impedir oposição de formar governo",
-      "url": "https://www.rtp.pt/noticias/mundo/netanyahu-apela-a-manifestacao-na-quarta-feira-para-impedir-oposicao-de-formar-governo_n1784157",
-      "source": "RTP Notícias",
-      "region": "Portugal",
-      "publishedAt": "2026-12-08T21:48:57+00:00",
-      "summary": "O primeiro-ministro israelita cessante, Benjamin Netanyahu, apelou hoje aos seus apoiantes para se manifestarem na quarta-feira em frente ao Knesset (parlamento) para tentar travar o Governo que está a ser preparado pelo líder da oposição.",
-      "category": "Política"
-    },
-    {
-      "title": "Sissoco Embaló anuncia regresso em 2027 e candidatura às presidenciais de 2028",
-      "url": "https://www.rtp.pt/noticias/mundo/sissoco-embalo-anuncia-regresso-em-2027-e-candidatura-as-presidenciais-de-2028_n1784154",
-      "source": "RTP Notícias",
-      "region": "Portugal",
-      "publishedAt": "2026-12-08T21:41:30+00:00",
-      "summary": "O Presidente deposto da Guiné-Bissau, Umaro Sissoco Embaló, anunciou hoje que vai regressar ao país em 2027, num voo comercial, para disputar as eleições presidenciais agendadas para novembro de 2028, assegurando que vencerá o escrutínio \"na primeira volta\".",
-      "category": "Política"
-    },
-    {
-      "title": "Venda casaco de Michael Jackson por 12 milhões de euros",
-      "url": "https://www.rtp.pt/noticias/cultura/venda-casaco-de-michael-jackson-por-12-milhoes-de-euros_v1784173",
-      "source": "RTP Notícias",
-      "region": "Portugal",
-      "publishedAt": "2026-12-08T21:23:47+00:00",
-      "summary": "O casaco de Michael Jackson no Thriller foi vendido por mais de 12 milhões de euros. A peça bateu o recorde como figurino de teledisco mais caro do mundo.",
-      "category": "Economia"
-    },
-    {
-      "title": "Direitos televisivos da Liga francesa vendidos por 300 milhões de euros",
-      "url": "https://www.rtp.pt/noticias/futebol-internacional/direitos-televisivos-da-liga-francesa-vendidos-por-300-milhoes-de-euros_d1784172",
-      "source": "RTP Notícias",
-      "region": "Portugal",
-      "publishedAt": "2026-12-08T21:18:36+00:00",
-      "summary": "Os direitos televisivos da Liga francesa foram vendidos por 300 milhões de euros por época até 2032 de euros à estação catari beIN Sports, anunciou hoje o organismo que tutela o futebol gaulês.",
-      "category": "Economia"
-    },
-    {
-      "title": "Benfica perde na Eslováquia e marca passo na Taça Europeia de basquetebol",
-      "url": "https://www.rtp.pt/noticias/benfica/benfica-perde-na-eslovaquia-e-marca-passo-na-taca-europeia-de-basquetebol_d1784170",
-      "source": "RTP Notícias",
-      "region": "Portugal",
-      "publishedAt": "2026-12-08T21:12:48+00:00",
-      "summary": "O Benfica perdeu hoje por 92-82, na visita aos eslovacos do BC Prievidza, desperdiçando a oportunidade de praticamente sentenciar o seu apuramento no Grupo G da Taça Europeia de basquetebol, na oitava e antepenúltima jornada.",
-      "category": "Economia"
-    },
-    {
-      "title": "Tradições natalícias. Filhós de cepos adoça natal das Beiras",
-      "url": "https://www.rtp.pt/noticias/pais/tradicoes-natalicias-filhos-de-cepos-adoca-natal-das-beiras_v1784171",
-      "source": "RTP Notícias",
-      "region": "Portugal",
-      "publishedAt": "2026-12-08T21:12:47+00:00",
-      "summary": "Os doces de Natal variam de região para região. Numa aldeia de Arganil, as filhoses de Cepos chegam às mesas das famílias da região.",
-      "category": "Mundo"
-    },
-    {
-      "title": "Benfica vence austríacos do TSV Hartberg na estreia na Taça CEV",
-      "url": "https://www.rtp.pt/noticias/outras-modalidades/benfica-vence-austriacos-do-tsv-hartberg-na-estreia-na-taca-cev_d1784169",
-      "source": "RTP Notícias",
-      "region": "Portugal",
-      "publishedAt": "2026-12-08T21:10:20+00:00",
-      "summary": "O Benfica deu hoje um passo firme em direção aos oitavos de final da Taça CEV de voleibol masculino, ao vencer por 3-1 no pavilhão dos austríacos do TSV Hartberg, na primeira mão dos 16 avos de final.",
-      "category": "Mundo"
     }
   ],
   "sources": [
