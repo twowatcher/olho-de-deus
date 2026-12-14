@@ -1,527 +1,419 @@
 {
-  "updatedAt": "2026-12-13T08:32:10.161026+00:00",
+  "updatedAt": "2026-12-14T00:49:13.111624+00:00",
   "items": [
     {
-      "title": "Polícia retirou tendas da Praça do Município após novos confrontos verbais com manifestantes pela habitação",
-      "url": "https://www.rtp.pt/noticias/pais/policia-retirou-tendas-da-praca-do-municipio-apos-novos-confrontos-verbais-com-manifestantes-pela-habitacao_n1785157",
+      "title": "00h Habitação. Manifestantes detidos na Praça do Municípios",
+      "url": "https://www.rtp.pt/noticias/noticiario-antena1/00h-habitacao-manifestantes-detidos-na-praca-do-municipios_a1_1785275",
       "source": "RTP Notícias",
       "region": "Portugal",
-      "publishedAt": "2026-12-13T08:21:18+00:00",
-      "summary": "No total, foram apreendidas dez tendas e não há registo de feridos. Os manifestantes prometem voltar à rua este domingo.",
+      "publishedAt": "2026-12-14T00:38:02+00:00",
+      "summary": "",
       "category": "Mundo"
     },
     {
-      "title": "8h. PCP classifica reformas do Governo como \"machadadas\"",
-      "url": "https://observador.pt/programas/noticiario/as-noticias-das-8h-2606/",
+      "title": "O pecado do Chega vale por dois",
+      "url": "https://observador.pt/opiniao/o-pecado-do-chega-vale-por-dois/",
       "source": "Observador",
       "region": "Portugal",
-      "publishedAt": "2026-12-13T08:15:30+00:00",
-      "summary": "É uma crítica do líder comunista que não vê bons resultados nos setores da Saúde, Educação e do Estado. Ainda, arrancam hoje operações para retirar corpos dos três portugueses que morreram na Galiza.",
-      "category": "Política"
+      "publishedAt": "2026-12-14T00:25:17+00:00",
+      "summary": "Parece-me que é a própria aberração da lei, ao dar aos deputados uma possibilidade de sobrevivência tão contrária ao espírito dos votos, que provoca uma situação como a de Bruno Nunes",
+      "category": "Mundo"
     },
     {
-      "title": "Relações tóxicas e recomeços c/ Mariana Aleixo",
-      "url": "https://observador.pt/programas/amiga-faz-parte/relacoes-toxicas-e-recomecos-c-mariana-aleixo/",
+      "title": "A turma de 2039",
+      "url": "https://observador.pt/opiniao/a-turma-de-2039/",
       "source": "Observador",
       "region": "Portugal",
-      "publishedAt": "2026-12-13T08:04:27+00:00",
-      "summary": "Será que o príncipe percebe mesmo o que perdeu? Com a Mariana Aleixo falo de relações tóxicas, de amizades que mudam e de um ano em que tudo caiu ao mesmo tempo.",
-      "category": "Clima"
+      "publishedAt": "2026-12-14T00:23:15+00:00",
+      "summary": "Uma crítica construtiva à reforma da escolaridade obrigatória",
+      "category": "Mundo"
     },
     {
-      "title": "Água-viva considerada imortal revela segredo para rejuvenescer e pode ajudar cientistas a entender como reverter o envelhecimento",
-      "url": "https://www.cnnbrasil.com.br/ciencia/agua-viva-considerada-imortal-revela-segredo-para-rejuvenescer-e-pode-ajudar-cientistas-a-entender-como-reverter-o-envelhecimento/",
-      "source": "CNN Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-13T08:00:14+00:00",
-      "summary": "Pesquisadores conseguiram fazer o animal adulto voltar à fase juvenil em apenas alguns dias ao manipular sinais celulares e genes da espécie",
+      "title": "O custo de ter medo do fogo",
+      "url": "https://observador.pt/opiniao/o-custo-de-ter-medo-do-fogo/",
+      "source": "Observador",
+      "region": "Portugal",
+      "publishedAt": "2026-12-14T00:20:31+00:00",
+      "summary": "Mas as entidades públicas, senhor, ao menos essas, não poderiam ao menos ter o mesmo empenho na vacinação pelo fogo que têm as entidades de saúde na vacinação de doenças?",
       "category": "Ciência & Tech"
     },
     {
-      "title": "Afogamento: os sinais que pouca gente reconhece e o que fazer",
-      "url": "https://www.cnnbrasil.com.br/saude/afogamento-os-sinais-que-pouca-gente-reconhece-e-o-que-fazer/",
+      "title": "As notícias das 00h",
+      "url": "https://observador.pt/programas/noticiario/as-noticias-das-00h-2496/",
+      "source": "Observador",
+      "region": "Portugal",
+      "publishedAt": "2026-12-14T00:16:42+00:00",
+      "summary": "As notícias na Rádio Observador. Aconteça o que acontecer.",
+      "category": "Mundo"
+    },
+    {
+      "title": "Sávio critica perda da essência da Seleção Brasileira: “Perdeu a admiração”",
+      "url": "https://www.cnnbrasil.com.br/esportes/futebol/selecao-brasileira/savio-critica-perda-da-essencia-da-selecao-brasileira-perdeu-a-admiracao/",
       "source": "CNN Brasil",
       "region": "Brasil",
-      "publishedAt": "2026-12-13T08:00:07+00:00",
-      "summary": "Correntes de retorno estão entre os principais fatores de risco; bombeiros orientam sobre cuidados para evitar acidentes durante as férias",
-      "category": "Mundo"
-    },
-    {
-      "title": "Após mais de 70 dias de chuva, Grande SP registra nove deslizamentos e desabamentos em uma semana",
-      "url": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/13/apos-mais-de-70-dias-de-chuva-grande-sp-registra-nove-deslizamentos-e-desabamentos-em-uma-semana.ghtml",
-      "source": "G1",
-      "region": "Brasil",
-      "publishedAt": "2026-12-13T08:00:00+00:00",
-      "summary": "Após mais de 70 dias de chuva, Grande SP registra nove deslizamentos e desabamentos em uma semana Após mais de 70 dias seguidos de chuva na Região Metropolitana de São Paulo, o solo encharcado aumenta o risco de deslizamentos de terra e desabamentos. Só nesta semana, foram registradas nove ocorrências desse tipo na Gra",
-      "category": "Clima"
-    },
-    {
-      "title": "Escondida em pneu na fronteira, entregue em isopor na porta de casa: o caminho da caneta paraguaia até o Brasil",
-      "url": "https://g1.globo.com/saude/noticia/2026/12/13/escondida-em-pneu-na-fronteira-entregue-em-isopor-na-porta-de-casa-o-caminho-da-caneta-paraguaia-ate-o-brasil.ghtml",
-      "source": "G1",
-      "region": "Brasil",
-      "publishedAt": "2026-12-13T08:00:00+00:00",
-      "summary": "PF encontra fungos e bactérias em canetas do Paraguai Todo mês, um motoboy deixa na casa de Vanessa (nome fictício) uma marmita de isopor com placas de gelo. Dentro, está a ampola de tirzepatida paraguaia que ela aplica sozinha, sem acompanhamento médico. Foi a manicure do salão que indicou a vendedora. Em conversas co",
-      "category": "Saúde"
-    },
-    {
-      "title": "Aprovada no ITA se motivou a entrar no instituto ao perceber baixa presença de mulheres",
-      "url": "https://g1.globo.com/ce/ceara/educacao/noticia/2026/12/13/aprovada-no-ita-se-motivou-a-entrar-no-instituto-ao-perceber-baixa-presenca-de-mulheres.ghtml",
-      "source": "G1",
-      "region": "Brasil",
-      "publishedAt": "2026-12-13T08:00:00+00:00",
-      "summary": "Jovem de Fortaleza que passou no ITA fala sobre felicidade na aprovação. A baixa presença de mulheres entre os aprovados no Instituto Tecnológico de Aeronáutica (ITA) foi um dos fatores que motivaram Manuela Sóstenes, de 19 anos, a tentar uma vaga na instituição. Moradora de Fortaleza, a jovem é uma das sete mulheres a",
-      "category": "Mundo"
-    },
-    {
-      "title": "Jovem com deficiência visual cursa pedagogia e sonha em ajudar crianças com dificuldades de aprendizagem no PI",
-      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/13/jovem-deficiencia-visual-pedagogia.ghtml",
-      "source": "G1",
-      "region": "Brasil",
-      "publishedAt": "2026-12-13T08:00:00+00:00",
-      "summary": "Jovem com deficiência visual cursa pedagogia e sonha em ajudar crianças no Piauí Com deficiência visual desde o nascimento, Gustavo Batista Pereira Lopes, de 23 anos, desenvolveu, a partir dos desafios que enfrentou ao longo da vida, um objetivo: ajudar crianças com dificuldades de aprendizagem. Neste sábado (13), é ce",
-      "category": "Ciência & Tech"
-    },
-    {
-      "title": "SC paga até R$ 7,5 mil a produtores para preservação ambiental; entenda",
-      "url": "https://g1.globo.com/sc/santa-catarina/noticia/2026/12/13/sc-paga-ate-r-75-mil-a-produtores-para-preservacao-ambiental-entenda.ghtml",
-      "source": "G1",
-      "region": "Brasil",
-      "publishedAt": "2026-12-13T08:00:00+00:00",
-      "summary": "Mata Atlântica em Santa Catarina IMA/Divulgação Uma iniciativa para incentivar a preservação da floresta nativa em Santa Catarina paga até R$ 7,5 mil a produtores rurais que conservem o meio ambiente nas próprias propriedades. Até dezembro, o Programa Mais Verde alcançou 2,5 mil inscritos, conforme a Secretaria do Meio",
-      "category": "Mundo"
-    },
-    {
-      "title": "O que acontece no nosso cérebro quando temos uma ideia genial?",
-      "url": "https://g1.globo.com/ciencia/noticia/2026/12/13/o-que-acontece-no-nosso-cerebro-quando-temos-uma-ideia-genial.ghtml",
-      "source": "G1",
-      "region": "Brasil",
-      "publishedAt": "2026-12-13T08:00:00+00:00",
-      "summary": "A criatividade envolve a capacidade do cérebro de estabelecer novas conexões entre memórias, conhecimentos e experiências acumuladas ao longo da vida. Adobe Stock Às vezes, uma ideia surge quando menos esperamos. Durante um banho, em uma caminhada, no meio de uma conversa ou justamente quando desistimos de procurar a s",
-      "category": "Mundo"
-    },
-    {
-      "title": "Mãe e filha fazem primeiro voo juntas como comissárias: 'Uma diversão'",
-      "url": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/13/mae-e-filha-fazem-primeiro-voo-juntas-como-comissarias-uma-diversao.ghtml",
-      "source": "G1",
-      "region": "Brasil",
-      "publishedAt": "2026-12-13T08:00:00+00:00",
-      "summary": "Mãe e filha fazem primeiro voo juntas como comissárias A comissária Cristina Francisco de Jesus, de 59 anos, está acostumada a passar horas dentro de aviões por causa do trabalho. Em novembro, porém, viveu uma experiência diferente: pela primeira vez, dividiu a rotina de bordo com a filha, Nathalia Cuencas, de 30 anos.",
-      "category": "Mundo"
-    },
-    {
-      "title": "Zepetto: fabricante de brinquedos do Sul de MG começou aos quatro anos com sabugo de milho e lata de goiabada",
-      "url": "https://g1.globo.com/mg/sul-de-minas/noticia/2026/12/13/zepetto-fabricante-de-brinquedos-do-sul-de-mg-comecou-aos-quatro-anos-com-sabugo-de-milho-e-lata-de-goiabada.ghtml",
-      "source": "G1",
-      "region": "Brasil",
-      "publishedAt": "2026-12-13T08:00:00+00:00",
-      "summary": "Zepetto: fabricante de brinquedos do Sul de MG começou aos 4 anos com sabugo e lata José Lopes Viana, de 78 anos, o Zepetto, sempre soube o que queria fazer: fabricar brinquedos. Começou cedo. Aos 4 anos, o que era inútil para os outros se transformava em diversão nas suas mãos: jogo de futebol de botões feitos com ped",
+      "publishedAt": "2026-12-14T00:15:46+00:00",
+      "summary": "Ex-jogador também afirmou que os atletas da Amarelinha perderam a paixão pela camisa durante entrevista ao CNN Esportes S/A deste domingo (13)",
       "category": "Esportes"
     },
     {
-      "title": "Leite integral ou desnatado? O que novas pesquisas revelam sobre obesidade e saúde do coração",
-      "url": "https://g1.globo.com/saude/noticia/2026/12/13/leite-integral-ou-desnatado-o-que-novas-pesquisas-revelam-sobre-obesidade-e-saude-do-coracao.ghtml",
-      "source": "G1",
-      "region": "Brasil",
-      "publishedAt": "2026-12-13T08:00:00+00:00",
-      "summary": "Leite integral ou desnatado: estamos removendo a gordura errada? Hryshchyshen Serhii/Shutterstock Durante décadas, milhões de consumidores foram ao supermercado convencidos de que escolher uma embalagem de leite desnatado era uma pequena vitória para sua saúde. Menos gordura, menos calorias e, aparentemente, menos chan",
-      "category": "Economia"
+      "title": "PS, PSD e Chega no seu melhor",
+      "url": "https://observador.pt/opiniao/ps-psd-e-chega-no-seu-melhor/",
+      "source": "Observador",
+      "region": "Portugal",
+      "publishedAt": "2026-12-14T00:15:20+00:00",
+      "summary": "A democracia representativa exige partidos fortes, mas também deputados com autonomia.",
+      "category": "Política"
     },
     {
-      "title": "Após tocar no Rock in Rio, banda de Taubaté vai abrir shows de ex-guitarrista do Scorpions na Europa",
-      "url": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/13/apos-tocar-no-rock-in-rio-banda-de-taubate-vai-abrir-shows-de-ex-guitarrista-do-scorpions-na-europa.ghtml",
-      "source": "G1",
-      "region": "Brasil",
-      "publishedAt": "2026-12-13T08:00:00+00:00",
-      "summary": "Banda Black Jack, de Taubaté Ian Luz Uma banda de Taubaté, no interior de São Paulo, vai cruzar o oceano pela primeira vez para levar o rock brasileiro à Europa. Em março de 2027, a Black Jack fará uma turnê por cinco países e será responsável por abrir shows do guitarrista alemão Michael Schenker, que integrou bandas ",
-      "category": "Economia"
-    },
-    {
-      "title": "Naufrágio no RS: Marinha e PF apuram circunstâncias do acidente no mar que deixou 1 morto, 15 desaparecidos e 9 sobreviventes",
-      "url": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/13/naufragio-rs-marinha-pf-apuram-circunstancias-acidente-mar-rs.ghtml",
-      "source": "G1",
-      "region": "Brasil",
-      "publishedAt": "2026-12-13T08:00:00+00:00",
-      "summary": "Seguem buscas por 15 desaparecidos após naufrágio no RS O naufrágio do barco pesqueiro Alalunga V na última quarta-feira (9), no litoral do Rio Grande do Sul, é alvo de apurações da Marinha do Brasil e da Polícia Federal (PF). O caso deixou um morto, 15 desaparecidos e nove sobreviventes. A PF informou que vai iniciar ",
+      "title": "Palma vs. Santa Clara: proibido concordar",
+      "url": "https://observador.pt/opiniao/palma-vs-santa-clara-proibido-concordar/",
+      "source": "Observador",
+      "region": "Portugal",
+      "publishedAt": "2026-12-14T00:14:13+00:00",
+      "summary": "Portugal não precisa de mais comentadores. Precisa de argumentos sólidos e de quem os confronte. Caros Palma e Santa Clara, desentendam-se, se fazem favor. Para consensos, já temos o horário nobre.",
       "category": "Mundo"
     },
     {
-      "title": "Internada há dois meses, menina de 11 anos que não pôde ir à formatura ganha cerimônia em hospital de Curitiba: ‘Eu queria muito participar’",
-      "url": "https://g1.globo.com/pr/parana/noticia/2026/12/13/internada-ha-dois-meses-menina-de-11-anos-que-nao-pode-ir-a-formatura-ganha-cerimonia-em-hospital-de-curitiba-eu-queria-muito-participar.ghtml",
-      "source": "G1",
+      "title": "A indústria do apocalipse",
+      "url": "https://observador.pt/opiniao/a-industria-do-apocalipse/",
+      "source": "Observador",
+      "region": "Portugal",
+      "publishedAt": "2026-12-14T00:11:46+00:00",
+      "summary": "Parece que parte da economia e da vida social precisa do apocalipse próximo, independentemente das consequências que isso traz a quem deve, de facto, proteger-nos contra as ameaças do dia a dia.",
+      "category": "Economia"
+    },
+    {
+      "title": "Uma Civilização em Ebulição.",
+      "url": "https://observador.pt/opiniao/ideias-sobre-a-convulsao-social-em-franca/",
+      "source": "Observador",
+      "region": "Portugal",
+      "publishedAt": "2026-12-14T00:08:38+00:00",
+      "summary": "\"Quando o líder espiritual europeu, França, se vê sob ameaça, por norma o Continente se constipa- o ideal de Civilização não deve ser abandonado.\"",
+      "category": "Economia"
+    },
+    {
+      "title": "Funcionários chineses sobem em telhado da BYD para cobrar salários",
+      "url": "https://www.cnnbrasil.com.br/nacional/nordeste/ba/funcionarios-chineses-sobem-em-telhado-da-byd-para-cobrar-salarios/",
+      "source": "CNN Brasil",
       "region": "Brasil",
-      "publishedAt": "2026-12-13T08:00:00+00:00",
-      "summary": "Internada há dois meses, menina de 11 anos ganha formatura especial em hospital de Curitib A formatura do 5º ano do Ensino Fundamental ganhou um cenário diferente para Pietra Pereira Carneiro, de 11 anos. Internada há cerca de dois meses no Hospital Pequeno Príncipe, em Curitiba, ela não poderia comemorar a conclusão d",
+      "publishedAt": "2026-12-14T00:07:59+00:00",
+      "summary": "Caso aconteceu na última sexta-feira (11) em Camaçari, na Região Metropolitana de Salvador (BA); BYD afirmou que trabalhadores são funcionários de empresas terceirizadas responsáveis por obras da fábrica",
+      "category": "Economia"
+    },
+    {
+      "title": "Regionalização ou descentralização?",
+      "url": "https://observador.pt/opiniao/regionalizacao-ou-descentralizacao-o-caminho-e-reforcar-o-poder-local/",
+      "source": "Observador",
+      "region": "Portugal",
+      "publishedAt": "2026-12-14T00:07:23+00:00",
+      "summary": "Porque a democracia não se mede pelo número de órgãos que criamos, mas pela capacidade de quem nos representa para ouvir, decidir e prestar contas a quem os elegeu.",
+      "category": "Mundo"
+    },
+    {
+      "title": "O Liberalismo também é para os Seniores",
+      "url": "https://observador.pt/opiniao/o-liberalismo-tambem-e-para-os-seniores/",
+      "source": "Observador",
+      "region": "Portugal",
+      "publishedAt": "2026-12-14T00:07:18+00:00",
+      "summary": "Na atualidade são cada vez mais frequentes os discursos de polarização entre “novos” e “velhos”, procurando-se criar a ideia de que há “partidos dos novos” e “partidos dos velhos”.",
+      "category": "Política"
+    },
+    {
+      "title": "O poder local, a grande escola da democracia",
+      "url": "https://observador.pt/opiniao/o-poder-local-a-grande-escola-da-democracia/",
+      "source": "Observador",
+      "region": "Portugal",
+      "publishedAt": "2026-12-14T00:06:14+00:00",
+      "summary": "Há 50 anos, Portugal teve a coragem de confiar nas suas terras. Meio século depois, o poder local é uma das mais extraordinárias provas de que o País é maior do que o seu centro de decisão",
+      "category": "Mundo"
+    },
+    {
+      "title": "Juíza bloqueia indefinidamente plano de Trump para novo campo de golfe",
+      "url": "https://www.cnnbrasil.com.br/internacional/juiza-bloqueia-indefinidamente-plano-de-trump-para-novo-campo-de-golfe/",
+      "source": "CNN Brasil",
+      "region": "Brasil",
+      "publishedAt": "2026-12-14T00:05:00+00:00",
+      "summary": "Presidente dos Estados Unidos quer fechar uma área de lazer próxima à Casa Branca que inclui um campo de golfe público e uma pista de lazer bastante frequentada",
+      "category": "Política"
+    },
+    {
+      "title": "Destruição de infraestruturas: os drones a jato russos",
+      "url": "https://observador.pt/opiniao/missao-de-destruicao-de-infraestruturas-os-drones-a-jato-da-russia-e-como-dete-los/",
+      "source": "Observador",
+      "region": "Portugal",
+      "publishedAt": "2026-12-14T00:04:17+00:00",
+      "summary": "Os novos drones a jato, mais rápidos e muito mais baratos do que mísseis, estão a bloquear pontes em Kiev. A Europa tem de construir interceptores baratos agora, enquanto é só a Ucrânia o alvo.",
+      "category": "Economia"
+    },
+    {
+      "title": "Sobreviventes de naufrágio no RS fazem fisioterapia em hospital",
+      "url": "https://www.cnnbrasil.com.br/nacional/sul/rs/sobreviventes-de-naufragio-no-rs-fazem-fisioterapia-em-hospital/",
+      "source": "CNN Brasil",
+      "region": "Brasil",
+      "publishedAt": "2026-12-13T23:54:39+00:00",
+      "summary": "Três pacientes apresentam melhora e realizam atividades ao ar livre; 15 pessoas continuam desaparecidas",
+      "category": "Ciência & Tech"
+    },
+    {
+      "title": "OPAS alerta para impacto do El Niño na saúde da América Latina",
+      "url": "https://www.cnnbrasil.com.br/nacional/brasil/opas-alerta-para-impacto-do-el-nino-na-saude-da-america-latina/",
+      "source": "CNN Brasil",
+      "region": "Brasil",
+      "publishedAt": "2026-12-13T23:42:00+00:00",
+      "summary": "Fenômeno climático deve atingir o pico entre 2026 e 2027 favorecendo o aumento de doenças infecciosas no Brasil",
       "category": "Saúde"
     },
     {
-      "title": "7h Presidente da República chega hoje à Roménia",
-      "url": "https://www.rtp.pt/noticias/noticiario-antena1/7h-presidente-da-republica-chega-hoje-a-romenia_a1_1785156",
+      "title": "23h Protestos pela habitação voltam às ruas a 5 de janeiro",
+      "url": "https://www.rtp.pt/noticias/noticiario-antena1/23h-protestos-pela-habitacao-voltam-as-ruas-a-5-de-janeiro_a1_1785270",
       "source": "RTP Notícias",
       "region": "Portugal",
-      "publishedAt": "2026-12-13T07:20:03+00:00",
-      "summary": "",
-      "category": "Política"
-    },
-    {
-      "title": "7h. Presidente da República em visita à Roménia",
-      "url": "https://observador.pt/programas/noticiario/as-noticias-das-7h-2592/",
-      "source": "Observador",
-      "region": "Portugal",
-      "publishedAt": "2026-12-13T07:16:44+00:00",
-      "summary": "António José Seguro chega hoje e vai reunir-se com o homólogo Nicușor Danu. De manhã realiza visita aos militares portugueses em missão da NATO no país. Ainda, PCP critica reformas do Governo.",
-      "category": "Política"
-    },
-    {
-      "title": "Mega-Sena 3098: concurso deve pagar R$ 12 milhões neste domingo (13)",
-      "url": "https://www.cnnbrasil.com.br/economia/seu-bolso/loterias/mega-sena-3098-13-dezembro-2026/",
-      "source": "CNN Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-13T07:00:25+00:00",
-      "summary": "Último sorteio não teve vencedores e prêmio acumulou para os potenciais vencedores de hoje",
-      "category": "Mundo"
-    },
-    {
-      "title": "Alas digitais do bolsonarismo disputam poder na direita, diz pesquisadora",
-      "url": "https://www.cnnbrasil.com.br/politica/alas-digitais-do-bolsonarismo-disputam-poder-na-direita-diz-pesquisadora/",
-      "source": "CNN Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-13T07:00:11+00:00",
-      "summary": "No WW Especial, a cientista política Camila Rocha, do Cebrap, afirma que a estrutura online do movimento “vampiriza” legendas institucionais, gerando embates internos e uma “cadeia de lealdade” em torno da família Bolsonaro",
-      "category": "Ciência & Tech"
-    },
-    {
-      "title": "Agente da Meta, Muse supera ChatGPT e soma 51% das compras feitas por IA",
-      "url": "https://www.cnnbrasil.com.br/economia/money/inteligencia-artificial/agente-da-meta-muse-supera-chatgpt-e-soma-51-das-compras-feitas-por-ia/",
-      "source": "CNN Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-13T07:00:10+00:00",
-      "summary": "Grok e ChatGPT vieram na sequência; especialista destacou necessidade de marcas brasileiras se adaptarem ao comércio agêntico",
-      "category": "Ciência & Tech"
-    },
-    {
-      "title": "Lula embarca para o G20, nos Estados Unidos, neste domingo (13)",
-      "url": "https://www.cnnbrasil.com.br/politica/lula-embarca-para-o-g20-nos-estados-unidos-neste-domingo-13/",
-      "source": "CNN Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-13T06:40:03+00:00",
-      "summary": "Presidente terá reunião com sindicalistas americanos e líderes de outros países; chefe do Executivo prevê fechar escolha de novos ministros após retorno ao Brasil",
-      "category": "Política"
-    },
-    {
-      "title": "Unesp 2027: 2ª fase do vestibular acontece neste domingo e segunda-feira",
-      "url": "https://www.cnnbrasil.com.br/educacao/unesp-2027-2a-fase-do-vestibular-acontece-neste-domingo-e-segunda-feira/",
-      "source": "CNN Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-13T06:33:25+00:00",
-      "summary": "Portões abrem às 11h30 e fecham às 12h30; provas terão questões discursivas de ciências humanas e sociais aplicadas, ciências da natureza, matemática, linguagens, além da redação",
-      "category": "Ciência & Tech"
-    },
-    {
-      "title": "5×2, dosimetria, caso Master: as pautas pendentes no STF antes do recesso",
-      "url": "https://www.cnnbrasil.com.br/politica/5x2-dosimetria-caso-master-as-pautas-pendentes-no-stf-antes-do-recesso/",
-      "source": "CNN Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-13T06:30:21+00:00",
-      "summary": "Supremo deve definir regras para a nova jornada de trabalho, concluir a análise da lei que reduz penas pelo 8 de Janeiro e votar proposta que restringe policiais nos gabinetes da Corte",
-      "category": "Política"
-    },
-    {
-      "title": "6h Autoridades espanholas tentam recuperar avioneta caída ao mar",
-      "url": "https://www.rtp.pt/noticias/noticiario-antena1/6h-autoridades-espanholas-tentam-recuperar-avioneta-caida-ao-mar_a1_1785155",
-      "source": "RTP Notícias",
-      "region": "Portugal",
-      "publishedAt": "2026-12-13T06:24:03+00:00",
+      "publishedAt": "2026-12-13T23:19:02+00:00",
       "summary": "",
       "category": "Mundo"
     },
     {
-      "title": "6h. Processos contra a AIMA a caminho da regularização",
-      "url": "https://observador.pt/programas/noticiario/as-noticias-das-6h-2580/",
-      "source": "Observador",
+      "title": "Ministro da Educação revela que há 4.417 alunos sem professores desde o início do ano letivo",
+      "url": "https://www.rtp.pt/noticias/pais/ministro-da-educacao-revela-que-ha-4-417-alunos-sem-professores-desde-o-inicio-do-ano-letivo_n1785263",
+      "source": "RTP Notícias",
       "region": "Portugal",
-      "publishedAt": "2026-12-13T06:14:14+00:00",
-      "summary": "Presidente do CSTAF considera que uma nova explosão de casos depende da agência para as migrações. Ainda, Donald Trump diz que Vladimir Putin vai participar na cimeira do G20 por videoconferência.",
+      "publishedAt": "2026-12-13T22:47:28+00:00",
+      "summary": "O ministro da Educação revelou hoje que há 4.417 alunos que estão desde o início do ano letivo sem todos os professores atribuídos, sendo o Seixal o concelho com mais casos.",
       "category": "Política"
     },
     {
-      "title": "Especial Natal. A árvore de Natal tem a ver com a Bíblia?",
-      "url": "https://observador.pt/programas/as-historias-da-biblia/especial-natal-a-arvore-de-natal-tem-a-ver-com-a-biblia/",
-      "source": "Observador",
-      "region": "Portugal",
-      "publishedAt": "2026-12-13T06:03:42+00:00",
-      "summary": "Apesar da escassez de detalhes a Bíblia permite imaginar o presépio com os Reis Magos (e até os animais). E a árvore de Natal? Novo episódio da temporada especial de Natal de \"As Histórias da Bíblia\".",
-      "category": "Clima"
-    },
-    {
-      "title": "O meu pai tem Alzheimer. Sinais, estratégias e apoios",
-      "url": "https://observador.pt/programas/manual-de-instrues-para-humanos/o-meu-pai-tem-alzheimer-sinais-estrategias-e-apoios/",
-      "source": "Observador",
-      "region": "Portugal",
-      "publishedAt": "2026-12-13T06:03:41+00:00",
-      "summary": "Como distinguir um esquecimento normal de um sinal de demência, os fatores de risco que se podem prevenir e como cuidar de um pai ou mãe com Alzheimer, entre estatuto, apoios e o impacto emocional. Deixe aqui as suas dúvidas, sugestões...",
-      "category": "Mundo"
-    },
-    {
-      "title": "Plural de “pionés” e o mito do “mais grande”",
-      "url": "https://observador.pt/programas/portugues-suave/plural-de-piones-e-o-mito-do-mais-grande/",
-      "source": "Observador",
-      "region": "Portugal",
-      "publishedAt": "2026-12-13T06:02:18+00:00",
-      "summary": "Qual o plural de “pionés”? Diz-se “insonso” ou “insosso”? Porque é que é errado dizer “mais grande”? Marco Neves esclarece.",
-      "category": "Mundo"
-    },
-    {
-      "title": "Esqueça o couro e a madeira: carros estreiam novos materiais",
-      "url": "https://observador.pt/programas/operacao-stop/esqueca-o-couro-e-a-madeira-carros-estreiam-novos-materiais/",
-      "source": "Observador",
-      "region": "Portugal",
-      "publishedAt": "2026-12-13T06:02:17+00:00",
-      "summary": "A indústria automóvel está a trocar o couro e a madeira nos carros de luxo e nos desportivos, por materiais que até aqui colocávamos no lixo. Descubra como estão a evoluir as matérias-primas.",
-      "category": "Mundo"
-    },
-    {
-      "title": "5h. Putin vai participar no G20 por videoconferência",
-      "url": "https://observador.pt/programas/noticiario/as-noticias-das-5h-1590/",
-      "source": "Observador",
-      "region": "Portugal",
-      "publishedAt": "2026-12-13T05:12:22+00:00",
-      "summary": "Donald Trump confirma reviravolta em relação à presença física prevista na cimeira, que começa amnhã, nos arredores de Miami. Ainda, esta noite Acampada tentou voltar a montar tendas em Lisboa.",
-      "category": "Mundo"
-    },
-    {
-      "title": "Tigre que escapou de zoológico na Índia é recapturado, diz autoridade",
-      "url": "https://www.cnnbrasil.com.br/internacional/tigre-que-escapou-de-zoologico-na-india-e-recapturado-diz-autoridade/",
+      "title": "Justiça converte em preventiva prisão de suspeito de matar prefeito no RJ",
+      "url": "https://www.cnnbrasil.com.br/nacional/sudeste/rj/justica-converte-em-preventiva-prisao-de-suspeito-de-matar-prefeito-no-rj/",
       "source": "CNN Brasil",
       "region": "Brasil",
-      "publishedAt": "2026-12-13T05:07:38+00:00",
-      "summary": "O ministro das florestas de Tamil Nadu, no sul do país, disse que equipes usaram drones e elefantes para procurar o animal, que foi tranquilizado antes de ser capturado em segurança",
+      "publishedAt": "2026-12-13T22:37:58+00:00",
+      "summary": "Marcos Abrahão (União Brasil) foi morto a tiros na manhã da última quarta-feira (9), no bairro Bela Vista, na região metropolitana do Rio; suspeito foi preso dois dias depois do crime",
       "category": "Política"
     },
     {
-      "title": "Como o regulamento da FIA em 2026 mudou os carros da Fórmula 1",
-      "url": "https://www.cnnbrasil.com.br/esportes/automobilismo/como-o-regulamento-da-fia-em-2026-mudou-os-carros-da-formula-1/",
-      "source": "CNN Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-13T05:00:33+00:00",
-      "summary": "Carros 30 kg mais leves, aerodinâmica ativa e motor com quase 50% de potência elétrica deram domínio à Mercedes na temporada e levaram a FIA a ajustar as regras para 2027 e 2030",
-      "category": "Clima"
-    },
-    {
-      "title": "4h Afinal manifestantes decidem abandonar Praça do Município",
-      "url": "https://www.rtp.pt/noticias/noticiario-antena1/4h-afinal-manifestantes-decidem-abandonar-praca-do-municipio_a1_1785149",
+      "title": "Treinador Edo Bosch confirma saída do hóquei Sporting no final da época",
+      "url": "https://www.rtp.pt/noticias/hoquei/treinador-edo-bosch-confirma-saida-do-hoquei-sporting-no-final-da-epoca_d1785268",
       "source": "RTP Notícias",
       "region": "Portugal",
-      "publishedAt": "2026-12-13T04:57:02+00:00",
-      "summary": "",
+      "publishedAt": "2026-12-13T22:37:40+00:00",
+      "summary": "O treinador de hóquei em patins do Sporting, Edo Bosch, confirmou hoje que deixará o emblema leonino no final da presente época, revelando que a decisão foi tomada na época passada.",
       "category": "Mundo"
     },
     {
-      "title": "3h Acampada decide manter algumas tendas por \"simbolismo\"",
-      "url": "https://www.rtp.pt/noticias/noticiario-antena1/3h-acampada-decide-manter-algumas-tendas-por-simbolismo_a1_1785148",
+      "title": "Operação de resgate da aeronave que caiu na Galiza foi suspensa",
+      "url": "https://www.rtp.pt/noticias/mundo/operacao-de-resgate-da-aeronave-que-caiu-na-galiza-foi-suspensa_n1785266",
       "source": "RTP Notícias",
       "region": "Portugal",
-      "publishedAt": "2026-12-13T04:56:02+00:00",
-      "summary": "",
+      "publishedAt": "2026-12-13T22:35:46+00:00",
+      "summary": "A operação de resgate da aeronave que caiu na Galiza e dos três corpos dos portugueses que seguiam a bordo foi suspensa por causa de uma “incidência”.",
       "category": "Mundo"
     },
     {
-      "title": "2h Acampada de Lisboa. PSP retira tendas da Praça do Município",
-      "url": "https://www.rtp.pt/noticias/noticiario-antena1/2h-acampada-de-lisboa-psp-retira-tendas-da-praca-do-municipio_a1_1785147",
+      "title": "Marselha ganha em Lyon e reforça segundo lugar em França",
+      "url": "https://www.rtp.pt/noticias/futebol-internacional/marselha-ganha-em-lyon-e-reforca-segundo-lugar-em-franca_d1785267",
       "source": "RTP Notícias",
       "region": "Portugal",
-      "publishedAt": "2026-12-13T04:54:03+00:00",
-      "summary": "",
-      "category": "Mundo"
-    },
-    {
-      "title": "A noite em que a Acampada tentou voltar a Lisboa",
-      "url": "https://observador.pt/especiais/tres-horas-de-assembleia-que-terminaram-em-cinco-minutos-de-intervencao-policial-a-noite-em-que-a-acampada-tentou-voltar-a-lisboa/",
-      "source": "Observador",
-      "region": "Portugal",
-      "publishedAt": "2026-12-13T04:17:38+00:00",
-      "summary": "Manifestantes procuraram montar tendas na Praça do Município, mas nova intervenção policial travou acampada. Única tenda solitária que ficou na praça foi levada em desmobilização conjunta.",
-      "category": "Mundo"
-    },
-    {
-      "title": "4h. Manifestantes decidem desmobilizar da Praça do Município",
-      "url": "https://observador.pt/programas/noticiario/as-noticias-das-4h-2486/",
-      "source": "Observador",
-      "region": "Portugal",
-      "publishedAt": "2026-12-13T04:13:33+00:00",
-      "summary": "Depois de atuação da polícia e de erguer tendas em protesto simbólico, Acampada de Lisboa decide desmobilizar. Ainda, António José Seguro, reúne-se este domingo, em Bucareste, com o homólogo romeno.",
-      "category": "Mundo"
-    },
-    {
-      "title": "3h. Acampada volta a erguer tendas na Praça do Município",
-      "url": "https://observador.pt/programas/noticiario/as-noticias-das-3h-2523/",
-      "source": "Observador",
-      "region": "Portugal",
-      "publishedAt": "2026-12-13T03:13:13+00:00",
-      "summary": "Após nova deliberação, manifestantes decidiram erguer poucas tendas que não foram apreendidas pela polícia. Ainda, PCP classifica reformas do Governo como “machadadas” nos direitos dos trabalhadores.",
-      "category": "Política"
-    },
-    {
-      "title": "Israel tem protestos pró e contra novo governo, após queda de Netanyahu",
-      "url": "https://www.cnnbrasil.com.br/internacional/israel-tem-protestos-pro-e-contra-novo-governo-apos-queda-de-netanyahu/",
-      "source": "CNN Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-13T02:35:11+00:00",
-      "summary": "Israelenses celebraram vitória de Gadi Eisenkot na Praça dos Reféns, em Tel Aviv, a poucos metros de um bloqueio de uma rodovia por manifestantes contrários ao novo governo",
-      "category": "Política"
-    },
-    {
-      "title": "Natal no Alvorada vira palco para Lula acenar ao centrão e ampliar base",
-      "url": "https://www.cnnbrasil.com.br/politica/natal-no-alvorada-vira-palco-para-lula-acenar-ao-centrao-e-ampliar-base/",
-      "source": "CNN Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-13T02:20:14+00:00",
-      "summary": "Entre show de luzes e apresentações musicais, encontro teve discurso de conciliação",
-      "category": "Mundo"
-    },
-    {
-      "title": "Palácio do Alvorada inaugura árvore e programação especial de Natal",
-      "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/palacio-do-alvorada-inaugura-arvore-e-programacao-especial-de-natal",
-      "source": "Agência Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-13T00:32:00+00:00",
-      "summary": "A área de visitação do Palácio da Alvorada, em Brasília, recebeu neste sábado (12), pela primeira vez, uma programação especial de Natal, gratuita e aberta ao público. O projeto acontece a céu aberto e contou com apresentações da Banda Pé do Cerrado e da Orquestra Ouro Preto. A proposta é transformar a área de visitaçã",
-      "category": "Mundo"
-    },
-    {
-      "title": "00h Manifestantes preparam-se para pernoitar na Praça do Munícipio",
-      "url": "https://www.rtp.pt/noticias/noticiario-antena1/00h-manifestantes-preparam-se-para-pernoitar-na-praca-do-municipio_a1_1785143",
-      "source": "RTP Notícias",
-      "region": "Portugal",
-      "publishedAt": "2026-12-13T00:21:02+00:00",
-      "summary": "",
-      "category": "Mundo"
-    },
-    {
-      "title": "23h Habitação. Manifestantes querem acampar na Praça do Município em Lisboa",
-      "url": "https://www.rtp.pt/noticias/noticiario-antena1/23h-habitacao-manifestantes-querem-acampar-na-praca-do-municipio-em-lisboa_a1_1785140",
-      "source": "RTP Notícias",
-      "region": "Portugal",
-      "publishedAt": "2026-12-12T23:29:02+00:00",
-      "summary": "",
-      "category": "Mundo"
-    },
-    {
-      "title": "Naná Silva vence duelo contra lenda Venus Williams em jogo de exibição",
-      "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/nana-silva-vence-duelo-contra-lenda-venus-williams-em-jogo-de-exibicao",
-      "source": "Agência Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-12T22:59:00+00:00",
-      "summary": "A jovem tenista brasileira Naná Silva, 16 anos, venceu o duelo realizado no final da tarde deste sábado (12) contra a lenda mundial Venus Williams, 46 anos, pelo Super Match 2026. O jogo de exibição ocoreu no Nubank Parque, em São Paulo. A promessa do tênis brasileiro bateu a dona de sete títulos de Grand Slams por 2 s",
+      "publishedAt": "2026-12-13T22:34:32+00:00",
+      "summary": "O Marselha manteve o hoje o segundo lugar na Liga francesa de futebol, depois de uma excelente vitória por 2-1 no terreno do Lyon, partida em que estava em jogo a vice-liderança do campeonato.",
       "category": "Esportes"
     },
     {
-      "title": "Acampada de Lisboa decide voltar a montar tendas na Praça do Município",
-      "url": "https://www.rtp.pt/noticias/pais/acampada-de-lisboa-decide-voltar-a-montar-tendas-na-praca-do-municipio_n1785139",
-      "source": "RTP Notícias",
-      "region": "Portugal",
-      "publishedAt": "2026-12-12T22:55:27+00:00",
-      "summary": "O movimento “Acampada de Lisboa” decidiu, este sábado, voltar a montar tendas e pernoitar na Praça do Município, apesar dos pareceres negativos da Câmara Municipal e da PSP.",
-      "category": "Política"
-    },
-    {
-      "title": "Cinco recordes caem no terceiro dia dos Nacionais de piscina curta",
-      "url": "https://www.rtp.pt/noticias/natacao/cinco-recordes-caem-no-terceiro-dia-dos-nacionais-de-piscina-curta_d1785134",
-      "source": "RTP Notícias",
-      "region": "Portugal",
-      "publishedAt": "2026-12-12T22:38:17+00:00",
-      "summary": "A nadadora Camila Rebelo bateu hoje o recorde dos 100 metros costas, com outras quatro melhores marcas portuguesas a caírem no terceiro dia dos Nacionais de piscina curta, em Tomar.",
-      "category": "Mundo"
-    },
-    {
-      "title": "\"Revoltem-se\". Netanyahu exorta israelitas a \"fazerem ouvir a sua voz\" contra o novo Governo",
-      "url": "https://www.rtp.pt/noticias/mundo/revoltem-se-netanyahu-exorta-israelitas-a-fazerem-ouvir-a-sua-voz-contra-o-novo-governo_n1785132",
-      "source": "RTP Notícias",
-      "region": "Portugal",
-      "publishedAt": "2026-12-12T22:18:44+00:00",
-      "summary": "O ex-primeiro-ministro israelita, Benjamin Netanyahu, pediu, este sábado, aos israelitas que \"façam ouvir a sua voz\" contra o novo Governo, enquanto milhares de pessoas responderam ao seu apelo para se manifestarem em Telavive.",
-      "category": "Política"
-    },
-    {
-      "title": "Reviravolta do Como frente ao Bolonha mantém perseguição aos primeiros",
-      "url": "https://www.rtp.pt/noticias/futebol-internacional/reviravolta-do-como-frente-ao-bolonha-mantem-perseguicao-aos-primeiros_d1785131",
-      "source": "RTP Notícias",
-      "region": "Portugal",
-      "publishedAt": "2026-12-12T22:08:16+00:00",
-      "summary": "O Como aproximou-se hoje dos clubes da frente da Liga italiana de futebol, depois de vencer em casa, graças a uma reviravolta, o Bolonha, por 2-1, em jogo da 15.ª jornada.",
-      "category": "Esportes"
-    },
-    {
-      "title": "Aldeia Marakanã recebe caciques do país em apoio à demarcação",
-      "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/aldeia-marakana-recebe-caciques-do-pais-em-apoio-demarcacao",
-      "source": "Agência Brasil",
+      "title": "“Caminhando para o abismo”: investidor pede pausa no treinamento de IA",
+      "url": "https://www.cnnbrasil.com.br/economia/money/inteligencia-artificial/caminhando-para-o-abismo-investidor-pede-pausa-no-treinamento-de-ia/",
+      "source": "CNN Brasil",
       "region": "Brasil",
-      "publishedAt": "2026-12-12T22:06:00+00:00",
-      "summary": "Caciques de diferentes partes do país se reuniram neste sábado (12), no Rio de Janeiro, em apoio à demarcação da Aldeia Marakanã como território indígena. O local, que fica no espaço onde funcionava o antigo prédio do Museu do Índio, ao lado do estádio de futebol, é uma ocupação sob litígio judicial desde 2006. O caciq",
-      "category": "Ciência & Tech"
-    },
-    {
-      "title": "Santarém tem segunda morte por intoxicação causada por queimadas",
-      "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/santarem-tem-2a-morte-causada-por-intoxicacao-causada-por-queimadas",
-      "source": "Agência Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-12T21:01:00+00:00",
-      "summary": "Mais uma pessoa morreu na cidade de Santarém, no oeste do Pará, vítima de intoxicação causada pelas queimadas que atingem a região, conforme divulgou a prefeitura local neste sábado (12). Não há informações sobre a identidade da vítima. Uma pessoa está internada. Ainda segundo o boletim, 72 pessoas foram atendidas pelo",
-      "category": "Mundo"
-    },
-    {
-      "title": "Trump sanciona projeto que evita paralisação do governo dos EUA",
-      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/trump-sanciona-projeto-que-evita-paralisacao-do-governo-dos-eua",
-      "source": "Agência Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-12T19:47:00+00:00",
-      "summary": "O presidente dos Estados Unidos, Donald Trump, sancionou medida para evitar uma paralisação do governo que poderia causar sérios prejuízos, informou a Casa Branca neste sábado (13). O Senado norte-americano aprovou por 82 votos a 14 o projeto de lei, que já havia passado pela Câmara no início desta semana, após um atra",
-      "category": "Política"
-    },
-    {
-      "title": "Britânica considerada a pessoa mais velha do mundo morre aos 117 anos",
-      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/britanica-considerada-pessoa-mais-velha-do-mundo-morre-aos-117-anos",
-      "source": "Agência Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-12T19:36:00+00:00",
-      "summary": "Ethel Caterham, a britânica que detinha o título de pessoa mais velha já registrada no mundo, morreu aos 117 anos e 111 dias, anunciou o LongeviQuest, um banco de dados das pessoas mais velhas do mundo, nessa sexta-feira (11). O LongeviQuest disse que Caterham, que morava em Surrey, no sul da Inglaterra, morreu na quin",
-      "category": "Mundo"
-    },
-    {
-      "title": "Compras de Natal de última hora exigem atenção contra golpes online",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/compras-de-natal-de-ultima-hora-exigem-atencao-contra-golpes-online",
-      "source": "Agência Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-12T19:25:00+00:00",
-      "summary": "Faltam poucos dias para o Natal mas não são poucos os que deixam para comprar os presentes de última hora. A urgência, a quantidade e a busca por preços imperdíveis são alguns dos ingredientes para tornar o consumidor uma potencial vítima de fraudes pela internet. \"Todos os períodos festivos, comemorativos em que exist",
+      "publishedAt": "2026-12-13T22:32:07+00:00",
+      "summary": "Jaan Tallinn, um dos primeiros investidores da Anthropic, afirma que as empresas de tecnologia priorizam pressões do mercado em vez da segurança dos modelos",
       "category": "Economia"
     },
     {
-      "title": "EUA abrem caminho para excluir migrantes ilegais do censo",
-      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/eua-abrem-caminho-para-excluir-migrantes-ilegais-do-censo",
-      "source": "Agência Brasil",
+      "title": "Real Madrid goleia Osasuna e Bernardo Silva estreia-se a marcar na La Liga",
+      "url": "https://www.rtp.pt/noticias/futebol-internacional/real-madrid-goleia-osasuna-e-bernardo-silva-estreia-se-a-marcar-na-la-liga_d1785264",
+      "source": "RTP Notícias",
+      "region": "Portugal",
+      "publishedAt": "2026-12-13T22:31:44+00:00",
+      "summary": "O Real Madrid goleou hoje o Osasuna, por 5-0, em jogo da 16.ª jornada da Liga espanhola de futebol, regressando aos triunfos no campeonato, com Bernardo Silva a marcar pela primeira vez na prova.",
+      "category": "Esportes"
+    },
+    {
+      "title": "Família nos EUA lucra no período de festas com instalação de luzes de Natal",
+      "url": "https://www.cnnbrasil.com.br/economia/seu-bolso/empreendedorismo-e-trabalho/familia-nos-eua-lucra-no-periodo-de-festas-com-instalacao-de-luzes-de-natal-2/",
+      "source": "CNN Brasil",
       "region": "Brasil",
-      "publishedAt": "2026-12-12T18:58:00+00:00",
-      "summary": "O governo dos Estados Unidos não é obrigado a contabilizar migrantes que se encontram ilegalmente no país em seu censo decenal, de acordo com memorando divulgado nessa sexta-feira (11) pelo Escritório de Assessoria Jurídica do Departamento de Justiça. O memorando, que serve de orientação para as agências federais, revo",
+      "publishedAt": "2026-12-13T22:24:35+00:00",
+      "summary": "Enquanto época é sinônimo de presentes e gantança para alguns, Anna Ortiz descobriu como fazer renda extra durante inverno americano",
+      "category": "Mundo"
+    },
+    {
+      "title": "Novo premiê de Israel deve se reunir com Trump nos EUA na próxima semana",
+      "url": "https://www.cnnbrasil.com.br/internacional/novo-premie-de-israel-deve-se-reunir-com-trump-nos-eua-na-proxima-semana/",
+      "source": "CNN Brasil",
+      "region": "Brasil",
+      "publishedAt": "2026-12-13T21:54:54+00:00",
+      "summary": "Encontro pode acontecer em Mar-a-Lago, na Flórida; Gadi Eisenkot assumiu o governo israelense na quinta-feira (10), após aprovação do Parlamento do país",
       "category": "Política"
     },
     {
-      "title": "Jogador de basquete palestino está entre mortos em ataques israelenses",
-      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/jogador-de-basquete-palestino-esta-entre-mortos-em-ataques-israelenses",
+      "title": "FC Porto assume liderança do nacional de hóquei ao vencer Sporting",
+      "url": "https://www.rtp.pt/noticias/sporting/fc-porto-assume-lideranca-do-nacional-de-hoquei-ao-vencer-sporting_d1785262",
+      "source": "RTP Notícias",
+      "region": "Portugal",
+      "publishedAt": "2026-12-13T21:49:56+00:00",
+      "summary": "O FC Porto assumiu hoje a liderança da fase regular do campeonato nacional de hóquei em Patins ao vencer, no pavilhão João Rocha, o Sporting, por 4-2, em jogo da sétima jornada.",
+      "category": "Esportes"
+    },
+    {
+      "title": "Manchester United derrotado pelo lanterna-vermelha Crystal Palace",
+      "url": "https://www.rtp.pt/noticias/futebol-internacional/manchester-united-derrotado-pelo-lanterna-vermelha-crystal-palace_d1785261",
+      "source": "RTP Notícias",
+      "region": "Portugal",
+      "publishedAt": "2026-12-13T21:46:29+00:00",
+      "summary": "O Manchester United foi hoje derrotado em casa do lanterna-vermelha Crystal Palace, por 2-1, num encontro entre os dois últimos classificados na 15.ª jornada da Liga inglesa de futebol.",
+      "category": "Esportes"
+    },
+    {
+      "title": "Lula chega a Miami para Cúpula do G20 e prevê reuniões com rivais de Trump",
+      "url": "https://www.cnnbrasil.com.br/internacional/lula-chega-a-miami-para-cupula-do-g20-e-preve-reunioes-com-rivais-de-trump/",
+      "source": "CNN Brasil",
+      "region": "Brasil",
+      "publishedAt": "2026-12-13T21:22:31+00:00",
+      "summary": "Cúpula nos Estados Unidos ocorre em um ambiente de atrito diplomático entre o governo brasileiro e o norte-americano",
+      "category": "Política"
+    },
+    {
+      "title": "EUA usam imagem de “Papai Noel do ICE” para ameaçar imigrantes irregulares",
+      "url": "https://www.cnnbrasil.com.br/internacional/eua-usam-imagem-de-papai-noel-do-ice-para-ameacar-imigrantes-irregulares/",
+      "source": "CNN Brasil",
+      "region": "Brasil",
+      "publishedAt": "2026-12-13T21:13:57+00:00",
+      "summary": "Agência fez um chamado direto, afirmando: \"Prezados imigrantes ilegais: entrem na Lista dos Bonzinhos neste Natal. Autodeportem-se AGORA usando o aplicativo CBP HOME\"",
+      "category": "Mundo"
+    },
+    {
+      "title": "\"A Bela Adormecida\" está de regresso ao Teatro Camões",
+      "url": "https://www.rtp.pt/noticias/cultura/a-bela-adormecida-esta-de-regresso-ao-teatro-camoes_v1785259",
+      "source": "RTP Notícias",
+      "region": "Portugal",
+      "publishedAt": "2026-12-13T21:12:48+00:00",
+      "summary": "A Companhia Nacional de Bailado recupera a coreografia criada por Ted Brandsen em 1998, numa nova produção que antecede as celebrações dos 50 anos da Companhia, em 2027.",
+      "category": "Mundo"
+    },
+    {
+      "title": "Marco Silva não compreende castigo aplicado ao colombiano Jhon Durán",
+      "url": "https://www.rtp.pt/noticias/desporto/marco-silva-nao-compreende-castigo-aplicado-ao-colombiano-jhon-duran_v1785258",
+      "source": "RTP Notícias",
+      "region": "Portugal",
+      "publishedAt": "2026-12-13T21:10:48+00:00",
+      "summary": "O Benfica vai defrontar o Sporting de Braga no Estádio da Luz esta segunda-feira. Marco Silva disse na antevisão que não compreende o castigo aplicado ao colombiano Jhon Durán.",
+      "category": "Mundo"
+    },
+    {
+      "title": "Bayer Leverkusen vence Werder Bremen e sobe a segundo na Liga alemã",
+      "url": "https://www.rtp.pt/noticias/futebol-internacional/bayer-leverkusen-vence-werder-bremen-e-sobe-a-segundo-na-liga-alema_d1785257",
+      "source": "RTP Notícias",
+      "region": "Portugal",
+      "publishedAt": "2026-12-13T21:08:21+00:00",
+      "summary": "O Bayer Leverkusen subiu hoje ao segundo lugar da Liga alemã de futebol, com um triunfo por 3-0 em casa do Werder Bremen, na 13.ª jornada, ‘atirando’ o campeão Bayern Munique para um raro quarto lugar.",
+      "category": "Esportes"
+    },
+    {
+      "title": "Governo bloqueou mais de 126 mil sites de apostas ilegais em 2026",
+      "url": "https://www.cnnbrasil.com.br/economia/money/tecnologia/governo-bloqueou-mais-de-126-mil-sites-de-apostas-ilegais-em-2026/",
+      "source": "CNN Brasil",
+      "region": "Brasil",
+      "publishedAt": "2026-12-13T21:05:53+00:00",
+      "summary": "Ações derrubaram 383 apps e atingiram centenas de contas bancárias",
+      "category": "Política"
+    },
+    {
+      "title": "Título da Copinha coroa ano histórico da Ferroviária na base feminina",
+      "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/titulo-da-copinha-coroa-ano-historico-da-ferroviaria-na-base-feminina",
       "source": "Agência Brasil",
       "region": "Brasil",
-      "publishedAt": "2026-12-12T18:42:00+00:00",
-      "summary": "Ataques aéreos israelenses mataram pelo menos 10 pessoas, incluindo um jogador da seleção palestina de basquete, em incidentes separados em toda a Faixa de Gaza nessa sexta-feira (11), informaram autoridades de saúde. Equipes médicas disseram que Musa Khaled Musa, que também jogava pelo time local de basquete Khadamat ",
+      "publishedAt": "2026-12-13T21:02:00+00:00",
+      "summary": "A conquista do título inédito da Copinha F Petrobras no último sábado (12), ao golear o Fluminense por 4 a 0 no Canindé, em São Paulo, corou uma temporada histórica da Associação Ferroviária de Esportes no futebol feminino de base. Foram seis finais em sete possíveis e quatro títulos – sendo um nacional e três estaduai",
+      "category": "Esportes"
+    },
+    {
+      "title": "China habilita mais sete frigoríficos brasileiros para exportação",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/china-habilita-mais-sete-frigorificos-brasileiros-para-exportacao",
+      "source": "Agência Brasil",
+      "region": "Brasil",
+      "publishedAt": "2026-12-13T20:44:00+00:00",
+      "summary": "A China autorizou mais sete estabelecimentos brasileiros a exportar carnes para o mercado asiático. O anúncio foi feito na última sexta-feira (11) pela Administração-Geral de Aduanas da China (GACC) e contempla três unidades produtoras de carne bovina, três de carne de aves e uma de carne suína, distribuídas em cinco e",
+      "category": "Economia"
+    },
+    {
+      "title": "PA: Força Nacional do SUS amplia assistência a atingidos por queimadas",
+      "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/pa-forca-nacional-do-sus-amplia-assistencia-atingidos-por-queimadas",
+      "source": "Agência Brasil",
+      "region": "Brasil",
+      "publishedAt": "2026-12-13T20:25:00+00:00",
+      "summary": "As populações afetadas pelas queimadas e pela estiagem em Santarém, no oeste do Pará, contam desde sábado (12) com o auxílio de mais 34 profissionais da Força Nacional do Sistema Único de Saúde (FN-SUS). Com isso, o efetivo totaliza 44 pessoas destinadas à missão, incluindo os dez que já atuam em territórios indígenas.",
       "category": "Saúde"
     },
     {
-      "title": "Sérvia decreta luto nacional de três dias após explosão em fábrica",
-      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/servia-decreta-luto-nacional-de-tres-dias-apos-explosao-em-fabrica",
+      "title": "Brasil terá CEP Digital para identificar endereços com mais precisão",
+      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/brasil-tera-cep-digital-para-identificar-enderecos-com-mais-precisao",
       "source": "Agência Brasil",
       "region": "Brasil",
-      "publishedAt": "2026-12-12T17:48:00+00:00",
-      "summary": "A Sérvia decretou luto nacional de três dias após violenta explosão, ocorrida na madrugada de hoje (11), numa fábrica de explosivos perto de Belgrado, que deixou pelo menos 11 mortos, anunciou o primeiro-ministro interino. \"Decidimos decretar três dias de luto nacional, de 13 a 15 de dezembro\", declarou Djuro Macut, em",
-      "category": "Política"
+      "publishedAt": "2026-12-13T19:51:00+00:00",
+      "summary": "O Brasil terá um novo sistema de identificação de endereços, chamado CEP Digital. A iniciativa foi regulamentada pelo Ministério das Comunicações por meio de uma portaria publicada na última quinta-feira (10). A proposta é ampliar a precisão na localização de residências e estabelecimentos e modernizar os serviços post",
+      "category": "Ciência & Tech"
+    },
+    {
+      "title": "Naufrágio no RS: buscas por 15 pescadores continuam neste domingo",
+      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/naufragio-no-rs-buscas-por-15-pescadores-continuam-neste-domingo",
+      "source": "Agência Brasil",
+      "region": "Brasil",
+      "publishedAt": "2026-12-13T19:37:00+00:00",
+      "summary": "As buscas pelos 15 pescadores desaparecidos após o naufrágio da embarcação Alalunga V continuam neste domingo (13) no litoral norte do Rio Grande do Sul. A operação, coordenada pela Marinha do Brasil, conta com o apoio da Força Aérea Brasileira (FAB) e abrange uma área de aproximadamente 6 mil quilômetros quadrados (km",
+      "category": "Mundo"
+    },
+    {
+      "title": "TV Brasil celebra os 91 anos da cantora Alaíde Costa neste domingo",
+      "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/tv-brasil-celebra-os-91-anos-da-cantora-alaide-costa-neste-domingo",
+      "source": "Agência Brasil",
+      "region": "Brasil",
+      "publishedAt": "2026-12-13T17:05:00+00:00",
+      "summary": "Em tributo à cantora Alaíde Costa, que completou 91 anos no último dia 8, o programa Recordar TV apresenta na TV Brasil o encontro da diva com o compositor Maurício Tapajós e o produtor e compositor Hermínio Bello de Carvalho, neste domingo (13), às 19h. A homenagem mescla entrevista e performance no especial Água Viva",
+      "category": "Cultura"
+    },
+    {
+      "title": "Oscar do Turismo: Rio é eleito melhor destino de praia sul-americano",
+      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/oscar-do-turismo-rio-e-eleito-melhor-destino-de-praia-sul-americano",
+      "source": "Agência Brasil",
+      "region": "Brasil",
+      "publishedAt": "2026-12-13T16:28:00+00:00",
+      "summary": "Conhecida no mundo pela orla de Copacabana, com seu calçado icônico de pedras portuguesas, a cidade do Rio de Janeiro recebeu nesse sábado (12) dois prêmios internacionais de turismo concedidos pelo World Travel Awards. A premiação internacional reconhece destinos e empresas do setor e é conhecida como o \"Oscar do Turi",
+      "category": "Economia"
+    },
+    {
+      "title": "Rio: lenda do jornalismo policial, Luarlindo Ernesto morre aos 82 anos",
+      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/rio-lenda-do-jornalismo-policial-luarlindo-ernesto-morre-aos-82-anos",
+      "source": "Agência Brasil",
+      "region": "Brasil",
+      "publishedAt": "2026-12-13T15:37:00+00:00",
+      "summary": "O jornalista Luarlindo Ernesto, um dos repórteres investigativos mais antigos em atividade no Rio de Janeiro, morreu nesse sábado (12), aos 82 anos. Luar, como era carinhosamente chamado, estava internado com uma infecção pulmonar desde quinta-feira (10), no Hospital AmericanCor, na zona norte do Rio. Ele deixa três fi",
+      "category": "Saúde"
+    },
+    {
+      "title": "Anatel abre inscrições para concurso de fotos e vídeos",
+      "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/anatel-abre-inscricoes-para-concurso-de-fotos-e-videos",
+      "source": "Agência Brasil",
+      "region": "Brasil",
+      "publishedAt": "2026-12-13T15:01:00+00:00",
+      "summary": "Estão abertas as inscrições para o 4º Concurso de Fotos e Vídeos da Agência Nacional de Telecomunicações (Anatel). Os candidatos podem se inscrever gratuitamente até 3 de janeiro de 2027, pelo site da Agência. Com o tema Mundo Digital: Mais Respeito e Proteção, a edição 2027 do concurso propõe uma reflexão sobre proteç",
+      "category": "Ciência & Tech"
+    },
+    {
+      "title": "Mega-Sena acumula para R$ 34 milhões; confira dezenas sorteadas",
+      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/mega-sena-acumula-para-r-34-milhoes-confira-dezenas-sorteadas",
+      "source": "Agência Brasil",
+      "region": "Brasil",
+      "publishedAt": "2026-12-13T14:57:00+00:00",
+      "summary": "Nenhum apostador acertou as seis dezenas do Concurso 3.098 da Mega-Sena, realizado neste domingo (13), no Espaço da Sorte, em São Paulo. O prêmio acumulou e está estimado em R$ 16 milhões para o próximo sorteio, marcado para terça-feira (15). Os números sorteados hoje foram: 14 - 16 - 25 - 33 - 34 - 35. 42 apostas acer",
+      "category": "Ciência & Tech"
     }
   ],
   "sources": [
