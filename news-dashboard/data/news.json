@@ -1,230 +1,455 @@
 {
-  "updatedAt": "2026-12-16T23:59:16.291304+00:00",
+  "updatedAt": "2026-12-17T05:44:24.085644+00:00",
   "items": [
     {
-      "title": "Incêndio em apartamento faz um morto em Olhão",
-      "url": "https://observador.pt/2026/12/16/incendio-em-apartamento-faz-um-morto-em-olhao/",
-      "source": "Observador",
-      "region": "Portugal",
-      "publishedAt": "2026-12-16T23:57:16+00:00",
-      "summary": "O alerta foi dado pelas 20h45 de quarta-feira. Um corpo foi encontrado num apartamento no terceiro andar, em Olhão. A PJ assumiu a investigação do incidente.",
+      "title": "Previsão do tempo hoje para Vicentinópolis (GO): Sol com algumas nuvens; chove rápido durante o dia e à noite",
+      "url": "https://g1.globo.com/go/goias/previsao-do-tempo/noticia/2026/12/17/previsao-do-tempo-hoje-para-vicentinopolis-go-sol-com-algumas-nuvens-chove-rapido-durante-o-dia-e-a-noite.ghtml",
+      "source": "G1",
+      "region": "Brasil",
+      "publishedAt": "2026-12-17T05:34:24+00:00",
+      "summary": "Previsão do tempo hoje em Vicentinópolis g1 A previsão do tempo para esta quinta-feira (17) para Vicentinópolis (GO) é de sol com algumas nuvens. Chove rápido durante o dia e à noite. As máximas são de 28°C e as mínimas de 22°C. Clique aqui para ver a previsão em todo o Brasil. Durante a manhã, sol e chuva. No período ",
       "category": "Clima"
     },
     {
-      "title": "Mercedes troca empregos por mais horas e menos prémios",
-      "url": "https://observador.pt/2026/12/16/mercedes-protege-empregos-em-troca-de-mais-horas-e-menos-premios/",
-      "source": "Observador",
-      "region": "Portugal",
-      "publishedAt": "2026-12-16T23:56:52+00:00",
-      "summary": "A diferença entre os sindicatos alemães e os portugueses impressiona. Na Mercedes, evitaram encerramento de fábricas e despedimentos ao aceitar mais horas de trabalho e menos prémios.",
-      "category": "Economia"
-    },
-    {
-      "title": "Movimento diz que Seguro teve \"sortes\" na viagem a Beja",
-      "url": "https://observador.pt/2026/12/16/movimento-civico-diz-que-presidente-da-republica-teve-muitas-sortes-na-viagem-de-comboio-a-beja/",
-      "source": "Observador",
-      "region": "Portugal",
-      "publishedAt": "2026-12-16T23:53:35+00:00",
-      "summary": "António José Seguro efetuou esta quarta-feira de manhã uma viagem surpresa de comboio entre a Estação do Oriente, em Lisboa, e Beja",
-      "category": "Mundo"
-    },
-    {
-      "title": "Quase metade dos beneficiários do Bolsa Família ainda não fez acompanhamento de saúde em Manaus",
-      "url": "https://g1.globo.com/am/amazonas/noticia/2026/12/16/quase-metade-dos-beneficiarios-do-bolsa-familia-ainda-nao-fez-acompanhamento-de-saude-em-manaus.ghtml",
+      "title": "Previsão do tempo hoje para Varjão (GO): Sol o dia todo; muitas nuvens e pancadas de chuva de manhã e à noite",
+      "url": "https://g1.globo.com/go/goias/previsao-do-tempo/noticia/2026/12/17/previsao-do-tempo-hoje-para-varjao-go-sol-o-dia-todo-muitas-nuvens-e-pancadas-de-chuva-de-manha-e-a-noite.ghtml",
       "source": "G1",
       "region": "Brasil",
-      "publishedAt": "2026-12-16T23:51:05+00:00",
-      "summary": "Beneficiários do Bolsa Família precisam realizar acompanhamento de saúde para manter benefício. Lyon Santos/MDS Quase metade dos beneficiários do Bolsa Família em Manaus ainda não realizou o acompanhamento de saúde exigido pelo programa. Segundo a Secretaria Municipal de Saúde (Semsa), 46,8% do público que precisa pass",
-      "category": "Economia"
-    },
-    {
-      "title": "Dois feridos em incêndio habitacional em São Marcos",
-      "url": "https://observador.pt/2026/12/16/sintra-dois-feridos-em-incendio-habitacional-em-sao-marcos/",
-      "source": "Observador",
-      "region": "Portugal",
-      "publishedAt": "2026-12-16T23:49:32+00:00",
-      "summary": "Do incêndio resultaram dois feridos ligeiros, transportados para o Hospital Professor Doutor Fernando Fonseca (Hospital Amadora-Sintra)",
-      "category": "Saúde"
-    },
-    {
-      "title": "20 anos de prisão por ameaças terroristas em Inglaterra",
-      "url": "https://observador.pt/2026/12/16/britanico-condenado-a-20-anos-de-prisao-por-planear-ataques-terroristas-no-reino-unido-homem-ameacava-decapitar-membros-da-familia-real/",
-      "source": "Observador",
-      "region": "Portugal",
-      "publishedAt": "2026-12-16T23:48:24+00:00",
-      "summary": "O homem disse à justiça ter tentado realizar mais de 70 ataques com facas",
-      "category": "Mundo"
-    },
-    {
-      "title": "Governo garante estar a resolver as falhas nos aterros",
-      "url": "https://observador.pt/2026/12/16/governo-garante-que-esta-a-resolver-falhas-nos-aterros-que-levaram-pais-a-tribunal-da-uniao-europeia/",
-      "source": "Observador",
-      "region": "Portugal",
-      "publishedAt": "2026-12-16T23:48:16+00:00",
-      "summary": "A ministra falava aos jornalistas depois de ter presidido à apresentação, na APA, do relatório do Estado do Ambiente",
-      "category": "Política"
-    },
-    {
-      "title": "Mais 7 milhões para recintos afetados pelas tempestades",
-      "url": "https://observador.pt/2026/12/16/governo-reforca-em-7-milhoes-apoio-a-recintos-desportivos-destruidos-pelas-tempestades-de-2026/",
-      "source": "Observador",
-      "region": "Portugal",
-      "publishedAt": "2026-12-16T23:47:49+00:00",
-      "summary": "A ministra da Cultura, Juventude e Desporto, Margarida Balseiro Lopes, declarou que \"o desporto desempenha um papel insubstituível na vida das nossas comunidades, e os clubes são muitas vezes o coração dessa dinâmica\"",
-      "category": "Cultura"
-    },
-    {
-      "title": "Intensificação de vacinação contra a Covid-19 é recomendada pela Secretaria de Saúde na Paraíba",
-      "url": "https://g1.globo.com/pb/paraiba/noticia/2026/12/16/intensificacao-de-vacinacao-contra-a-covid-19-e-recomendada-pela-secretaria-de-saude-na-paraiba.ghtml",
-      "source": "G1",
-      "region": "Brasil",
-      "publishedAt": "2026-12-16T23:44:48+00:00",
-      "summary": "Intensificação de vacinação contra a Covid-19 é recomendada pela Secretaria de Saúde na Paraíba Paulo Dimas/Secom PMBM. A Secretaria de Estado de Saúde da Paraíba (SES-PB) recomendou a intensificação da vacinação contra a Covid-19 no estado, em nota técnica emitida nesta quarta-feira (16). A pasta considera a circulaçã",
-      "category": "Ciência & Tech"
-    },
-    {
-      "title": "Hernández de Cos aprovado como presidente do BCE",
-      "url": "https://observador.pt/2026/12/16/pablo-hernandez-de-cos-aprovado-pelo-conselho-europeu-como-proximo-presidente-do-bce-a-partir-de-fevereiro-de-2027/",
-      "source": "Observador",
-      "region": "Portugal",
-      "publishedAt": "2026-12-16T23:43:39+00:00",
-      "summary": "Mandato ficará a cargo de Hernández de Cos durante oito anos",
-      "category": "Política"
-    },
-    {
-      "title": "Supremo rejeita recursos de Le Pen, presidenciais em risco",
-      "url": "https://observador.pt/2026/12/16/supremo-frances-rejeita-os-recursos-de-le-pen-contra-a-sua-condenacao-por-desvio-de-fundos/",
-      "source": "Observador",
-      "region": "Portugal",
-      "publishedAt": "2026-12-16T23:43:16+00:00",
-      "summary": "A líder de extrema-direita diz-se vítima de uma perseguição judicial",
-      "category": "Política"
-    },
-    {
-      "title": "Self-service fica mais caro em cidades da Baixada Santista, aponta Procon-SP",
-      "url": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/16/self-service-fica-mais-caro-em-cidades-da-baixada-santista-aponta-procon-sp.ghtml",
-      "source": "G1",
-      "region": "Brasil",
-      "publishedAt": "2026-12-16T23:42:31+00:00",
-      "summary": "Pesquisa do Procon-SP aponta aumento no preço do self service na Baixada Santista. Marcos Serra Lima/g1 O preço médio do self-service aumentou em quase todas as cidades pesquisadas na Baixada Santista entre 2025 e 2026, segundo um levantamento do Programa de Proteção e Defesa do Consumidor de São Paulo (Procon-SP). Em ",
-      "category": "Economia"
-    },
-    {
-      "title": "Ruas alagadas, rio Tietê transbordando e mais de mil kms de congestionamento durante chuva em SP; acompanhe",
-      "url": "https://g1.globo.com/sp/sao-paulo/ao-vivo/chuva-em-sao-paulo-na-quarta-feira-16-de-dezembro.ghtml",
-      "source": "G1",
-      "region": "Brasil",
-      "publishedAt": "2026-12-16T23:41:48+00:00",
-      "summary": "Ruas alagadas, rio Tietê transbordando e mais de mil kms de congestionamento durante chuva em SP; acompanhe Temporal transformou ruas em rios e deixou carros submersos em diferentes regiões da cidade.",
+      "publishedAt": "2026-12-17T05:34:24+00:00",
+      "summary": "Previsão do tempo hoje em Varjão g1 A previsão do tempo para esta quinta-feira (17) para Varjão (GO) é de sol o dia todo. Muitas nuvens e pancadas de chuva de manhã e à noite. As máximas são de 31°C e as mínimas de 21°C. Clique aqui para ver a previsão em todo o Brasil. Durante a manhã, sol, pancadas de chuva e trovoad",
       "category": "Clima"
     },
     {
-      "title": "Homem desaparece após ser arrastado por correnteza de rio em SP",
-      "url": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/homem-desaparece-apos-ser-arrastado-por-correnteza-de-rio-em-sp/",
+      "title": "Previsão do tempo hoje para Turvelândia (GO): Sol com algumas nuvens; chove rápido durante o dia e à noite",
+      "url": "https://g1.globo.com/go/goias/previsao-do-tempo/noticia/2026/12/17/previsao-do-tempo-hoje-para-turvelandia-go-sol-com-algumas-nuvens-chove-rapido-durante-o-dia-e-a-noite.ghtml",
+      "source": "G1",
+      "region": "Brasil",
+      "publishedAt": "2026-12-17T05:34:23+00:00",
+      "summary": "Previsão do tempo hoje em Turvelândia g1 A previsão do tempo para esta quinta-feira (17) para Turvelândia (GO) é de sol com algumas nuvens. Chove rápido durante o dia e à noite. As máximas são de 31°C e as mínimas de 23°C. Clique aqui para ver a previsão em todo o Brasil. Durante a manhã, sol e chuva. No período da tar",
+      "category": "Clima"
+    },
+    {
+      "title": "Previsão do tempo hoje para Valparaíso de Goiás (GO): Sol com aumento de nuvens e pancadas de chuva no fim da manhã e à tarde; à noite, temporal",
+      "url": "https://g1.globo.com/go/goias/previsao-do-tempo/noticia/2026/12/17/previsao-do-tempo-hoje-para-valparaiso-de-goias-go-sol-com-aumento-de-nuvens-e-pancadas-de-chuva-no-fim-da-manha-e-a-tarde-a-noite-temporal.ghtml",
+      "source": "G1",
+      "region": "Brasil",
+      "publishedAt": "2026-12-17T05:34:22+00:00",
+      "summary": "Previsão do tempo hoje em Valparaíso de Goiás g1 A previsão do tempo para esta quinta-feira (17) para Valparaíso de Goiás (GO) é de sol com aumento de nuvens e pancadas de chuva no fim da manhã e à tarde. À noite, temporal. As máximas são de 29°C e as mínimas de 20°C. Clique aqui para ver a previsão em todo o Brasil. D",
+      "category": "Clima"
+    },
+    {
+      "title": "Previsão do tempo hoje para Três Ranchos (GO): Sol com algumas nuvens; chove rápido durante o dia e à noite",
+      "url": "https://g1.globo.com/go/goias/previsao-do-tempo/noticia/2026/12/17/previsao-do-tempo-hoje-para-tres-ranchos-go-sol-com-algumas-nuvens-chove-rapido-durante-o-dia-e-a-noite.ghtml",
+      "source": "G1",
+      "region": "Brasil",
+      "publishedAt": "2026-12-17T05:34:22+00:00",
+      "summary": "Previsão do tempo hoje em Três Ranchos g1 A previsão do tempo para esta quinta-feira (17) para Três Ranchos (GO) é de sol com algumas nuvens. Chove rápido durante o dia e à noite. As máximas são de 29°C e as mínimas de 23°C. Clique aqui para ver a previsão em todo o Brasil. Durante a manhã, sol, pancadas de chuva e tro",
+      "category": "Clima"
+    },
+    {
+      "title": "Previsão do tempo hoje para Uruana (GO): Sol com muitas nuvens; pancadas de chuva pela manhã e à noite",
+      "url": "https://g1.globo.com/go/goias/previsao-do-tempo/noticia/2026/12/17/previsao-do-tempo-hoje-para-uruana-go-sol-com-muitas-nuvens-pancadas-de-chuva-pela-manha-e-a-noite.ghtml",
+      "source": "G1",
+      "region": "Brasil",
+      "publishedAt": "2026-12-17T05:34:22+00:00",
+      "summary": "Previsão do tempo hoje em Uruana g1 A previsão do tempo para esta quinta-feira (17) para Uruana (GO) é de sol com muitas nuvens. Pancadas de chuva pela manhã e à noite. As máximas são de 28°C e as mínimas de 22°C. Clique aqui para ver a previsão em todo o Brasil. Durante a manhã, sol, pancadas de chuva e trovoadas. No ",
+      "category": "Clima"
+    },
+    {
+      "title": "Previsão do tempo hoje para Taquaral de Goiás (GO): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva",
+      "url": "https://g1.globo.com/go/goias/previsao-do-tempo/noticia/2026/12/17/previsao-do-tempo-hoje-para-taquaral-de-goias-go-sol-com-muitas-nuvens-e-periodos-de-ceu-nublado-noite-com-pancadas-de-chuva.ghtml",
+      "source": "G1",
+      "region": "Brasil",
+      "publishedAt": "2026-12-17T05:34:20+00:00",
+      "summary": "Previsão do tempo hoje em Taquaral de Goiás g1 A previsão do tempo para esta quinta-feira (17) para Taquaral de Goiás (GO) é de sol com muitas nuvens e períodos de céu nublado. Noite com pancadas de chuva. As máximas são de 28°C e as mínimas de 21°C. Clique aqui para ver a previsão em todo o Brasil. Durante a manhã, so",
+      "category": "Clima"
+    },
+    {
+      "title": "Previsão do tempo hoje para Uirapuru (GO): Sol, com pancadas de chuva de manhã e muitas nuvens à tarde; à noite, tempo firme",
+      "url": "https://g1.globo.com/go/goias/previsao-do-tempo/noticia/2026/12/17/previsao-do-tempo-hoje-para-uirapuru-go-sol-com-pancadas-de-chuva-de-manha-e-muitas-nuvens-a-tarde-a-noite-tempo-firme.ghtml",
+      "source": "G1",
+      "region": "Brasil",
+      "publishedAt": "2026-12-17T05:34:20+00:00",
+      "summary": "Previsão do tempo hoje em Uirapuru g1 A previsão do tempo para esta quinta-feira (17) para Uirapuru (GO) é de sol, com pancadas de chuva de manhã e muitas nuvens à tarde. À noite, tempo firme. As máximas são de 34°C e as mínimas de 24°C. Clique aqui para ver a previsão em todo o Brasil. Durante a manhã, sol, pancadas d",
+      "category": "Clima"
+    },
+    {
+      "title": "Previsão do tempo hoje para Santa Rosa de Goiás (GO): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva",
+      "url": "https://g1.globo.com/go/goias/previsao-do-tempo/noticia/2026/12/17/previsao-do-tempo-hoje-para-santa-rosa-de-goias-go-sol-com-muitas-nuvens-e-periodos-de-ceu-nublado-noite-com-pancadas-de-chuva.ghtml",
+      "source": "G1",
+      "region": "Brasil",
+      "publishedAt": "2026-12-17T05:34:19+00:00",
+      "summary": "Previsão do tempo hoje em Santa Rosa de Goiás g1 A previsão do tempo para esta quinta-feira (17) para Santa Rosa de Goiás (GO) é de sol com muitas nuvens e períodos de céu nublado. Noite com pancadas de chuva. As máximas são de 28°C e as mínimas de 21°C. Clique aqui para ver a previsão em todo o Brasil. Durante a manhã",
+      "category": "Clima"
+    },
+    {
+      "title": "Previsão do tempo hoje para Urutaí (GO): Sol o dia todo; muitas nuvens e pancadas de chuva de manhã e à noite",
+      "url": "https://g1.globo.com/go/goias/previsao-do-tempo/noticia/2026/12/17/previsao-do-tempo-hoje-para-urutai-go-sol-o-dia-todo-muitas-nuvens-e-pancadas-de-chuva-de-manha-e-a-noite.ghtml",
+      "source": "G1",
+      "region": "Brasil",
+      "publishedAt": "2026-12-17T05:34:19+00:00",
+      "summary": "Previsão do tempo hoje em Urutaí g1 A previsão do tempo para esta quinta-feira (17) para Urutaí (GO) é de sol o dia todo. Muitas nuvens e pancadas de chuva de manhã e à noite. As máximas são de 30°C e as mínimas de 21°C. Clique aqui para ver a previsão em todo o Brasil. Durante a manhã, sol, pancadas de chuva e trovoad",
+      "category": "Clima"
+    },
+    {
+      "title": "Previsão do tempo hoje para Vila Boa (GO): Sol com muitas nuvens; pancadas de chuva pela manhã e à noite",
+      "url": "https://g1.globo.com/go/goias/previsao-do-tempo/noticia/2026/12/17/previsao-do-tempo-hoje-para-vila-boa-go-sol-com-muitas-nuvens-pancadas-de-chuva-pela-manha-e-a-noite.ghtml",
+      "source": "G1",
+      "region": "Brasil",
+      "publishedAt": "2026-12-17T05:34:19+00:00",
+      "summary": "Previsão do tempo hoje em Vila Boa g1 A previsão do tempo para esta quinta-feira (17) para Vila Boa (GO) é de sol com muitas nuvens. Pancadas de chuva pela manhã e à noite. As máximas são de 34°C e as mínimas de 23°C. Clique aqui para ver a previsão em todo o Brasil. Durante a manhã, sol, pancadas de chuva e trovoadas.",
+      "category": "Clima"
+    },
+    {
+      "title": "Previsão do tempo hoje para Trindade (GO): Sol com aumento de nuvens e pancadas de chuva no fim da manhã e à tarde; à noite, temporal",
+      "url": "https://g1.globo.com/go/goias/previsao-do-tempo/noticia/2026/12/17/previsao-do-tempo-hoje-para-trindade-go-sol-com-aumento-de-nuvens-e-pancadas-de-chuva-no-fim-da-manha-e-a-tarde-a-noite-temporal.ghtml",
+      "source": "G1",
+      "region": "Brasil",
+      "publishedAt": "2026-12-17T05:34:18+00:00",
+      "summary": "Previsão do tempo hoje em Trindade g1 A previsão do tempo para esta quinta-feira (17) para Trindade (GO) é de sol com aumento de nuvens e pancadas de chuva no fim da manhã e à tarde. À noite, temporal. As máximas são de 31°C e as mínimas de 21°C. Clique aqui para ver a previsão em todo o Brasil. Durante a manhã, sol, p",
+      "category": "Clima"
+    },
+    {
+      "title": "5h Apostas online regressam ao Parlamento pela mão do Livre",
+      "url": "https://www.rtp.pt/noticias/noticiario-antena1/5h-apostas-online-regressam-ao-parlamento-pela-mao-do-livre_a1_1786036",
+      "source": "RTP Notícias",
+      "region": "Portugal",
+      "publishedAt": "2026-12-17T05:25:02+00:00",
+      "summary": "",
+      "category": "Mundo"
+    },
+    {
+      "title": "Quem manda aqui sou eu: um G20 na casa de Trump",
+      "url": "https://observador.pt/programas/a-hist-ria-do-dia/quem-manda-aqui-sou-eu-um-g20-na-casa-de-trump/",
+      "source": "Observador",
+      "region": "Portugal",
+      "publishedAt": "2026-12-17T05:03:00+00:00",
+      "summary": "Trump recebeu os líderes mundiais nas suas propriedades e ditou a agenda. Bruno Cardoso Reis analisa quem ganhou, quem perdeu e o espaço que sobrou à Europa neste G20.",
+      "category": "Economia"
+    },
+    {
+      "title": "Trump veta projeto que obrigaria divulgação de mais arquivos sobre Epstein",
+      "url": "https://www.cnnbrasil.com.br/internacional/trump-veta-projeto-que-obrigaria-divulgacao-de-mais-arquivos-sobre-epstein/",
       "source": "CNN Brasil",
       "region": "Brasil",
-      "publishedAt": "2026-12-16T23:41:20+00:00",
-      "summary": "Corpo de Bombeiros e Defesa Civil realizam buscas no rio Ribeirão dos Cristais após vítima cair na água",
+      "publishedAt": "2026-12-17T05:00:54+00:00",
+      "summary": "Decisão ocorre horas antes do prazo para entrada em vigor da proposta, aprovada com ampla maioria no Congresso; parlamentares ainda podem derrubar o veto",
+      "category": "Política"
+    },
+    {
+      "title": "Câmara autoriza que jovens de 16 anos dirijam acompanhados de responsáveis",
+      "url": "https://www.cnnbrasil.com.br/politica/camara-autoriza-que-jovens-de-16-anos-dirijam-acompanhados-de-responsaveis/",
+      "source": "CNN Brasil",
+      "region": "Brasil",
+      "publishedAt": "2026-12-17T04:38:03+00:00",
+      "summary": "Permissão é válida apenas dentro do perímetro urbano e no intervalo entre 5h e 23h59; projeto também reduz de 21 para 20 anos a idade mínima exigida para obter a habilitação nas categorias D e E",
+      "category": "Política"
+    },
+    {
+      "title": "Câmara rejeita mudanças do Senado e MP do Desenrola 3.0 vai à sanção",
+      "url": "https://www.cnnbrasil.com.br/politica/camara-rejeita-mudancas-do-senado-e-mp-do-desenrola-3-0-vai-a-sancao/",
+      "source": "CNN Brasil",
+      "region": "Brasil",
+      "publishedAt": "2026-12-17T04:28:26+00:00",
+      "summary": "Deputados retomam punições no setor de combustíveis; programa destina até R$ 15 bilhões para renegociação de dívidas e inclui MEIs",
+      "category": "Política"
+    },
+    {
+      "title": "4h Estudo revela que alunos dormem menos tempo e precisam de medicação",
+      "url": "https://www.rtp.pt/noticias/noticiario-antena1/4h-estudo-revela-que-alunos-dormem-menos-tempo-e-precisam-de-medicacao_a1_1786028",
+      "source": "RTP Notícias",
+      "region": "Portugal",
+      "publishedAt": "2026-12-17T04:18:02+00:00",
+      "summary": "",
+      "category": "Clima"
+    },
+    {
+      "title": "4h. Bruno Nunes diz ter sido alvo de \"PREC\" dentro do Chega",
+      "url": "https://observador.pt/programas/noticiario/as-noticias-das-4h-2490/",
+      "source": "Observador",
+      "region": "Portugal",
+      "publishedAt": "2026-12-17T04:14:17+00:00",
+      "summary": "O agora deputado não-inscrito considera que o partido atravessa \"crise ideológica\". Ainda neste jornal, estudo revela que quase três em cada dez alunos são vítimas de bullying.",
+      "category": "Política"
+    },
+    {
+      "title": "Bolsonaro pede redução da pena para 22 anos após STF confirmar dosimetria",
+      "url": "https://www.cnnbrasil.com.br/politica/bolsonaro-pede-reducao-da-pena-para-22-anos-apos-stf-confirmar-dosimetria/",
+      "source": "CNN Brasil",
+      "region": "Brasil",
+      "publishedAt": "2026-12-17T03:56:22+00:00",
+      "summary": "Condenado a 27 anos e 3 meses pela trama golpista, ex-presidente pede ao Supremo aplicação das novas regras, que podem beneficiar envolvidos nos atos de 8 de Janeiro de 2023",
+      "category": "Política"
+    },
+    {
+      "title": "3h. Quase três em cada dez alunos são vítimas de bullying",
+      "url": "https://observador.pt/programas/noticiario/as-noticias-das-3h-2527/",
+      "source": "Observador",
+      "region": "Portugal",
+      "publishedAt": "2026-12-17T03:17:25+00:00",
+      "summary": "Pesquisa indica ainda que consumo de medicamentos para dormir quase que duplicou em oito anos. Ainda, Carneiro desvaloriza suplemento extraordinário ao abono de família anunciado pelo Governo.",
+      "category": "Política"
+    },
+    {
+      "title": "3h Bruno Nunes critica deriva ideológica do Chega",
+      "url": "https://www.rtp.pt/noticias/noticiario-antena1/3h-bruno-nunes-critica-deriva-ideologica-do-chega_a1_1786025",
+      "source": "RTP Notícias",
+      "region": "Portugal",
+      "publishedAt": "2026-12-17T03:15:02+00:00",
+      "summary": "",
       "category": "Mundo"
     },
     {
-      "title": "Sporting x Atlético. “Sporting transfigurado na 2ª parte.”",
-      "url": "https://observador.pt/programas/relat-rio-de-jogo/sporting-x-atletico-sporting-transfigurado-na-2a-parte/",
+      "title": "Ônibus perde o controle e arrasta pilha de carros no centro de São Paulo",
+      "url": "https://www.cnnbrasil.com.br/nacional/sudeste/rj/onibus-perde-o-controle-e-arrasta-pilha-de-carros-no-centro-de-sao-paulo/",
+      "source": "CNN Brasil",
+      "region": "Brasil",
+      "publishedAt": "2026-12-17T03:07:05+00:00",
+      "summary": "Acidente ocorreu no Pari, região central da cidade; cerca de 10 veículos foram envolvidos e um homem foi socorrido com um ferimento na cabeça",
+      "category": "Mundo"
+    },
+    {
+      "title": "Senado dos EUA aprova proibição de carros chineses até 2042",
+      "url": "https://www.cnnbrasil.com.br/internacional/senado-dos-eua-aprova-proibicao-de-carros-chineses-ate-2042/",
+      "source": "CNN Brasil",
+      "region": "Brasil",
+      "publishedAt": "2026-12-17T02:46:48+00:00",
+      "summary": "Medida foi aprovada por unanimidade; projeto deve seguir para a Câmara dos Representantes ainda nesta quarta-feira",
+      "category": "Política"
+    },
+    {
+      "title": "2h. Zelensky recusa ir a Moscovo e questiona mediação dos EU",
+      "url": "https://observador.pt/programas/noticiario/as-noticias-das-2h-2500/",
       "source": "Observador",
       "region": "Portugal",
-      "publishedAt": "2026-12-16T23:39:30+00:00",
-      "summary": "“Primeira parte entretida, muito partida e com pouco meio-campo”. Augusto Inácio diz que o Atlético ainda acreditou que podia vencer o jogo, mas, na segunda parte, deixou de conseguir “esticar jogo”.",
+      "publishedAt": "2026-12-17T02:15:32+00:00",
+      "summary": "Presidente ucraniano acusa Donald Trump de tomar o partido de Vladimir Putin. Ainda, Bruno Nunes fecha a porta a um eventual regresso ao Chega. Diz ter sido vítima de um \"PREC\" dentro do partido.",
+      "category": "Política"
+    },
+    {
+      "title": "2h Sporting goleia Atlético por 7-1 e chega aos \"quartos\" da Taça de Portugal",
+      "url": "https://www.rtp.pt/noticias/noticiario-antena1/2h-sporting-goleia-atletico-por-7-1-e-chega-aos-quartos-da-taca-de-portugal_a1_1786021",
+      "source": "RTP Notícias",
+      "region": "Portugal",
+      "publishedAt": "2026-12-17T02:15:02+00:00",
+      "summary": "",
       "category": "Esportes"
     },
     {
-      "title": "PIB da Argentina recua 1,6% no 3º tri, na segunda retração seguida",
-      "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/pib-da-argentina-recua-16-no-3o-tri-na-segunda-retracao-seguida/",
+      "title": "Cotado para o MEC, Fonteles é diplomado governador reeleito do Piauí",
+      "url": "https://www.cnnbrasil.com.br/politica/cotado-para-o-mec-fonteles-e-diplomado-governador-reeleito-do-piaui/",
       "source": "CNN Brasil",
       "region": "Brasil",
-      "publishedAt": "2026-12-16T23:38:04+00:00",
-      "summary": "Dado indica recessão técnica, mas risco país caiu após anúncio de recursos e manifestação de apoio do governo Trump",
+      "publishedAt": "2026-12-17T02:02:34+00:00",
+      "summary": "Petista celebra a democracia durante cerimônia e destaca indicadores da educação no estado",
+      "category": "Mundo"
+    },
+    {
+      "title": "EUA mais que dobraram ações militares na América Latina em 2026, diz estudo",
+      "url": "https://www.cnnbrasil.com.br/internacional/eua-mais-que-dobraram-acoes-militares-na-america-latina-em-2026-diz-estudo/",
+      "source": "CNN Brasil",
+      "region": "Brasil",
+      "publishedAt": "2026-12-17T01:59:59+00:00",
+      "summary": "Levantamento da ONG ACLED mostra que, neste ano, foram registrados 60 eventos envolvendo as Forças dos Estados Unidos na região, um aumento de 130% em relação a 2025",
+      "category": "Mundo"
+    },
+    {
+      "title": "Plano de Musk para 1 milhão de satélites pode reduzir dependência de recursos terrestres e abrir oportunidades para o Brasil, avaliam especialistas",
+      "url": "https://www.cnnbrasil.com.br/ciencia/plano-de-musk-para-1-milhao-de-satelites-pode-reduzir-dependencia-de-recursos-terrestres-e-abrir-oportunidades-para-o-brasil-avaliam-especialistas/",
+      "source": "CNN Brasil",
+      "region": "Brasil",
+      "publishedAt": "2026-12-17T01:39:22+00:00",
+      "summary": "Proposta da SpaceX prevê levar data centers para a órbita terrestre para atender à crescente demanda por processamento de dados; especialistas apontam vantagens energéticas e desafios econômicos, tecnológicos e ambientais",
+      "category": "Mundo"
+    },
+    {
+      "title": "Dino devolve vista sobre caso Master e processo pode avançar no STF",
+      "url": "https://www.cnnbrasil.com.br/politica/dino-devolve-vista-sobre-caso-master-e-processo-pode-avancar-no-stf/",
+      "source": "CNN Brasil",
+      "region": "Brasil",
+      "publishedAt": "2026-12-17T01:34:33+00:00",
+      "summary": "Data da volta do julgamento cabe ao presidente do STF, ministro Edson Fachin",
       "category": "Política"
     },
     {
-      "title": "Veracel Celulose integra floresta, lavoura e pecuária no sul da Bahia",
-      "url": "https://www.cnnbrasil.com.br/agro/veracel-celulose-integra-floresta-lavoura-e-pecuaria-no-sul-da-bahia/",
+      "title": "1h Há mais alunos a relatarem situações de \"bullying\" nas escolas",
+      "url": "https://www.rtp.pt/noticias/noticiario-antena1/1h-ha-mais-alunos-a-relatarem-situacoes-de-bullying-nas-escolas_a1_1786018",
+      "source": "RTP Notícias",
+      "region": "Portugal",
+      "publishedAt": "2026-12-17T01:34:02+00:00",
+      "summary": "",
+      "category": "Mundo"
+    },
+    {
+      "title": "Câmara aprova projeto que muda divisão de custos de baterias elétricas",
+      "url": "https://www.cnnbrasil.com.br/politica/camara-aprova-projeto-que-muda-divisao-de-custos-de-baterias-eletricas/",
       "source": "CNN Brasil",
       "region": "Brasil",
-      "publishedAt": "2026-12-16T23:37:33+00:00",
-      "summary": "Parceria prevê plantio de eucalipto em 9,73 hectares e amplia alternativas de diversificação produtiva para produtores rurais; Programa reúne 207 contratos na região",
+      "publishedAt": "2026-12-17T01:31:42+00:00",
+      "summary": "Proposta acaba com cobrança exclusiva de geradores pela contratação de baterias; texto segue para o Senado",
+      "category": "Política"
+    },
+    {
+      "title": "São Paulo tem dia de caos com chuva, alagamentos e trânsito paralisado",
+      "url": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/sao-paulo-tem-dia-de-caos-com-chuva-alagamentos-e-transito-paralisado/",
+      "source": "CNN Brasil",
+      "region": "Brasil",
+      "publishedAt": "2026-12-17T01:31:38+00:00",
+      "summary": "Chuvas intensas em São Paulo e na região metropolitana resultaram em congestionamentos que somaram mais de mil quilômetros",
+      "category": "Clima"
+    },
+    {
+      "title": "0h Moedas não responde à oposição, depois de ser acusado de mentir sobre os relatórios da Carris",
+      "url": "https://www.rtp.pt/noticias/noticiario-antena1/0h-moedas-nao-responde-a-oposicao-depois-de-ser-acusado-de-mentir-sobre-os-relatorios-da-carris_a1_1786017",
+      "source": "RTP Notícias",
+      "region": "Portugal",
+      "publishedAt": "2026-12-17T01:26:03+00:00",
+      "summary": "",
       "category": "Mundo"
     },
     {
-      "title": "Polícia encontra 'gato' de energia em imóvel da Vigilância Epidemiológica que guarda vacinas em Jaboticabal",
-      "url": "https://g1.globo.com/sp/ribeirao-preto-franca/noticia/2026/12/16/policia-encontra-gato-de-energia-em-imovel-da-vigilancia-epidemiologica-que-guarda-vacinas-em-jaboticabal.ghtml",
-      "source": "G1",
-      "region": "Brasil",
-      "publishedAt": "2026-12-16T23:36:44+00:00",
-      "summary": "Polícia descobre 'gato' de energia em prédio da Vigilância Epidemiológica de Jaboticabal A Polícia Civil descobriu nesta quarta-feira (16) uma fraude no medidor de energia elétrica em um imóvel usado pela Vigilância Epidemiológica, no Centro de Jaboticabal (SP). A irregularidade na fiação, conhecida popularmente como \"",
-      "category": "Ciência & Tech"
-    },
-    {
-      "title": "Justiça dos EUA autoriza venda da Character.AI por US$ 25 mi; chats privados entram em disputa e Brasil é um dos maiores mercados",
-      "url": "https://g1.globo.com/tecnologia/noticia/2026/12/16/justica-dos-eua-autoriza-venda-da-characterai-por-us-25-milhoes-em-meio-a-disputa-sobre-chats-privados-de-usuarios.ghtml",
-      "source": "G1",
-      "region": "Brasil",
-      "publishedAt": "2026-12-16T23:33:14+00:00",
-      "summary": "Character.AI, plataforma de inteligência artificial para criar personagens que se passam por pessoas reais Divulgação/Character.AI A Justiça dos Estados Unidos autorizou, nesta quarta-feira (16), a venda do negócio de aplicativos e chatbots da Character.AI por US$ 24,7 milhões (cerca de R$ 132 milhões). A operação ocor",
-      "category": "Economia"
-    },
-    {
-      "title": "Consórcio Guaicurus quer reassumir transporte coletivo de Campo Grande em janeiro",
-      "url": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/16/consorcio-guaicurus-quer-reassumir-transporte-coletivo-de-campo-grande-em-janeiro.ghtml",
-      "source": "G1",
-      "region": "Brasil",
-      "publishedAt": "2026-12-16T23:31:36+00:00",
-      "summary": "Terminal de ônibus em Campo Grande Divulgação O Consórcio Guaicurus divulgou nesta quarta-feira (16) que esta preparado para reassumir a operação do transporte coletivo de Campo Grande a partir de 11 de janeiro de 2027, prazo final da intervenção decretada pela Prefeitura em junho deste ano. A retomada, porém, é condic",
-      "category": "Mundo"
-    },
-    {
-      "title": "Apoios de 5 mil euros chegam às famílias esta quinta-feira",
-      "url": "https://observador.pt/2026/12/16/apoios-de-5-mil-euros-as-familias-afetadas-pelas-enxurradas-em-sao-miguel-distribuidos-a-partir-desta-quinta-feira/",
+      "title": "1h. Taça de Portugal. Sporting bate Atlético por 7-1",
+      "url": "https://observador.pt/programas/noticiario/as-noticias-da-1h-2476/",
       "source": "Observador",
       "region": "Portugal",
-      "publishedAt": "2026-12-16T23:30:52+00:00",
-      "summary": "O mau tempo, que na madrugada de 5 de dezembro atingiu a ilha de São Miguel, provocou inundações, movimentos de massa, viaturas arrastadas e dezenas de desalojados",
-      "category": "Economia"
-    },
-    {
-      "title": "ONU não consegue acordo e pode terminar ano sem secretário-geral",
-      "url": "https://www.cnnbrasil.com.br/internacional/onu-nao-consegue-acordo-e-pode-terminar-ano-sem-secretario-geral/",
-      "source": "CNN Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-16T23:30:49+00:00",
-      "summary": "Resultado da 11ª votação informal revelou ausência de entendimento entre as potências; movimentação acontece a duas semanas de António Guterres deixar o cargo",
+      "publishedAt": "2026-12-17T01:19:06+00:00",
+      "summary": "Leões garantem presença nos quartos de final da competição. Ainda neste jornal, antigo secretário de Estado das Infraestruturas, Hugo Mendes, vai estrear-se no Parlamento como deputado do PS.",
       "category": "Mundo"
     },
     {
-      "title": "Defesa pede ao STF a redução de pena do general Braga Netto para 14 anos",
-      "url": "https://g1.globo.com/politica/noticia/2026/12/16/defesa-pede-ao-stf-a-reducao-de-pena-do-general-braga-netto-para-14-anos.ghtml",
-      "source": "G1",
-      "region": "Brasil",
-      "publishedAt": "2026-12-16T23:29:10+00:00",
-      "summary": "14 de dezembro - Walter Souza Braga Netto é preso pela Polícia Federal. General da reserva e candidato a vice-presidente na chapa com Jair Bolsonaro na eleição de 2022, ele é alvo do inquérito que apura uma tentativa de golpe de estado. Braga Netto foi levado preso de sua casa no Rio, em Copacabana Pedro Kirilos/Estadã",
-      "category": "Política"
+      "title": "Xi bebeu só o que a equipa lhe deu durante o G20",
+      "url": "https://observador.pt/2026/12/17/no-g20-xi-jinping-rejeitou-a-agua-e-o-cafe-norte-americanos-e-bebeu-so-o-que-a-sua-equipa-levou/",
+      "source": "Observador",
+      "region": "Portugal",
+      "publishedAt": "2026-12-17T00:30:20+00:00",
+      "summary": "Sentado ao lado de Donald Trump, Xi colocou a sua garrafa térmica branca sobre a mesa do evento",
+      "category": "Mundo"
     },
     {
-      "title": "Dois artistas do Acre vencem Prêmio Sebrae Amazônia de Música em Belém; VÍDEO",
-      "url": "https://g1.globo.com/ac/acre/noticia/2026/12/16/dois-artistas-do-acre-vencem-premio-sebrae-amazonia-de-musica-em-belem-video.ghtml",
-      "source": "G1",
+      "title": "Professor André Aires, espancado no Rio, recebe alta hospitalar",
+      "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/professor-andre-aires-espancado-no-rio-recebe-alta-hospitalar",
+      "source": "Agência Brasil",
       "region": "Brasil",
-      "publishedAt": "2026-12-16T23:28:45+00:00",
-      "summary": "Dois artistas do Acre vencem Prêmio Sebrae Amazônia de Música em Belém A música acreana conquistou dois prêmios na 3ª edição do Prêmio Sebrae Amazônia de Música 2026. Os artistas Zé Jarina e MAG foram reconhecidos durante a cerimônia realizada na última quinta-feira (10), em Belém (PA). Ele venceu na categoria Música d",
+      "publishedAt": "2026-12-17T00:30:00+00:00",
+      "summary": "Depois de passar 32 dias internado, o professor e escritor André Aires, de 42 anos, recebeu alta nesta quarta-feira (16) do Hospital Municipal Miguel Couto, na Gávea, zona sul da cidade. O educador foi barbaramente espancado por vários homens , após tentar defender uma mulher, que era espancada e ligar para a polícia. ",
+      "category": "Saúde"
+    },
+    {
+      "title": "Espanha: Objectividade académica e parcialidade partidária",
+      "url": "https://observador.pt/opiniao/espanha-objectividade-academica-e-parcialidade-partidaria/",
+      "source": "Observador",
+      "region": "Portugal",
+      "publishedAt": "2026-12-17T00:25:15+00:00",
+      "summary": "Toda a gente sabe que as narrativas favoráveis à Esquerda são obra de “historiadores” e as favoráveis à Direita são versões partidárias. Há, porém, um número crescente de votantes que parece ignorá-lo",
+      "category": "Mundo"
+    },
+    {
+      "title": "Somos todos maluquinhos de Arroios",
+      "url": "https://observador.pt/opiniao/somos-todos-maluquinhos-de-arroios/",
+      "source": "Observador",
+      "region": "Portugal",
+      "publishedAt": "2026-12-17T00:24:07+00:00",
+      "summary": "Vivemos hoje num hospício trancado por dentro? Sim. Menos eu, que sou Napoleão Bonaparte.",
       "category": "Cultura"
     },
     {
-      "title": "VÍDEO: homem desaparece após ser arrastado por forte correnteza durante chuva na Grande SP",
-      "url": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/16/video-homem-desaparece-apos-ser-arrastado-por-forte-correnteza-durante-chuva-na-grande-sp.ghtml",
-      "source": "G1",
+      "title": "O que tem Putin que Zelensky não tem?",
+      "url": "https://observador.pt/opiniao/o-que-tem-putin-que-zelensky-nao-tem/",
+      "source": "Observador",
+      "region": "Portugal",
+      "publishedAt": "2026-12-17T00:23:32+00:00",
+      "summary": "A cada nova exigência de Putin corresponde uma nova pressão americana sobre Zelensky. O agressor aproveita os frutos da intransigência, enquanto o agredido é instruído sobre as virtudes da moderação",
+      "category": "Mundo"
+    },
+    {
+      "title": "Jovens dormem menos e bullying bate novo máximo",
+      "url": "https://observador.pt/2026/12/17/alunos-dormem-pior-usam-mais-medicacao-e-sao-mais-vitimas-de-bullying-mostra-estudo-da-oms/",
+      "source": "Observador",
+      "region": "Portugal",
+      "publishedAt": "2026-12-17T00:23:30+00:00",
+      "summary": "O relatório nacional HBSC/OMS, feito de quatro em quatro anos, revela que os jovens dormem menos, tomam mais medicação e sentem-se menos seguros na escola do que antes da pandemia.",
+      "category": "Mundo"
+    },
+    {
+      "title": "Chuva e ventos fortes provocam transtornos em municípios do Rio",
+      "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/chuva-e-ventos-fortes-provocam-transtornos-em-municipios-do-rio",
+      "source": "Agência Brasil",
       "region": "Brasil",
-      "publishedAt": "2026-12-16T23:28:31+00:00",
-      "summary": "Homem é arrastado por correnteza durante chuva na Grande SP Um homem desapareceu após cair no Ribeirão dos Cristais, em Cajamar, na Grande São Paulo, durante a chuva desta quarta-feira (16). Um vídeo feito por uma testemunha mostra o momento em que ele é arrastado pela forte correnteza do córrego e luta para tentar se ",
+      "publishedAt": "2026-12-17T00:22:00+00:00",
+      "summary": "A Secretaria de Estado de Defesa Civil (Sedec-RJ) e o Centro Estadual de Monitoramento e Alerta de Desastres Naturais (Cemaden-RJ), estão acompanhando a situação das cidades fluminenses atingidas pelo temporal que teve início na tarde desta quarta-feira (16), com temporal, ventania e quedas de árvores em vários municíp",
       "category": "Clima"
+    },
+    {
+      "title": "Obsoletos de todo o mundo, uni-vos!",
+      "url": "https://observador.pt/opiniao/obsoletos-de-todo-o-mundo-uni-vos/",
+      "source": "Observador",
+      "region": "Portugal",
+      "publishedAt": "2026-12-17T00:20:22+00:00",
+      "summary": "Um dia, algures, alguém há-de abrir uma cave obscura para encontros de antiquados anónimos. Lá dentro se confessarão perversões terríveis como a de gostar de ficar para trás.",
+      "category": "Mundo"
+    },
+    {
+      "title": "Alunos usam IA em tarefas escolares e para lidar com emoções",
+      "url": "https://observador.pt/2026/12/17/alunos-usam-ia-nas-tarefas-escolares-e-para-lidar-com-emocoes-revela-estudo/",
+      "source": "Observador",
+      "region": "Portugal",
+      "publishedAt": "2026-12-17T00:18:25+00:00",
+      "summary": "Um total de 66% dos alunos do ensino secundário diz que usa inteligência artificial nas tarefas escolares. E mais de um 27% dos estudantes confessam usar IA para questões pessoais ou emocionais.",
+      "category": "Ciência & Tech"
+    },
+    {
+      "title": "Von der Leyen acredita que tréguas de Natal podem levar a \"paz duradoura\" na Ucrânia",
+      "url": "https://www.rtp.pt/noticias/mundo/von-der-leyen-acredita-que-treguas-de-natal-podem-levar-a-paz-duradoura-na-ucrania_n1786009",
+      "source": "RTP Notícias",
+      "region": "Portugal",
+      "publishedAt": "2026-12-17T00:15:51+00:00",
+      "summary": "A presidente da Comissão Europeia considerou hoje que as tréguas na Ucrânia durante o período natalício podem \"constituir o início de uma paz justa e duradoura\" e saudou o acordo para uma troca de prisioneiros.",
+      "category": "Política"
+    },
+    {
+      "title": "Primeiro-ministro iraquiano ordena operação em Jurf al-Nasr em plena crise com milícias pró-Irão",
+      "url": "https://www.rtp.pt/noticias/mundo/primeiro-ministro-iraquiano-ordena-operacao-em-jurf-al-nasr-em-plena-crise-com-milicias-pro-irao_n1786015",
+      "source": "RTP Notícias",
+      "region": "Portugal",
+      "publishedAt": "2026-12-17T00:13:50+00:00",
+      "summary": "O primeiro-ministro do Iraque, Ali al-Zaidi, determinou uma operação das forças iraquianas em direção a Jurf al-Nasr, a 60 quilómetros da capital, Bagdade, face à recusa das milícias pró-Irão, que permanecem na cidade, em se desmobilizarem por completo.",
+      "category": "Política"
+    },
+    {
+      "title": "Médicos do SUS poderão usar receitas com desenhos a partir de janeiro",
+      "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/medicos-do-sus-poderao-usar-receitas-com-desenhos-partir-de-janeiro",
+      "source": "Agência Brasil",
+      "region": "Brasil",
+      "publishedAt": "2026-12-17T00:04:00+00:00",
+      "summary": "A partir de janeiro, profissionais do Sistema Único de Saúde (SUS) poderão usar desenhos e vídeos nas receitas médicas para orientar pacientes com baixo letramento ou deficiência visual. A iniciativa foi anunciada nesta quarta-feira (16) pelo Ministério da Saúde. Um acordo do governo federal com uma plataforma chamada ",
+      "category": "Política"
+    },
+    {
+      "title": "Imposto de 12% sobre exportação de petróleo é estendido por 60 dias",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/imposto-de-12-sobre-exportacao-de-petroleo-e-estendido-por-60-dias",
+      "source": "Agência Brasil",
+      "region": "Brasil",
+      "publishedAt": "2026-12-16T23:47:00+00:00",
+      "summary": "O Comitê-Executivo de Gestão da Câmara de Comércio Exterior (Gecex-Camex) decidiu nesta quarta-feira (16) manter em 12% a alíquota do Imposto de Exportação sobre petróleo bruto e minerais betuminosos (rochas e substâncias ricas em hidrocarbonetos). Anunciada pelo Ministério do Desenvolvimento, Indústria, Comércio e Ser",
+      "category": "Política"
+    },
+    {
+      "title": "Tarifas de preservativos femininos e simuladores médicos são zeradas",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/tarifas-de-preservativos-femininos-e-simuladores-medicos-sao-zeradas",
+      "source": "Agência Brasil",
+      "region": "Brasil",
+      "publishedAt": "2026-12-16T23:45:00+00:00",
+      "summary": "Até o fim do próximo ano, preservativos femininos e simuladores médicos de alta fidelidade não pagarão Imposto de Importação. A decisão foi aprovada nesta quarta-feira (16), na 244ª reunião ordinária do Comitê-Executivo de Gestão (Camex) da Câmara de Comércio Exterior (Gecex), vinculado ao Ministério do Desenvolvimento",
+      "category": "Política"
+    },
+    {
+      "title": "Câmara aprova PL que proíbe recusa de abertura de conta a políticos",
+      "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/camara-aprova-pl-que-proibe-recusa-de-abertura-de-conta-politicos",
+      "source": "Agência Brasil",
+      "region": "Brasil",
+      "publishedAt": "2026-12-16T23:27:00+00:00",
+      "summary": "A Câmara dos Deputados aprovou nesta quarta-feira (16) o Projeto de Lei (PL) 2730/2023 que estabelece punição a bancos e instituições financeiras que discriminem pessoas politicamente expostas. Na prática, a medida proíbe que essas instituições recusem a abertura de contas e liberação de crédito a políticos e integrant",
+      "category": "Política"
     },
     {
       "title": "Reforma na Educação. Ministro diz que escolas \"anseiam pela mudança\" e querem fazer parte do projeto-piloto",
@@ -236,66 +461,12 @@
       "category": "Política"
     },
     {
-      "title": "Homem que teve 90% do corpo queimado no DF jogou gasolina na ex e ateou fogo em casa, diz PM",
-      "url": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/16/homem-que-teve-90percent-do-corpo-queimado-no-df-jogou-gasolina-na-ex-e-ateou-fogo-em-casa-diz-pm.ghtml",
-      "source": "G1",
-      "region": "Brasil",
-      "publishedAt": "2026-12-16T23:26:14+00:00",
-      "summary": "Homem tem 90% do corpo queimado após incêndio em casa no DF CBMDF/Reprodução O homem que teve cerca de 90% do corpo queimado durante um incêndio em uma residência no Condomínio Porto Rico, em Santa Maria, no Distrito Federal, nesta quarta-feira (16), é suspeito de agredir a ex-namorada, jogar gasolina sobre ela e atear",
-      "category": "Esportes"
-    },
-    {
-      "title": "Vitinha chega ao 21.º título em 7 anos – e volta a ser o MVP",
-      "url": "https://observador.pt/2026/12/16/vitinha-chega-ao-21-o-titulo-em-7-anos-e-leva-uma-media-de-um-trofeu-por-cada-quatro-meses-no-psg-e-volta-a-ser-o-mvp/",
-      "source": "Observador",
-      "region": "Portugal",
-      "publishedAt": "2026-12-16T23:25:58+00:00",
-      "summary": "Gianni Infantino, presidente da FIFA, entregou (mais uma vez) a Vitinha o prémio de MVP da final da Taça Intercontinental",
-      "category": "Política"
-    },
-    {
-      "title": "VÍDEOS: AB2 de quarta-feira, 16 de dezembro de 2026",
-      "url": "https://g1.globo.com/pe/caruaru-regiao/playlist/videos-ab2-de-quarta-feira-16-de-dezembro-de-2026.ghtml",
-      "source": "G1",
-      "region": "Brasil",
-      "publishedAt": "2026-12-16T23:25:38+00:00",
-      "summary": "",
-      "category": "Mundo"
-    },
-    {
-      "title": "Deputados aprovam lei e zeram IPVA de motos com até 180 cilindradas no RJ",
-      "url": "https://www.cnnbrasil.com.br/nacional/sudeste/rj/deputados-aprovam-lei-e-zeram-ipva-de-motos-com-ate-180-cilindradas-no-rj/",
-      "source": "CNN Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-16T23:25:22+00:00",
-      "summary": "Benefício entra em vigor a partir do dia 1º de janeiro de 2027; demais taxas devem ser pagas normalmente",
-      "category": "Mundo"
-    },
-    {
-      "title": "Raízen anuncia nova administração e avança em recuperação extrajudicial",
-      "url": "https://www.cnnbrasil.com.br/agro/raizen-anuncia-nova-administracao-e-avanca-em-recuperacao-extrajudicial/",
-      "source": "CNN Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-16T23:21:10+00:00",
-      "summary": "Lorival Nogueira Luz Jr assume o comando da companhia e move reestruturação de R$ 65,1 bilhões em dívidas financeiras quirografárias e créditos entre empresas do grupo",
-      "category": "Economia"
-    },
-    {
       "title": "Zelensky insiste que Trump está do lado de Putin e questiona mediação",
-      "url": "https://www.rtp.pt/noticias/guerra-na-ucrania/zelensky-insiste-que-trump-esta-do-lado-de-putin-e-questiona-mediacao_n1786007",
+      "url": "https://www.rtp.pt/noticias/mundo/zelensky-insiste-que-trump-esta-do-lado-de-putin-e-questiona-mediacao_n1786007",
       "source": "RTP Notícias",
       "region": "Portugal",
       "publishedAt": "2026-12-16T23:17:36+00:00",
       "summary": "O Presidente ucraniano, Volodymyr Zelensky, voltou a manifestar hoje dúvidas sobre o trabalho de mediação realizado pelo homólogo norte-americano, Donald Trump, para terminar a guerra na Ucrânia, acusando-o de estar \"a tomar o partido\" do líder russo, Vladimir Putin.",
-      "category": "Política"
-    },
-    {
-      "title": "Brasil busca Japão e China para conseguir novas vacinas contra MPox",
-      "url": "https://www.cnnbrasil.com.br/politica/brasil-busca-japao-e-china-para-conseguir-novas-vacinas-contra-mpox/",
-      "source": "CNN Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-16T23:11:16+00:00",
-      "summary": "Diretor do Programa Nacional de Imunizações do Ministério da Saúde afirmou que o governo brasileiro também deve financiar o desenvolvimento nacional de uma vacina contra o vírus",
       "category": "Política"
     },
     {
@@ -317,42 +488,6 @@
       "category": "Saúde"
     },
     {
-      "title": "Câmara de SP aprova mudança de nome da GCM para Polícia Municipal",
-      "url": "https://www.cnnbrasil.com.br/politica/camara-de-sp-aprova-mudanca-de-nome-da-gcm-para-policia-municipal-2/",
-      "source": "CNN Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-16T22:58:12+00:00",
-      "summary": "Projeto recebeu 47 votos favoráveis durante o segundo turno de votação; texto foi promulgado pela Casa e deve ser publicado no Diário Oficial",
-      "category": "Política"
-    },
-    {
-      "title": "Febraban critica projeto que obriga bancos a manter contas de investigados",
-      "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/febraban-critica-projeto-que-obriga-bancos-a-manter-contas-de-investigados/",
-      "source": "CNN Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-16T22:57:23+00:00",
-      "summary": "Entidade afirma que dispositivo incluído na Câmara enfraquece o combate a fraudes e à lavagem de dinheiro; texto trata de punições a instituições que recusarem serviços a pessoas politicamente expostas",
-      "category": "Política"
-    },
-    {
-      "title": "PT declara apoio à reeleição de Alcolumbre na presidência do Senado",
-      "url": "https://www.cnnbrasil.com.br/politica/pt-declara-apoio-a-reeleicao-de-alcolumbre-na-presidencia-do-senado/",
-      "source": "CNN Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-16T22:54:57+00:00",
-      "summary": "Partido cita capacidade de diálogo do senador; eleição para o comando da Casa está marcada para 1º de fevereiro",
-      "category": "Política"
-    },
-    {
-      "title": "Indicado por Trump espera há 6 meses aval do Brasil para assumir embaixada",
-      "url": "https://www.cnnbrasil.com.br/politica/indicado-por-trump-espera-ha-6-meses-aval-do-brasil-para-assumir-embaixada/",
-      "source": "CNN Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-16T22:52:33+00:00",
-      "summary": "Expectativa era de que o caso pudesse ser solucionado em eventuais acertos diplomáticos entre os dois governos durante o G20, o que não aconteceu",
-      "category": "Política"
-    },
-    {
       "title": "Ibovespa sobe 0,7% e interrompe sequência de quatro quedas",
       "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ibovespa-sobe-07-e-interrompe-sequencia-de-quatro-quedas",
       "source": "Agência Brasil",
@@ -362,15 +497,6 @@
       "category": "Economia"
     },
     {
-      "title": "Lei que pune bancos favorece o crime, diz presidente da Febraban à CNN",
-      "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/lei-que-pune-bancos-favorece-o-crime-diz-presidente-da-febraban-a-cnn/",
-      "source": "CNN Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-16T22:42:49+00:00",
-      "summary": "Em entrevista ao Hora H, Leandro Vilain alerta que projeto aprovado na Câmara amplia proteção a criminosos comuns e cria insegurança jurídica para bancos",
-      "category": "Política"
-    },
-    {
       "title": "Estado brasileiro é condenado por falhas em caso de morte de bebês",
       "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/estado-brasileiro-e-condenado-por-falhas-em-caso-da-morte-de-bebes",
       "source": "Agência Brasil",
@@ -378,15 +504,6 @@
       "publishedAt": "2026-12-16T22:39:00+00:00",
       "summary": "A Corte Interamericana de Direitos Humanos (Corte IDH) tornou pública nesta quarta-feira (16) uma sentença responsabilizando o Estado brasileiro pelas violações de direitos humanos no caso relacionado às mortes de recém-nascidos por infecção hospitalar na Unidade de Terapia Intensiva (UTI) Neonatal da Clínica Pediátric",
       "category": "Saúde"
-    },
-    {
-      "title": "Chuva bloqueia Marginal Tietê e prefeitura suspende rodízio em SP",
-      "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/chuva-bloqueia-marginal-tiete-e-prefeitura-suspende-rodizio-em-sp",
-      "source": "Agência Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-16T22:37:00+00:00",
-      "summary": "A chuva que atinge a capital paulista desde a manhã desta quarta-feira (16) causa o transbordamento de rios e o alagamento de ruas e avenidas da cidade. O congestionamento de veículos ultrapassava 1,2 mil quilômetros às 18h30. Em razão das fortes chuvas, a prefeitura suspendeu o rodízio municipal. No período da manhã, ",
-      "category": "Clima"
     },
     {
       "title": "Hernández de Cos nomeado presidente do BCE após aval final de líderes europeus",
@@ -405,123 +522,6 @@
       "publishedAt": "2026-12-16T22:30:00+00:00",
       "summary": "A economia argentina entrou em recessão no terceiro trimestre do ano, registando uma queda de 1,6 por cento em relação ao trimestre anterior, anunciou, esta quarta-feira, o Instituto Nacional de Estatística (Indec).",
       "category": "Economia"
-    },
-    {
-      "title": "Supremo francês rejeita os recursos de Le Pen contra a sua condenação por desvio de fundos",
-      "url": "https://www.rtp.pt/noticias/mundo/supremo-frances-rejeita-os-recursos-de-le-pen-contra-a-sua-condenacao-por-desvio-de-fundos_n1786002",
-      "source": "RTP Notícias",
-      "region": "Portugal",
-      "publishedAt": "2026-12-16T22:30:00+00:00",
-      "summary": "O Supremo Tribunal francês rejeitou hoje os recursos de constitucionalidade apresentados pela líder da extrema-direita Marine Le Pen contra a sua condenação por desvio de fundos do Parlamento Europeu, o que pode impedir a sua candidatura à presidência.",
-      "category": "Política"
-    },
-    {
-      "title": "Wall Street fecha em alta impulsionada por recuperação das tecnológicas",
-      "url": "https://www.rtp.pt/noticias/economia/wall-street-fecha-em-alta-impulsionada-por-recuperacao-das-tecnologicas_n1786001",
-      "source": "RTP Notícias",
-      "region": "Portugal",
-      "publishedAt": "2026-12-16T22:08:50+00:00",
-      "summary": "O mercado bolsista norte-americano de Wall Street fechou hoje em alta, com o índice Nasdaq impulsionado pelo avanço das ações tecnológicas após o anúncio de que os Estados Unidos planeiam alargar as exportações de chips para a China.",
-      "category": "Economia"
-    },
-    {
-      "title": "Câmara aprova regras para produção e venda de suplementos alimentares",
-      "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/camara-aprova-regras-para-producao-e-venda-de-suplementos-alimentares",
-      "source": "Agência Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-16T22:01:00+00:00",
-      "summary": "A Câmara dos Deputados aprovou nesta quarta-feira (16) o projeto de Lei (PL) 5229/2025, que estabelece normas para a produção, publicidade, comercialização e fiscalização de suplementos alimentares, como whey protein e creatina. O texto cria obrigações para fabricantes, importadores, distribuidores e plataformas digita",
-      "category": "Política"
-    },
-    {
-      "title": "Brasil anuncia apoio à reeleição de Gianni Infantino para liderar FIFA",
-      "url": "https://www.rtp.pt/noticias/futebol-internacional/brasil-anuncia-apoio-a-reeleicao-de-gianni-infantino-para-liderar-fifa_d1785999",
-      "source": "RTP Notícias",
-      "region": "Portugal",
-      "publishedAt": "2026-12-16T21:58:41+00:00",
-      "summary": "A Confederação Brasileira de Futebol (CBF) anunciou hoje o seu apoio à reeleição de Gianni Infantino como presidente da FIFA, poucas horas depois da confirmação de que a América do Sul poderá ter até oito seleções no Mundial 2030.",
-      "category": "Política"
-    },
-    {
-      "title": "Motta recebe apoio de 15 partidos para manter presidência da Câmara",
-      "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/motta-recebe-apoio-de-15-partidos-para-manter-presidencia-da-camara",
-      "source": "Agência Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-16T21:52:00+00:00",
-      "summary": "A reeleição do presidente da Câmara dos Deputados, Hugo Motta (Republicanos-PB), ganhou nesta quarta-feira (16) o apoio de 15 partidos. Com o final do ano e a chegada da próxima legislatura, em 2027, o Congresso Nacional já se movimenta em torno da definição do comando das duas Casas legislativas. A articulação envolve",
-      "category": "Política"
-    },
-    {
-      "title": "Senado aprova política nacional de economia circular",
-      "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/senado-aprova-politica-nacional-de-economia-circular",
-      "source": "Agência Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-16T21:33:00+00:00",
-      "summary": "O Senado aprovou nesta quarta-feira (16) o projeto de Lei (PL) 1.874/2022, que cria a Política Nacional de Economia Circular. A proposta tem por objetivo a promoção de um modelo econômico sustentável e regenerativo. Entre outros pontos, a política nacional de economia circular, que agora vai a sanção presidencial, esta",
-      "category": "Política"
-    },
-    {
-      "title": "Açores já receberam 1,3 milhões de euros da República e atribuem apoios às famílias na quinta-feira",
-      "url": "https://www.rtp.pt/noticias/economia/acores-ja-receberam-1-3-milhoes-de-euros-da-republica-e-atribuem-apoios-as-familias-na-quinta-feira_n1785978",
-      "source": "RTP Notícias",
-      "region": "Portugal",
-      "publishedAt": "2026-12-16T21:26:08+00:00",
-      "summary": "A República já transferiu para os Açores 1,3 milhões de euros de ajuda às enxurradas de 05 de dezembro, pelo que os apoios de cinco mil euros vão ser atribuídos às famílias na quinta-feira, anunciou hoje o Governo Regional.",
-      "category": "Política"
-    },
-    {
-      "title": "Cacique Raoni é enterrado em aldeia depois de dois dias de cerimônias",
-      "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/cacique-raoni-e-enterrado-em-aldeia-depois-de-dois-dias-de-cerimonias",
-      "source": "Agência Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-16T21:17:00+00:00",
-      "summary": "O corpo do cacique Raoni Metuktire foi enterrado nesta quarta-feira (16) na aldeia Piaraçú, na Terra Indígena Capoto/Jarinã, no estado de Mato Grosso. O líder Mẽbêngôkre (Kayapó) morreu na segunda-feira (14) , aos 94 anos, depois de enfrentar complicações de saúde decorrentes de um câncer no aparelho digestório. Durant",
-      "category": "Saúde"
-    },
-    {
-      "title": "\"Acampada\" é a palavra com maior destaque no Dicionário online da Língua Portuguesa",
-      "url": "https://www.rtp.pt/noticias/cultura/acampada-e-a-palavra-com-maior-destaque-no-dicionario-online-da-lingua-portuguesa_n1785974",
-      "source": "RTP Notícias",
-      "region": "Portugal",
-      "publishedAt": "2026-12-16T21:15:31+00:00",
-      "summary": "O termo \"Acampada\" é o mais destacado no Dicionário online da Língua Portuguesa, da Academia das Ciências de Lisboa (ACL), divulgou hoje a instituição.",
-      "category": "Ciência & Tech"
-    },
-    {
-      "title": "ONU alerta que 52,8 milhões de brasileiros são pobres e pede combate às desigualdades",
-      "url": "https://www.rtp.pt/noticias/mundo/onu-alerta-que-52-8-milhoes-de-brasileiros-sao-pobres-e-pede-combate-as-desigualdades_n1785982",
-      "source": "RTP Notícias",
-      "region": "Portugal",
-      "publishedAt": "2026-12-16T21:12:10+00:00",
-      "summary": "A relatora especial das Nações Unidas para a pobreza extrema e os direitos humanos, Elena Díaz Galán, defendeu hoje que o Brasil enfrente as desigualdades estruturais para erradicar a pobreza, que persiste para 52,8 milhões de brasileiros.",
-      "category": "Mundo"
-    },
-    {
-      "title": "União Europeia e Índia formalizam acordo de comércio livre",
-      "url": "https://www.rtp.pt/noticias/mundo/uniao-europeia-e-india-formalizam-acordo-de-comercio-livre_v1785998",
-      "source": "RTP Notícias",
-      "region": "Portugal",
-      "publishedAt": "2026-12-16T21:11:48+00:00",
-      "summary": "",
-      "category": "Economia"
-    },
-    {
-      "title": "Municípios vão construir 70 mil casas em 2027",
-      "url": "https://www.rtp.pt/noticias/politica/municipios-vao-construir-70-mil-casas-em-2027_v1785997",
-      "source": "RTP Notícias",
-      "region": "Portugal",
-      "publishedAt": "2026-12-16T21:09:47+00:00",
-      "summary": "O Governo garante que até ao final do próximo ano vai ter 70 mil casas públicas em obra ou adjudicadas - a grande maioria até março do próximo ano - anunciou o ministro das Infraestruturas.",
-      "category": "Política"
-    },
-    {
-      "title": "Esqui cross-country: Ribera é ouro e Aline Rocha prata na Finlândia",
-      "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/esqui-cross-country-ribera-e-ouro-e-aline-rocha-prata-na-finlandia",
-      "source": "Agência Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-16T21:01:00+00:00",
-      "summary": "Os esquiadores brasileiros Cristian Ribera e Aline Rocha arremataram ouro e prata, respectivamente, na estreia da etapa da Copa do Mundo de esqui cross-country, em Vuokatti (Finlândia). Ambos competiram na tarde de terça-feira (15) na prova de sprint da classe sitting (atletas que disputam sentados). A competição segue",
-      "category": "Esportes"
     }
   ],
   "sources": [
