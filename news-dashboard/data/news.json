@@ -1,256 +1,499 @@
 {
-  "updatedAt": "2026-12-19T15:52:44.536844+00:00",
+  "updatedAt": "2026-12-19T19:48:14.277562+00:00",
   "items": [
     {
-      "title": "Centro de Portugal integra circuito mundial de corrida de montanha",
-      "url": "https://www.rtp.pt/noticias/atletismo/centro-de-portugal-integra-circuito-mundial-de-corrida-de-montanha_d1786771",
+      "title": "AC Milan cede empate diante do Como e pode perder terceiro lugar em Itália",
+      "url": "https://www.rtp.pt/noticias/futebol-internacional/ac-milan-cede-empate-diante-do-como-e-pode-perder-terceiro-lugar-em-italia_d1786794",
       "source": "RTP Notícias",
       "region": "Portugal",
-      "publishedAt": "2026-12-19T15:49:12+00:00",
-      "summary": "A Taça do Mundo de Corrida de Montanha vai passar pela região Centro em 2027, com a única etapa portuguesa a realizar-se em Castro Daire, no distrito de Viseu, anunciou hoje a Turismo Centro de Portugal.",
-      "category": "Mundo"
-    },
-    {
-      "title": "Rabanada: aprenda o passo a passo da receita no Chef JPB",
-      "url": "https://g1.globo.com/pb/paraiba/chef-jpb/noticia/2026/12/19/rabanada-aprenda-o-passo-a-passo-da-receita-no-chef-jpb.ghtml",
-      "source": "G1",
-      "region": "Brasil",
-      "publishedAt": "2026-12-19T15:48:37+00:00",
-      "summary": "Rabanada do Chef JPB Reprodução TV Cabo Branco. O Chef JPB deste sábado (12) ensina o passo a passo de uma receita tradicional do período natalino: rabanada. A receita é apresentada pela chef Sandra Cristina, que mostra os ingredientes necessários e o modo de preparo para a sobremesa. ✅ Clique aqui para seguir o canal ",
-      "category": "Mundo"
-    },
-    {
-      "title": "\"Orgulho tremendo\" por exibição ante FC Porto dá confiança ao Estrela da Amadora",
-      "url": "https://www.rtp.pt/noticias/futebol-nacional/orgulho-tremendo-por-exibicao-ante-fc-porto-da-confianca-ao-estrela-da-amadora_d1786768",
-      "source": "RTP Notícias",
-      "region": "Portugal",
-      "publishedAt": "2026-12-19T15:43:55+00:00",
-      "summary": "O treinador Pepa reforçou hoje o “orgulho tremendo” pelo desempenho do Estrela da Amadora frente ao FC Porto, esperando dar-lhe seguimento com uma vitória sobre o Marítimo, pela 15.ª jornada da I Liga portuguesa de futebol.",
+      "publishedAt": "2026-12-19T19:47:17+00:00",
+      "summary": "O AC Milan, de Rúben Amorim, empatou hoje 1-1 em casa com o Como, atrasando-se na perseguição à líder Lazio, e pode perder a terceira posição da Liga italiana de futebol à 16.ª jornada.",
       "category": "Esportes"
     },
     {
-      "title": "Transportadora GLS vítima de ataque informático em Espanha",
-      "url": "https://observador.pt/2026/12/19/transportadora-gls-vitima-de-ataque-informatico-em-espanha-houve-acesso-a-dados-de-utilizadores/",
-      "source": "Observador",
-      "region": "Portugal",
-      "publishedAt": "2026-12-19T15:43:10+00:00",
-      "summary": "O ataque à GLS junta-se a uma série de incidentes nos últimos dias, como um ataque à Redsys, à Agência Tributária espanhola e à Renfe",
-      "category": "Mundo"
-    },
-    {
-      "title": "Ônibus com 31 passageiros bate em carreta parada após incêndio na BR-364 em MT e deixa duas pessoas feridas",
-      "url": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/19/onibus-com-31-passageiros-bate-em-carreta-parada-apos-incendio-na-br-364-em-mt-e-deixa-duas-pessoas-feridas.ghtml",
-      "source": "G1",
-      "region": "Brasil",
-      "publishedAt": "2026-12-19T15:40:49+00:00",
-      "summary": "Ônibus com 31 passageiros bateu em carreta parada após incêndio na BR-364 em MT Um ônibus com 31 ocupantes bateu em um semirreboque carregado de milho que estava parado em uma das faixas da BR-364, em Campo Novo do Parecis, a 402 km de Cuiabá. O acidente aconteceu na noite desta sexta-feira (18), e duas pessoas ficaram",
-      "category": "Clima"
-    },
-    {
-      "title": "Queimadas derrubam movimento e lazer em Parintins; comerciantes temem fim de ano fraco",
-      "url": "https://g1.globo.com/am/amazonas/noticia/2026/12/19/queimadas-derrubam-movimento-e-lazer-em-parintins-comerciantes-temem-fim-de-ano-fraco.ghtml",
-      "source": "G1",
-      "region": "Brasil",
-      "publishedAt": "2026-12-19T15:35:58+00:00",
-      "summary": "Queimadas derrubam movimento e lazer em Parintins; comerciantes temem fim de ano fraco Foto: Reprodução/Rede Amazônica A fumaça das queimadas prejudicou o movimento de bares e restaurantes e mudou a rotina de lazer dos moradores de Parintins, no interior do Amazonas. Na Praça Judith Prestes, conhecida como Praça do Com",
-      "category": "Mundo"
-    },
-    {
-      "title": "Homem é preso por suspeita de importunação sexual contra adolescente em ponto de ônibus em Cabreúva",
-      "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/19/homem-e-preso-por-suspeita-de-importunacao-sexual-contra-adolescente-em-ponto-de-onibus-em-cabreuva.ghtml",
-      "source": "G1",
-      "region": "Brasil",
-      "publishedAt": "2026-12-19T15:34:55+00:00",
-      "summary": "Caso foi registrado na delegacia de Cabreúva (SP) Google Maps/Reprodução Um pedreiro foi preso suspeito de importunação sexual contra uma adolescente de 17 anos em um ponto de ônibus em Cabreúva (SP). Segundo o boletim de ocorrência, o crime aconteceu por volta das 21h30 de sexta-feira (18) às margens da Rodovia Dom Ga",
-      "category": "Mundo"
-    },
-    {
-      "title": "VÍDEOS: AB 2 de sexta-feira, 18 de dezembro de 2026",
-      "url": "https://g1.globo.com/al/alagoas/edicao/2026/12/19/videos-ab-2-de-sexta-feira-18-de-dezembro-de-2026.ghtml",
-      "source": "G1",
-      "region": "Brasil",
-      "publishedAt": "2026-12-19T15:30:05+00:00",
-      "summary": "",
-      "category": "Mundo"
-    },
-    {
-      "title": "I Liga. Alverca-Gil Vicente",
-      "url": "https://www.rtp.pt/noticias/desporto/i-liga-alverca-gil-vicente_e1786765",
+      "title": "I Liga. Arouca-Casa Pia",
+      "url": "https://www.rtp.pt/noticias/desporto/i-liga-arouca-casa-pia_e1786767",
       "source": "RTP Notícias",
       "region": "Portugal",
-      "publishedAt": "2026-12-19T15:27:26+00:00",
-      "summary": "O Alverca recebe o Gil Vicente, sétimo classificado, com 21 pontos, este sábado, pelas 18h00, no Complexo Desportivo do FC Alverca, com arbitragem de Luís Filipe, da associação de Lisboa.",
+      "publishedAt": "2026-12-19T19:42:22+00:00",
+      "summary": "O Arouca, no quinto lugar, com 22 pontos, recebe o Casa Pia, 16.º, com 10, em zona de play-off de permanência, no sábado, às 20h30, no Estádio Municipal de Arouca, num jogo com arbitragem de Pedro Ramalho, da associação de Évora.",
       "category": "Esportes"
     },
     {
-      "title": "Assista ao JRO1 deste sábado, 19",
-      "url": "https://g1.globo.com/ro/rondonia/ao-vivo/assista-ao-jro1-deste-sabado-19.ghtml",
+      "title": "Ex-vereador preso em operação contra tráfico é denunciado por suspeita de integrar facção no Acre",
+      "url": "https://g1.globo.com/ac/acre/noticia/2026/12/19/ex-vereador-preso-em-operacao-contra-trafico-e-denunciado-por-suspeita-de-integrar-faccao-no-acre.ghtml",
       "source": "G1",
       "region": "Brasil",
-      "publishedAt": "2026-12-19T15:27:18+00:00",
-      "summary": "Assista ao JRO1 deste sábado, 19",
+      "publishedAt": "2026-12-19T19:41:20+00:00",
+      "summary": "Rosildo Cassiano foi denunciado pelo MP-AC por suspeita de integrar organização criminosa em Porto Walter Reprodução Rosildo Cassiano, ex-vereador de Porto Walter, no interior do Acre, foi denunciado pelo Ministério Público do Estado (MP-AC) por suspeita de integrar uma organização criminosa que atua no município. Ele ",
       "category": "Mundo"
     },
     {
-      "title": "Justiça concede medida protetiva a vereadora ameaçada por colega dentro da Câmara de Santa Rita do Sapucaí, MG",
-      "url": "https://g1.globo.com/mg/sul-de-minas/noticia/2026/12/19/justica-concede-medida-protetiva-a-vereadora-ameacada-por-colega-dentro-da-camara-de-santa-rita-do-sapucai-mg.ghtml",
+      "title": "Motorista investigado por atropelar, arrastar e matar adolescente de 14 anos vira réu em SC",
+      "url": "https://g1.globo.com/sc/santa-catarina/noticia/2026/12/19/motorista-caminhonete-investigado-atropelar-matar-adolescente-14-anos-reu-joinville.ghtml",
       "source": "G1",
       "region": "Brasil",
-      "publishedAt": "2026-12-19T15:26:24+00:00",
-      "summary": "A Justiça concedeu uma medida protetiva à vereadora Carla Stefânia Lourenço de Almeida (PDT), de Santa Rita do Sapucaí (MG), após ela relatar ter sido ameaçada de agressão física pelo vereador Benedito Raimundo Ribeiro (PL), conhecido como Dito Pistola, dentro da Câmara Municipal. 📲 Siga a página do g1 Sul de Minas no ",
-      "category": "Política"
-    },
-    {
-      "title": "Quatro homens são presos com arma e munições em Alagoa Nova; polícia investiga ligação com ataque a tiros",
-      "url": "https://g1.globo.com/pb/paraiba/noticia/2026/12/19/quatro-homens-sao-presos-com-arma-e-municoes-em-alagoa-nova-pm-investiga-ligacao-com-homicidio-na-pb.ghtml",
-      "source": "G1",
-      "region": "Brasil",
-      "publishedAt": "2026-12-19T15:26:01+00:00",
-      "summary": "Ataque a tiros deixa um homem morto e duas pessoas ficam feridas em Alagoa Nova, na PB Quatro homens foram presos na madrugada deste sábado (19), na rodovia PB-097, em Alagoa Nova, no Brejo da Paraíba. Com eles, a Polícia Militar apreendeu uma espingarda calibre 12, 231 munições de calibres .40 e .38 e uma pequena quan",
-      "category": "Esportes"
-    },
-    {
-      "title": "'Preconceito era grande', desabafa subtenente que trabalhou como doméstica na infância antes de realizar sonho de entrar na PM",
-      "url": "https://g1.globo.com/to/tocantins/noticia/2026/12/19/preconceito-era-grande-desabafa-subtenente-que-trabalhou-como-domestica-na-infancia-antes-de-realizar-sonho-de-entrar-na-pm.ghtml",
-      "source": "G1",
-      "region": "Brasil",
-      "publishedAt": "2026-12-19T15:25:42+00:00",
-      "summary": "Subtenente da PM que trabalhou como doméstica na infância grava vídeo torrando farinha . Vilma Feitoza, de 54 anos, subtenente da Polícia Militar do Tocantins, enfrentou dificuldades antes de se tornar policial. Nascida em Miranorte, na região central do estado, ela conta que sofreu discriminação por ser negra desde os",
-      "category": "Mundo"
-    },
-    {
-      "title": "Volta Redonda oferece microchipagem gratuita para cães e gatos em mais dois bairros",
-      "url": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/19/volta-redonda-oferece-microchipagem-gratuita-para-caes-e-gatos-em-mais-dois-bairros.ghtml",
-      "source": "G1",
-      "region": "Brasil",
-      "publishedAt": "2026-12-19T15:25:23+00:00",
-      "summary": "Volta Redonda oferece microchipagem gratuita para cães e gatos em mais dois bairros Divulgação/Prefeitura de Volta Redonda Vll Volta Redonda (RJ) vai levar o serviço de microchipagem de cães e gatos para mais dois bairros na próxima semana. O atendimento, que é gratuito, acontece nos bairros São Luiz e Candelária, de 9",
-      "category": "Mundo"
-    },
-    {
-      "title": "GNR encerra estradas do maciço central da Estrela pela neve",
-      "url": "https://observador.pt/2026/12/19/gnr-encerra-estradas-do-macico-central-da-estrela-devido-a-queda-de-neve/",
-      "source": "Observador",
-      "region": "Portugal",
-      "publishedAt": "2026-12-19T15:24:43+00:00",
-      "summary": "Entre as 15h00 deste sábado e até às 12h00 de domingo, vigora o aviso amarelo de neve para os distritos da Guarda e Castelo Branco.",
-      "category": "Mundo"
-    },
-    {
-      "title": "Marquês. Como Bava tentou descartar culpas",
-      "url": "https://observador.pt/especiais/como-bava-tentou-descartar-culpas-acusou-salgado-de-nunca-ter-conseguido-usar-um-smartphone-e-ainda-ajudou-o-mp-e-socrates/",
-      "source": "Observador",
-      "region": "Portugal",
-      "publishedAt": "2026-12-19T15:24:23+00:00",
-      "summary": "Zeinal Bava foi CEO da Portugal Telecom entre abril de 2008 e 2014. Em junho de 2013, Bava assumiu a liderança da operadora brasileira Oi após a PT ter adquirido uma participação maioritária",
-      "category": "Mundo"
-    },
-    {
-      "title": "Mulheres representam 64,9% das vítimas de lesão corporal no Rio de Janeiro, aponta levantamento",
-      "url": "https://www.cnnbrasil.com.br/nacional/sudeste/rj/mulheres-representam-649-das-vitimas-de-lesao-corporal-no-rio-de-janeiro-aponta-levantamento/",
-      "source": "CNN Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-19T15:23:28+00:00",
-      "summary": "Capital fluminense aparece como o terceiro estado com mais ocorrências de violência contra mulheres no país, somando 104 registros de casos de feminicídio em 2025",
-      "category": "Mundo"
-    },
-    {
-      "title": "15h Greve nos comboios da CP com 100% de adesão, diz o Sindicato dos Maquinistas",
-      "url": "https://www.rtp.pt/noticias/noticiario-antena1/15h-greve-nos-comboios-da-cp-com-100-de-adesao-diz-o-sindicato-dos-maquinistas_a1_1786764",
-      "source": "RTP Notícias",
-      "region": "Portugal",
-      "publishedAt": "2026-12-19T15:23:03+00:00",
-      "summary": "",
-      "category": "Mundo"
-    },
-    {
-      "title": "Padre ferido por caminhão desgovernado recebe alta após 17 dias internado em Ribeirão Preto, SP",
-      "url": "https://g1.globo.com/sp/ribeirao-preto-franca/noticia/2026/12/19/padre-ferido-por-caminhao-desgovernado-recebe-alta-apos-17-dias-internado-em-ribeirao-preto-sp.ghtml",
-      "source": "G1",
-      "region": "Brasil",
-      "publishedAt": "2026-12-19T15:22:52+00:00",
-      "summary": "Padre ferido por caminhão desgovernado recebe alta após 17 dias internado em Ribeirão Preto, SP Reprodução/Arquivo Pessoal O padre Renato Cézar Zeri, de 66 anos, que ficou ferido quando um caminhão desgovernado arrastou o carro que ele dirigia em Ribeirão Preto (SP), recebeu alta do hospital na manhã deste sábado (19).",
+      "publishedAt": "2026-12-19T19:40:47+00:00",
+      "summary": "Morre no hospital adolescente que foi atropelado por motorista embriagado O motorista de uma caminhonete que atropelou e matou um adolescente de 14 anos, em Joinville (SC), virou réu por homicídio doloso qualificado. A informação foi divulgada pelo Ministério Público de Santa Catarina (MPSC) na noite de sexta-feira (18",
       "category": "Saúde"
     },
     {
-      "title": "Nadadores fazem abraço simbólico em Copacabana em homenagem a socorrista que morreu durante competição",
-      "url": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/19/nadadores-fazem-homenagem-a-socorrista-que-morreu-durante-competicao.ghtml",
+      "title": "VÍDEO: Temporal de mais de 42 milímetros em apenas 40 minutos provoca alagamentos em Juiz de Fora",
+      "url": "https://g1.globo.com/mg/zona-da-mata/noticia/2026/12/19/video-temporal-de-mais-de-42-milimetros-em-apenas-40-minutos-provoca-alagamentos-em-juiz-de-fora.ghtml",
       "source": "G1",
       "region": "Brasil",
-      "publishedAt": "2026-12-19T15:22:27+00:00",
-      "summary": "Equipes de natação homenageiam socorrista que morreu durante competição no mar de Copacabana Equipes de natação prestaram uma homenagem, na manhã deste sábado (19), ao socorrista Bruno Ribeiro, de 44 anos, que morreu após desaparecer no mar de Copacabana, na Zona Sul do Rio, durante a competição Rei e Rainha do Mar no ",
-      "category": "Mundo"
-    },
-    {
-      "title": "Nauana Silva vence russa e conquista ouro no World Masters de Judô",
-      "url": "https://www.cnnbrasil.com.br/esportes/outros-esportes/nauana-silva-vence-russa-e-conquista-ouro-no-world-masters-de-judo/",
-      "source": "CNN Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-19T15:20:15+00:00",
-      "summary": "Judoca de 23 anos superou russa Madina Taimazova na decisão e fez história na competição que reúne os melhores atletas",
-      "category": "Esportes"
-    },
-    {
-      "title": "Vídeo: motorista procura vaga, perde controle e entra com carro em escadaria em Santos",
-      "url": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/video-motorista-procura-vaga-perde-controle-e-entra-com-carro-em-escadaria-em-santos/",
-      "source": "CNN Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-19T15:17:12+00:00",
-      "summary": "Veículo desceu lentamente os degraus do Parque Valongo após o condutor perder o controle ao procurar uma vaga para estacionar; imagens foram encaminhadas às autoridades de trânsito e policiais",
-      "category": "Mundo"
-    },
-    {
-      "title": "15h. Paulo Raimundo sugere a Seguro que vete o OE",
-      "url": "https://observador.pt/programas/noticiario/as-noticias-das-15h-2550/",
-      "source": "Observador",
-      "region": "Portugal",
-      "publishedAt": "2026-12-19T15:14:18+00:00",
-      "summary": "O líder do PCP diz que seria uma decisão sensata por parte de António José Seguro. Ainda, a greve dos maquinistas da CP levou à supressão de 182 comboios, sobretudo na zona de Lisboa.",
-      "category": "Cultura"
-    },
-    {
-      "title": "Quando saí do meu país por não ter medicação",
-      "url": "https://observador.pt/especiais/quando-sai-do-meu-pais-por-nao-ter-medicacao/",
-      "source": "Observador",
-      "region": "Portugal",
-      "publishedAt": "2026-12-19T15:10:31+00:00",
-      "summary": "Patrícia González deixou o seu país, a Venezuela, em 2020. Veio com a mãe para conseguir comprar o antipsicótico que não havia nas farmácias do seu país",
-      "category": "Mundo"
-    },
-    {
-      "title": "Banco Central fixa limite de R$ 7 mil para transferências feitas à noite e em feriados",
-      "url": "https://www.cnnbrasil.com.br/economia/banco-central-fixa-limite-de-r-7-mil-para-transferencias-feitas-a-noite-e-em-feriados/",
-      "source": "CNN Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-19T15:10:12+00:00",
-      "summary": "Aplicação das novas regras será obrigatória a partir de 1º de março de 2027; normas buscam evitar a movimentação de recursos oriundos de fraudes",
-      "category": "Mundo"
-    },
-    {
-      "title": "Choques pressionam inflação e tiram espaço para corte dos juros pelo BC, diz Porto",
-      "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/choques-pressionam-inflacao-e-tiram-espaco-para-corte-dos-juros-pelo-bc-diz-porto/",
-      "source": "CNN Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-19T15:10:03+00:00",
-      "summary": "Economista-chefe do Citi vê que cenário para 2027 combina inflação persistentemente elevada e desaceleração da atividade econômica",
-      "category": "Economia"
-    },
-    {
-      "title": "Prazo para propostas na privatização da SATA Handling estendido até 29 janeiro",
-      "url": "https://www.rtp.pt/noticias/economia/prazo-para-propostas-na-privatizacao-da-sata-handling-estendido-ate-29-janeiro_n1786760",
-      "source": "RTP Notícias",
-      "region": "Portugal",
-      "publishedAt": "2026-12-19T15:09:26+00:00",
-      "summary": "O prazo para os quatro concorrentes apresentarem propostas vinculativas à privatização da SATA Handling foi estendido até 29 de janeiro de 2027 para garantir \"tempo adicional\" aos interessados, revelou hoje o grupo de aviação açoriano.",
+      "publishedAt": "2026-12-19T19:39:11+00:00",
+      "summary": "Chuva de 42 mm em apenas 40 minutos provoca alagamentos em Juiz de Fora, MG A forte chuva que atingiu Juiz de Fora na tarde deste sábado (19) provocou alagamentos e enxurradas em diferentes pontos da cidade. A região de Santa Luzia foi a mais afetada pela tempestade. Veja imagens acima. Em apenas 40 minutos, foram regi",
       "category": "Clima"
     },
     {
-      "title": "OE2027. Paulo Raimundo sugere ao Presidente da República que vete decreto",
-      "url": "https://www.rtp.pt/noticias/economia/oe2027-paulo-raimundo-sugere-ao-presidente-da-republica-que-vete-decreto_n1786736",
+      "title": "Polícia prende 662 pessoas em protestos contra custo de vida na França",
+      "url": "https://g1.globo.com/mundo/noticia/2026/12/19/policia-prende-662-pessoas-em-protestos-contra-custo-de-vida-na-franca.ghtml",
+      "source": "G1",
+      "region": "Brasil",
+      "publishedAt": "2026-12-19T19:38:34+00:00",
+      "summary": "Protesto contra o alto custo de vida e a austeridade em Paris, na França Reuters/Stephanie Lecocq A polícia francesa prendeu 662 pessoas e usou gás lacrimogêneo neste sábado (19) na tentativa de conter protestos contra o custo de vida que atingiram cidades de todo o país, afetando um dos dias de maior movimento no comé",
+      "category": "Mundo"
+    },
+    {
+      "title": "Show de Shakira em Fortaleza: ingressos vão ser reemitidos, diz produtora local",
+      "url": "https://g1.globo.com/ce/ceara/noticia/2026/12/19/show-de-shakira-fortaleza-produtora-local-ingressos.ghtml",
+      "source": "G1",
+      "region": "Brasil",
+      "publishedAt": "2026-12-19T19:36:51+00:00",
+      "summary": "Os ingressos para o show da cantora Shakira em Fortaleza vão ser reemitidos. A informação foi repassada pela produtora Multi Entretenimento, que faz parte do grupo Arte Produções, neste sábado (19). \"Os ingressos serão reemitidos automaticamente trazendo as informações do show e seus realizadores atuais, sendo apenas n",
+      "category": "Cultura"
+    },
+    {
+      "title": "Guia turístico está desaparecido há mais de 4 meses após iniciar expedição de 400 km pela floresta no AM",
+      "url": "https://g1.globo.com/am/amazonas/noticia/2026/12/19/guia-turistico-esta-desaparecido-ha-mais-de-4-meses-apos-iniciar-expedicao-de-400-km-pela-floresta-no-am.ghtml",
+      "source": "G1",
+      "region": "Brasil",
+      "publishedAt": "2026-12-19T19:36:30+00:00",
+      "summary": "Guia turístico está desaparecido há mais de 4 meses após iniciar expedição de 400 km pela floresta no AM. Arquivo Pessoal Um guia turístico de 38 anos está desaparecido há mais de quatro meses após iniciar uma expedição por conta própria pela floresta amazônica, com destino a Novo Airão, no interior do Amazonas. Marcos",
+      "category": "Mundo"
+    },
+    {
+      "title": "VÍDEOS: NE1 de sábado, 19 de dezembro de 2026",
+      "url": "https://g1.globo.com/pe/pernambuco/videos-ne1/playlist/videos-ne1-de-sabado-19-de-dezembro-de-2026.ghtml",
+      "source": "G1",
+      "region": "Brasil",
+      "publishedAt": "2026-12-19T19:34:59+00:00",
+      "summary": "Assista aos vídeos do telejornal com as notícias de Pernambuco.",
+      "category": "Mundo"
+    },
+    {
+      "title": "Incêndio de grandes proporções atinge área de vegetação em Lençóis, na Chapada Diamantina",
+      "url": "https://g1.globo.com/ba/bahia/noticia/2026/12/19/incendio-atinge-area-em-lencois.ghtml",
+      "source": "G1",
+      "region": "Brasil",
+      "publishedAt": "2026-12-19T19:34:06+00:00",
+      "summary": "Incêndio atinge área de vegetação em Lençóis Um incêndio de grandes proporções atinge, neste sábado (19), uma área de vegetação próxima à Vila do Barro Branco, na cidade de Lençóis, na Chapada Diamantina. Duas aeronaves foram mobilizadas pelo Governo da Bahia para reforçar o combate às chamas. O incêndio começou por vo",
+      "category": "Política"
+    },
+    {
+      "title": "Caraguatatuba terá queima de fogos sem barulho em cinco praias na virada do ano; confira",
+      "url": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/19/caraguatatuba-tera-queima-de-fogos-sem-barulho-em-cinco-praias-na-virada-do-ano-confira.ghtml",
+      "source": "G1",
+      "region": "Brasil",
+      "publishedAt": "2026-12-19T19:33:15+00:00",
+      "summary": "Queima de fogos é uma das atrações no litoral norte paulista Divulgação/Prefeitura de Caraguatatuba Um dos destinos mais procurados do Litoral Norte durante o verão, Caraguatatuba terá queima de fogos em cinco pontos para celebrar a chegada de 2027. Os espetáculos serão realizados na noite de 31 de dezembro, com fogos ",
+      "category": "Mundo"
+    },
+    {
+      "title": "PRF recupera caminhonete furtada durante fiscalização na Via Dutra, em Piraí",
+      "url": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/19/prf-recupera-caminhonete-furtada-durante-fiscalizacao-na-via-dutra-em-pirai.ghtml",
+      "source": "G1",
+      "region": "Brasil",
+      "publishedAt": "2026-12-19T19:30:36+00:00",
+      "summary": "PRF recupera caminhonete furtada durante fiscalização na Via Dutra, em Piraí Divulgação/Polícia Rodoviária Federal Uma caminhonete furtada foi recuperada pela Polícia Rodoviária Federal (PRF) na noite de sexta-feira (18), na Via Dutra, em Piraí (RJ). O caso aconteceu no km 233, na altura do bairro Caiçara. Segundo a PR",
+      "category": "Mundo"
+    },
+    {
+      "title": "Suspeito de envolvimento em tentativa de invasão no Complexo da Vila Brasília é preso em Volta Redonda",
+      "url": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/19/suspeito-de-envolvimento-em-tentativa-de-invasao-do-complexo-da-vila-brasilia-e-preso-em-volta-redonda.ghtml",
+      "source": "G1",
+      "region": "Brasil",
+      "publishedAt": "2026-12-19T19:28:51+00:00",
+      "summary": "Suspeito de envolvimento em tentativa de invasão do Complexo da Vila Brasília é preso em Volta Redonda Divulgação/Polícia Militar Um homem, de 32 anos, suspeito de envolvimento na tentativa de invasão do Complexo da Vila Brasília, foi preso neste sábado (19), em Volta Redonda (RJ). O caso aconteceu no bairro Santo Agos",
+      "category": "Mundo"
+    },
+    {
+      "title": "Polícia Militar apreende pistola, munições e drogas em Pinheiral",
+      "url": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/19/policia-militar-apreende-pistola-municoes-e-drogas-em-pinheiral.ghtml",
+      "source": "G1",
+      "region": "Brasil",
+      "publishedAt": "2026-12-19T19:28:51+00:00",
+      "summary": "Polícia Militar apreende pistola, munições e drogas em Pinheiral Divulgação/PMERJ. Uma pistola, munições e drogas foram apreendidas pela Polícia Militar na madrugada deste sábado (19) em Pinheiral (RJ). A ação aconteceu no bairro Cruzeiro. Segundo a Polícia Militar, os agentes estavam realizando um patrulhamento quando",
+      "category": "Mundo"
+    },
+    {
+      "title": "Proteção Civil regista 366 ocorrências relacionadas com mau tempo",
+      "url": "https://www.rtp.pt/noticias/pais/protecao-civil-regista-366-ocorrencias-relacionadas-com-mau-tempo_n1786791",
       "source": "RTP Notícias",
       "region": "Portugal",
-      "publishedAt": "2026-12-19T15:05:13+00:00",
-      "summary": "O secretário-geral do PCP sugeriu hoje ao Presidente da República que vete o Orçamento do Estado para 2027, considerando que o seu conteúdo não serve o país, e antecipou que a contestação vai aumentar no próximo ano.",
+      "publishedAt": "2026-12-19T19:28:03+00:00",
+      "summary": "Das 366 ocorrências registadas desde a meia-noite, 173 estão relacionadas com quedas de árvores e 119 com quedas de estruturas.",
+      "category": "Clima"
+    },
+    {
+      "title": "19h Noite e madrugada com forte agitação marítima, é a previsão do IPMA",
+      "url": "https://www.rtp.pt/noticias/noticiario-antena1/19h-noite-e-madrugada-com-forte-agitacao-maritima-e-a-previsao-do-ipma_a1_1786792",
+      "source": "RTP Notícias",
+      "region": "Portugal",
+      "publishedAt": "2026-12-19T19:18:02+00:00",
+      "summary": "",
+      "category": "Mundo"
+    },
+    {
+      "title": "TRE-PR diz que diplomou Deltan antes de receber comunicado sobre decisão da Primeira Turma do STF",
+      "url": "https://www.cnnbrasil.com.br/politica/tre-pr-diz-que-diplomou-deltan-antes-de-receber-comunicado-sobre-decisao-da-primeira-turma-do-stf/",
+      "source": "CNN Brasil",
+      "region": "Brasil",
+      "publishedAt": "2026-12-19T19:13:48+00:00",
+      "summary": "Em resposta ao ministro Flávio Dino, presidente do tribunal eleitoral afirmou que a cerimônia já estava em andamento quando recebeu a comunicação do Supremo e que cumpriu determinação de Luiz Fux",
+      "category": "Política"
+    },
+    {
+      "title": "19h. Jornalista detido: Livre quer chamar MAI e PJ",
+      "url": "https://observador.pt/programas/noticiario/as-noticias-das-19h-2253/",
+      "source": "Observador",
+      "region": "Portugal",
+      "publishedAt": "2026-12-19T19:13:07+00:00",
+      "summary": "A PJ confirmou a detenção de um jornalista por desobediência na cobertura de um assalto em Cascais. Ainda, o presidente da Câmara de Lisboa acusa o PS de mentir sobre o Elevador da Glória.",
+      "category": "Política"
+    },
+    {
+      "title": "Irã amplia ataques para além do Estreito de Ormuz e ameaça sufocar fornecimento de petróleo",
+      "url": "https://www.cnnbrasil.com.br/internacional/ira-amplia-ataques-para-alem-do-estreito-de-ormuz-e-ameaca-sufocar-fornecimento-de-petroleo/",
+      "source": "CNN Brasil",
+      "region": "Brasil",
+      "publishedAt": "2026-12-19T19:12:34+00:00",
+      "summary": "Ofensiva com mísseis e drones mira rota alternativa que permitiu uma retomada parcial do fluxo com apoio das Forças Armadas dos Estados Unidos",
+      "category": "Mundo"
+    },
+    {
+      "title": "Governo propõe acordo para adiar início de novos impostos da reforma tributária para março",
+      "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/governo-propoe-acordo-para-adiar-inicio-de-novos-impostos-da-reforma-tributaria-para-marco/",
+      "source": "CNN Brasil",
+      "region": "Brasil",
+      "publishedAt": "2026-12-19T19:11:47+00:00",
+      "summary": "O governo federal anunciou neste sábado (19) um acordo que propõe ao STF (Supremo Tribunal Federal) prorrogar o período de testes da reforma tributária até 1º de março de 2027. Com a medida, a cobrança plena da CBS (Contribuição sobre Bens e Serviços), do IBS (Imposto sobre Bens e Serviços) e do Imposto Seletivo começa",
+      "category": "Política"
+    },
+    {
+      "title": "Equipe de ex-“The Voice Brasil” Fabi Oliveira revela que morte foi causada por doença grave",
+      "url": "https://www.cnnbrasil.com.br/pop/musica/equipe-de-ex-the-voice-brasil-fabi-oliveira-revela-que-morte-foi-causada-por-doenca-grave/",
+      "source": "CNN Brasil",
+      "region": "Brasil",
+      "publishedAt": "2026-12-19T19:05:39+00:00",
+      "summary": "Cantora havia passado por duas cirurgias e estava internada há 60 dias por um problema no coração que tinha desde criança; quadro infeccioso resultou na morte",
+      "category": "Saúde"
+    },
+    {
+      "title": "Presidente cubano promete \"inferno na terra\" a eventuais invasores da ilha",
+      "url": "https://www.rtp.pt/noticias/mundo/presidente-cubano-promete-inferno-na-terra-a-eventuais-invasores-da-ilha_n1786789",
+      "source": "RTP Notícias",
+      "region": "Portugal",
+      "publishedAt": "2026-12-19T19:03:59+00:00",
+      "summary": "Qualquer pessoa que ataque Cuba encontrará o \"inferno na terra\", avisa o presidente Miguel Díaz-Canel.",
+      "category": "Política"
+    },
+    {
+      "title": "Émeric Guerillot vence slalom gigante júnior da Marlene Cup, em Itália",
+      "url": "https://www.rtp.pt/noticias/outras-modalidades/emeric-guerillot-vence-slalom-gigante-junior-da-marlene-cup-em-italia_d1786790",
+      "source": "RTP Notícias",
+      "region": "Portugal",
+      "publishedAt": "2026-12-19T19:01:20+00:00",
+      "summary": "O esquiador português Émeric Guerillot venceu hoje o slalom gigante da Marlene Cup, na categoria júnior, disputado em Alpe di Siusi, Itália.",
+      "category": "Mundo"
+    },
+    {
+      "title": "Bioinsumos à base de algas podem elevar produtividade de grãos",
+      "url": "https://www.cnnbrasil.com.br/agro/bioinsumos-a-base-de-algas-podem-elevar-produtividade-de-graos/",
+      "source": "CNN Brasil",
+      "region": "Brasil",
+      "publishedAt": "2026-12-19T19:00:52+00:00",
+      "summary": "Produtos derivados de algas e peixes fortalecem lavouras de grãos e podem render ganho financeiro quatro vezes maior",
+      "category": "Mundo"
+    },
+    {
+      "title": "Diego foi à guerra mas não desfez o jogo marcado pela Paz",
+      "url": "https://observador.pt/2026/12/19/diego-foi-a-guerra-mas-nao-desfez-o-jogo-marcado-pela-paz-ac-milan-soma-novo-empate-frente-ao-como-e-desce-a-terceiro-da-serie-a/",
+      "source": "Observador",
+      "region": "Portugal",
+      "publishedAt": "2026-12-19T19:00:19+00:00",
+      "summary": "Nico Paz fez o empate na segunda parte num jogo em que Diego Moreira ainda teve força para atirar forte ao poste em cima do minuto 90 depois de uma grande jogada individual",
+      "category": "Esportes"
+    },
+    {
+      "title": "Em Dubai, Virginia ganha buquê tão grande que precisa de 4 pessoas para carregar: “Não sou eu comprando”",
+      "url": "https://www.cnnbrasil.com.br/pop/celebridades/em-dubai-virginia-ganha-buque-tao-grande-que-precisa-de-4-pessoas-para-carregar-nao-sou-eu-comprando/",
+      "source": "CNN Brasil",
+      "region": "Brasil",
+      "publishedAt": "2026-12-19T18:59:23+00:00",
+      "summary": "Influenciadora ficou assustada ao receber as flores de um admirador não revelado e mostrou o esforço que os entregadores tiveram para colocar o buquê em cima da cama",
+      "category": "Mundo"
+    },
+    {
+      "title": "Medina tetracampeão: veja como ficou ranking de campeões da WSL",
+      "url": "https://www.cnnbrasil.com.br/esportes/outros-esportes/medina-tetracampeao-veja-como-ficou-ranking-de-campeoes-da-wsl/",
+      "source": "CNN Brasil",
+      "region": "Brasil",
+      "publishedAt": "2026-12-19T18:55:15+00:00",
+      "summary": "Brasileiro conquistou título neste sábado (19), em Pipeline",
+      "category": "Mundo"
+    },
+    {
+      "title": "ARTE corrigiu falha após incidente no Autenticação.gov",
+      "url": "https://observador.pt/2026/12/19/agencia-para-a-reforma-do-estado-corrige-falha-apos-incidente-de-seguranca-em-servico-de-autenticacao-nao-ha-provas-de-acessos-indevidos/",
+      "source": "Observador",
+      "region": "Portugal",
+      "publishedAt": "2026-12-19T18:46:50+00:00",
+      "summary": "A correção da vulnerabilidade foi feita \"durante a madrugada de sábado\", diz a ARTE",
+      "category": "Cultura"
+    },
+    {
+      "title": "Gabriel Medina vence Ewing nas quartas e é tetracampeão mundial da WSL",
+      "url": "https://www.cnnbrasil.com.br/esportes/outros-esportes/gabriel-medina-vence-ewing-nas-quartas-e-e-tetracampeao-mundial-da-wsl/",
+      "source": "CNN Brasil",
+      "region": "Brasil",
+      "publishedAt": "2026-12-19T18:38:36+00:00",
+      "summary": "Surfista brasileiro de 32 anos conquistou mais um título em Pipeline, no Havaí, neste sábado (19)",
+      "category": "Mundo"
+    },
+    {
+      "title": "Moraes autoriza Bolsonaro a receber familiares em casa na véspera de Natal",
+      "url": "https://www.cnnbrasil.com.br/politica/moraes-autoriza-bolsonaro-a-receber-familiares-em-casa-na-vespera-de-natal/",
+      "source": "CNN Brasil",
+      "region": "Brasil",
+      "publishedAt": "2026-12-19T18:37:57+00:00",
+      "summary": "Ministro do STF autorizou a visita de nove familiares na noite do dia 24 de dezembro, entre eles Jair Renan e os pais de Michelle Bolsonaro",
+      "category": "Política"
+    },
+    {
+      "title": "Dosimetria: Moraes reduz pena de Fátima de Tubarão de 17 anos para 11 anos e 6 meses",
+      "url": "https://www.cnnbrasil.com.br/politica/dosimetria-moraes-reduz-pena-de-fatima-de-tubarao-de-17-anos-para-11-anos-e-6-meses/",
+      "source": "CNN Brasil",
+      "region": "Brasil",
+      "publishedAt": "2026-12-19T18:24:49+00:00",
+      "summary": "Condenada pelos atos golpistas de 8 de Janeiro, Maria de Fátima Jacinto, de 71 anos, cumpre prisão domiciliar e ficou conhecida após aparecer em um vídeo em que afirmava ter defecado no banheiro do STF",
+      "category": "Política"
+    },
+    {
+      "title": "18h Previsão de forte agitação maritima com ondas que podem ter 18 metros, esta noite e madrugada",
+      "url": "https://www.rtp.pt/noticias/noticiario-antena1/18h-previsao-de-forte-agitacao-maritima-com-ondas-que-podem-ter-18-metros-esta-noite-e-madrugada_a1_1786787",
+      "source": "RTP Notícias",
+      "region": "Portugal",
+      "publishedAt": "2026-12-19T18:23:05+00:00",
+      "summary": "",
+      "category": "Mundo"
+    },
+    {
+      "title": "Natal de 2026 deve movimentar R$ 82,9 bilhões no comércio brasileiro, diz pesquisa",
+      "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/natal-de-2026-deve-movimentar-r-829-bilhoes-no-comercio-brasileiro-diz-pesquisa/",
+      "source": "CNN Brasil",
+      "region": "Brasil",
+      "publishedAt": "2026-12-19T18:18:17+00:00",
+      "summary": "Estudo da CNDL e do SPC Brasil aponta ticket médio de R$ 172 por consumidor; valor representa queda em relação ao ano anterior",
+      "category": "Ciência & Tech"
+    },
+    {
+      "title": "18h. Operação Natal/Ano Novo: GNR regista 200 acidentes",
+      "url": "https://observador.pt/programas/noticiario/as-noticias-das-18h-2216/",
+      "source": "Observador",
+      "region": "Portugal",
+      "publishedAt": "2026-12-19T18:14:16+00:00",
+      "summary": "A GNR fez mais de 20 detenções por excesso de álcool no primeiro dia de operação. Ainda, o Livre admite chamar o ministro da Administração Interna ao Parlamento pela detenção de um jornalista.",
+      "category": "Política"
+    },
+    {
+      "title": "EUA preparam invasão. Líderes cubanos pedem salvo-condutos",
+      "url": "https://observador.pt/especiais/rufam-os-tambores-de-uma-invasao-a-cuba-membros-do-regime-ja-pedem-salvo-condutos-aos-eua/",
+      "source": "Observador",
+      "region": "Portugal",
+      "publishedAt": "2026-12-19T18:13:20+00:00",
+      "summary": "Miguel Díaz-Canel (atual Presidente de Cuba) e Raúl Castro (ex-Presidente de Cuba)",
+      "category": "Política"
+    },
+    {
+      "title": "Luigi Mangione escapa da prisão perpétua em processo federal, mas ainda pode ser condenado à pena no estado",
+      "url": "https://www.cnnbrasil.com.br/internacional/mangione-escapa-da-prisao-perpetua-em-processo-federal-mas-ainda-pode-ser-condenado-a-pena-no-estado/",
+      "source": "CNN Brasil",
+      "region": "Brasil",
+      "publishedAt": "2026-12-19T18:04:10+00:00",
+      "summary": "Especialistas afirmam que declarações e confissão de culpa fortalecem acusações de homicídio",
+      "category": "Mundo"
+    },
+    {
+      "title": "Livre admite chamar MAI e diretor da PJ ao Parlamento sobre detenção de jornalista",
+      "url": "https://www.rtp.pt/noticias/pais/livre-admite-chamar-mai-e-diretor-da-pj-ao-parlamento-sobre-detencao-de-jornalista_n1786780",
+      "source": "RTP Notícias",
+      "region": "Portugal",
+      "publishedAt": "2026-12-19T17:59:43+00:00",
+      "summary": "O Livre pediu hoje esclarecimentos ao ministro da Administração Interna e ao diretor nacional da Polícia Judiciária (PJ) sobre a detenção de um jornalista da CMTV, admitindo chamar ambos ao Parlamento caso não sejam prestados nos próximos dias.",
+      "category": "Política"
+    },
+    {
+      "title": "Macron ganhou quase um milhão de euros no segundo mandato",
+      "url": "https://observador.pt/2026/12/19/macron-ganhou-quase-um-milhao-de-euros-desde-o-inicio-do-segundo-mandato/",
+      "source": "Observador",
+      "region": "Portugal",
+      "publishedAt": "2026-12-19T17:55:52+00:00",
+      "summary": "Emmanuel Macron declarou ganhos de 1,07 milhões de euros desde 2022",
+      "category": "Economia"
+    },
+    {
+      "title": "City ganha com ‘bis’ de Haaland, António Silva estreia-se a marcar no Bournemouth",
+      "url": "https://www.rtp.pt/noticias/futebol-internacional/city-ganha-com-bis-de-haaland-antonio-silva-estreia-se-a-marcar-no-bournemouth_d1786786",
+      "source": "RTP Notícias",
+      "region": "Portugal",
+      "publishedAt": "2026-12-19T17:53:24+00:00",
+      "summary": "Dois golos do futebolista norueguês Erling Haaland permitiram hoje ao Manchester City vencer por 2-1 na receção ao Hull City e pressionar o líder Arsenal, que defronta no domingo o Manchester United, na 16.ª jornada da Liga inglesa.",
+      "category": "Esportes"
+    },
+    {
+      "title": "STF condena ex-assessor de Moraes a 11 anos de prisão",
+      "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/stf-condena-ex-assessor-de-moraes-11-anos-de-prisao",
+      "source": "Agência Brasil",
+      "region": "Brasil",
+      "publishedAt": "2026-12-19T17:51:00+00:00",
+      "summary": "A Primeira Turma do Supremo Tribunal Federal (STF) decidiu condenar Eduardo Tagliaferro, ex-assessor do Tribunal Superior Eleitoral (TSE), a 11 anos e 4 meses de prisão, no processo que apura o vazamento de informações judiciais sigilosas. O ex-assessor foi condenado por quatro crimes: violação de sigilo funcional, coa",
+      "category": "Política"
+    },
+    {
+      "title": "Paraguai contabiliza 24 mortos após fortes chuvas",
+      "url": "https://observador.pt/2026/12/19/paraguai-contabiliza-24-mortos-apos-fortes-chuvas-devido-ao-fenomeno-climatico-el-nino/",
+      "source": "Observador",
+      "region": "Portugal",
+      "publishedAt": "2026-12-19T17:49:21+00:00",
+      "summary": "O número de mortos pelo fenómeno climático \"El Niño\" no Paraguai subiu para 24, com a morte de um homem eletrocutado na sequência das fortes chuvas, que fizeram transbordar rios e agravar inundações.",
+      "category": "Clima"
+    },
+    {
+      "title": "Jovem avançado Eduardo Ferreira renova com o FC Porto até 2031",
+      "url": "https://www.rtp.pt/noticias/fc-porto/jovem-avancado-eduardo-ferreira-renova-com-o-fc-porto-ate-2031_d1786785",
+      "source": "RTP Notícias",
+      "region": "Portugal",
+      "publishedAt": "2026-12-19T17:49:20+00:00",
+      "summary": "O jovem futebolista Eduardo Ferreira renovou contrato com o FC Porto até 2031, com uma cláusula de rescisão de 30 milhões de euros (ME), anunciaram hoje os campeões nacionais.",
+      "category": "Economia"
+    },
+    {
+      "title": "Policias. Ministro contraria desvalorização da carreira",
+      "url": "https://observador.pt/2026/12/19/ministro-pede-fim-ao-discurso-de-desvalorizacao-da-carreira-nas-policias/",
+      "source": "Observador",
+      "region": "Portugal",
+      "publishedAt": "2026-12-19T17:46:45+00:00",
+      "summary": "Ministro da Administração Interna pediu o \"fim ao discurso\" de desvalorização da carreira nas polícias. O militar da GNR em início de carreira vai ganhar em 2027 mais 600 euros do que auferia em 2024.",
+      "category": "Política"
+    },
+    {
+      "title": "Afonso Moreira 'brilha' com dois golos na vitória do Bayer Leverkusen",
+      "url": "https://www.rtp.pt/noticias/mundo/afonso-moreira-brilha-com-dois-golos-na-vitoria-do-bayer-leverkusen_d1786784",
+      "source": "RTP Notícias",
+      "region": "Portugal",
+      "publishedAt": "2026-12-19T17:45:17+00:00",
+      "summary": "",
+      "category": "Esportes"
+    },
+    {
+      "title": "Greve dos maquinistas já cancelou pelo menos duas centenas e meia de comboios",
+      "url": "https://www.rtp.pt/noticias/lusa/greve-dos-maquinistas-ja-cancelou-pelo-menos-duas-centenas-e-meia-de-comboios_n1786779",
+      "source": "RTP Notícias",
+      "region": "Portugal",
+      "publishedAt": "2026-12-19T17:41:00+00:00",
+      "summary": "Os maquinistas dos comboios urbanos de Lisboa estão em greve parcial. Esta manhã, mais de 60 por cento das ligações da CP - Comboios de Portugal não aconteceram. A adesão deverá ser ainda maior nos próximos dias. A greve estende-se até quarta-feira numa luta por melhores condições de trabalho.",
+      "category": "Esportes"
+    },
+    {
+      "title": "Brasil adere à Carta Internacional de Dados Abertos",
+      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/brasil-adere-carta-internacional-de-dados-abertos",
+      "source": "Agência Brasil",
+      "region": "Brasil",
+      "publishedAt": "2026-12-19T17:31:00+00:00",
+      "summary": "O Brasil aderiu à Carta Internacional de Dados Abertos, iniciativa voltada à ampliação do acesso a registros governamentais e ao fortalecimento das ações de transparência pública. Com a adesão, o país passa a ser o 30º integrante formal de uma comunidade de nações e especialistas que trabalham para melhorar a disponibi",
+      "category": "Mundo"
+    },
+    {
+      "title": "Protestos em França com elevado contingente policial",
+      "url": "https://observador.pt/2026/12/19/protestos-em-franca-com-pequenos-incidentes-e-elevado-contingente-policial/",
+      "source": "Observador",
+      "region": "Portugal",
+      "publishedAt": "2026-12-19T17:26:33+00:00",
+      "summary": "Os protesto que decorrem em França, motivando o Governo a mobilizar um contingente policial de até 70.000 agentes, estão a decorrer com pequenos incidentes.",
+      "category": "Política"
+    },
+    {
+      "title": "Tridente. Maserati disfarça desaire eléctrico com V6 a rugir",
+      "url": "https://observador.pt/2026/12/19/tridente-maserati-disfarca-desaire-electrico-com-rugido-do-v6/",
+      "source": "Observador",
+      "region": "Portugal",
+      "publishedAt": "2026-12-19T17:17:59+00:00",
+      "summary": "À procura do rumo certo, a Maserati leva a Bruxelas o concept Tridente (sem electrificação)",
+      "category": "Mundo"
+    },
+    {
+      "title": "17h. ERC investiga detenção de jornalista em Cascais",
+      "url": "https://observador.pt/programas/noticiario/as-noticias-das-17h-2365/",
+      "source": "Observador",
+      "region": "Portugal",
+      "publishedAt": "2026-12-19T17:12:19+00:00",
+      "summary": "A ERC vai recolher informação para investigar a detenção do jornalista em Cascais. Ainda, Marcelo Rebelo de Sousa elogiou o discurso de António José Seguro sobre a pobreza.",
+      "category": "Mundo"
+    },
+    {
+      "title": "Moraes revoga prisão de ex-chefe da Polícia Civil do Rio",
+      "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/moraes-revoga-prisao-de-ex-chefe-da-policia-civil-do-rio",
+      "source": "Agência Brasil",
+      "region": "Brasil",
+      "publishedAt": "2026-12-19T17:08:00+00:00",
+      "summary": "O delegado Marcos Vinicius Amim, ex-secretário de Polícia Civil do Rio de Janeiro, teve a prisão revogada por decisão do ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF). Ele deixou a Cadeia Pública Constantino Cokotós, em Niterói, na Região Metropolitana do Rio, neste sábado (19) pela manhã. O alvará de",
+      "category": "Política"
+    },
+    {
+      "title": "Inspiração no Dalai Lama cancela estreia de \"Dune\" na China",
+      "url": "https://observador.pt/2026/12/19/figurinos-inspirados-no-dalai-lama-fazem-com-que-estreia-de-dune-seja-cancelada-na-china/",
+      "source": "Observador",
+      "region": "Portugal",
+      "publishedAt": "2026-12-19T16:47:52+00:00",
+      "summary": "A revelação de que um traje de Timothée Chalamet foi inspirado nas vestes do líder tibetano exilado provocou cancelamentos em cadeia. Distribuidora pede desculpa e tenta salvar lançamento.",
+      "category": "Mundo"
+    },
+    {
+      "title": "Dosimetria já reduziu penas de 107 condenados por atos golpistas",
+      "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/dosimetria-ja-reduziu-penas-de-107-condenados-por-atos-golpistas",
+      "source": "Agência Brasil",
+      "region": "Brasil",
+      "publishedAt": "2026-12-19T16:35:00+00:00",
+      "summary": "O ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), despachou neste sábado (19) a revisão das penas de mais 40 condenados pelos atos golpistas de 8 de janeiro de 2023, quando apoiadores do ex-presidente Jair Bolsonaro invadiram e depredaram as sedes dos Três Poderes, em Brasília. Somados aos 30 processos",
+      "category": "Política"
+    },
+    {
+      "title": "STF voltará ao caso Brumadinho no dia em que o desastre fará 8 anos",
+      "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/stf-voltara-ao-caso-brumadinho-no-dia-em-que-o-desatre-fara-8-anos",
+      "source": "Agência Brasil",
+      "region": "Brasil",
+      "publishedAt": "2026-12-19T16:16:00+00:00",
+      "summary": "O ministro Gilmar Mendes, do Supremo Tribunal Federal (STF), marcou uma audiência sobre a reparação às vítimas do rompimento de barragens de rejeitos da Vale, em Brumadinho (MG), para 25 de janeiro, quando o crime ambiental completa oito anos. Um dos maiores desastres ambientais do país, o colapso das barragens do Córr",
+      "category": "Política"
+    },
+    {
+      "title": "Defesa Civil alerta para temporais em Mogi, Piracicaba e Campinas",
+      "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/defesa-civil-alerta-para-temporais-em-mogi-piracicaba-e-campinas",
+      "source": "Agência Brasil",
+      "region": "Brasil",
+      "publishedAt": "2026-12-19T15:45:00+00:00",
+      "summary": "A Defesa Civil do estado de São Paulo emitiu um alerta vermelho neste sábado (19) para a região que vai de Mogi das Cruzes a Piracicaba, incluindo Campinas . Segundo o órgão, a combinação de calor e umidade poderá favorecer episódios de chuva forte localizada, acompanhados de raios e rajadas de vento. “O cenário exige ",
+      "category": "Clima"
+    },
+    {
+      "title": "Moraes concede prisão domiciliar humanitária a Rodrigo Bacellar",
+      "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/moraes-concede-prisao-domiciliar-humanitaria-rodrigo-bacellar",
+      "source": "Agência Brasil",
+      "region": "Brasil",
+      "publishedAt": "2026-12-19T15:34:00+00:00",
+      "summary": "O ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), autorizou que o ex-presidente da Assembleia Legislativa do Rio de Janeiro (Alerj) Rodrigo Bacellar (União Brasil) passe a cumprir prisão domiciliar humanitária. A decisão considera a necessidade de acompanhamento médico regular após uma cirurgia bariátr",
       "category": "Política"
     },
     {
@@ -263,123 +506,6 @@
       "category": "Economia"
     },
     {
-      "title": "Senado dos EUA vai investigar como Trump levou país à guerra contra o Irã, diz senador",
-      "url": "https://www.cnnbrasil.com.br/internacional/senado-dos-eua-vai-investigar-como-trump-levou-pais-a-guerra-contra-o-ira-diz-senador/",
-      "source": "CNN Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-19T15:03:23+00:00",
-      "summary": "Democratas conquistaram vitórias expressivas nas eleições de meio de mandato de novembro, garantindo grandes maiorias tanto no Senado quanto na Câmara dos Representantes",
-      "category": "Política"
-    },
-    {
-      "title": "FAA insistiu na adoção de IA para fazer controlo aéreo",
-      "url": "https://observador.pt/2026/12/19/eua-lideranca-do-regulador-da-aviacao-insistiu-na-adocao-de-ia-para-fazer-controlo-aereo/",
-      "source": "Observador",
-      "region": "Portugal",
-      "publishedAt": "2026-12-19T15:01:41+00:00",
-      "summary": "O New York Times avançou que a promoção das ferramentas de IA está a ser feita em privado",
-      "category": "Ciência & Tech"
-    },
-    {
-      "title": "Neemias Queta lesiona-se na nona vitória seguida dos Celtics na NBA",
-      "url": "https://www.rtp.pt/noticias/basquetebol/neemias-queta-lesiona-se-na-nona-vitoria-seguida-dos-celtics-na-nba_d1786763",
-      "source": "RTP Notícias",
-      "region": "Portugal",
-      "publishedAt": "2026-12-19T15:01:14+00:00",
-      "summary": "O internacional português Neemias Queta lesionou-se durante a vitória dos Boston Celtics frente aos Utah Jazz (144-129) e foi retirado de campo no terceiro período do jogo da Liga norte-americana de basquetebol (NBA).",
-      "category": "Esportes"
-    },
-    {
-      "title": "Por que jovens chineses estão obcecados em visitar a Islândia",
-      "url": "https://www.cnnbrasil.com.br/internacional/por-que-jovens-chineses-estao-obcecados-em-visitar-a-islandia/",
-      "source": "CNN Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-19T15:00:21+00:00",
-      "summary": "Mais de 137 mil visitantes asiáticos desembarcaram na ilha nórdica motivados por redes sociais e nova rota aérea direta",
-      "category": "Mundo"
-    },
-    {
-      "title": "Saiba como remover manchas amareladas dos travesseiros e deixá-los mais brancos",
-      "url": "https://www.cnnbrasil.com.br/curiosidades/saiba-como-remover-manchas-amareladas-dos-travesseiros-e-deixa-los-mais-brancos/",
-      "source": "CNN Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-19T15:00:14+00:00",
-      "summary": "Acúmulo de suor oleosidade e produtos nos tecidos pode ser eliminado com técnicas simples de lavagem na máquina ou à mão",
-      "category": "Mundo"
-    },
-    {
-      "title": "Técnico do Nacional quer equipa a \"dar a vida\" na receção ao Moreirense",
-      "url": "https://www.rtp.pt/noticias/futebol-nacional/tecnico-do-nacional-quer-equipa-a-dar-a-vida-na-rececao-ao-moreirense_d1786762",
-      "source": "RTP Notícias",
-      "region": "Portugal",
-      "publishedAt": "2026-12-19T14:59:06+00:00",
-      "summary": "O treinador João Henriques prometeu hoje uma equipa do Nacional “a lutar em cada momento” do jogo frente ao Moreirense, um “adversário difícil de ultrapassar”, na 15.ª jornada da I Liga portuguesa de futebol, no domingo.",
-      "category": "Esportes"
-    },
-    {
-      "title": "Aviso vermelho de agitação marítima no continente prolongado",
-      "url": "https://observador.pt/2026/12/19/aviso-vermelho-de-agitacao-maritima-no-continente-prolongado-ate-as-15-horas-de-domingo/",
-      "source": "Observador",
-      "region": "Portugal",
-      "publishedAt": "2026-12-19T14:58:44+00:00",
-      "summary": "10 dos 18 distritos de Portugal continental estão sob aviso vermelho de agitação marítima até às 15 horas de domingo, indicou o IPMA.",
-      "category": "Mundo"
-    },
-    {
-      "title": "Cubanos estarão “muito melhores” com intervenção dos EUA, diz futuro secretário de Trump",
-      "url": "https://www.cnnbrasil.com.br/internacional/cubanos-estarao-muito-melhores-com-intervencao-dos-eua-diz-futuro-secretario-de-trump/",
-      "source": "CNN Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-19T14:58:36+00:00",
-      "summary": "O próximo porta-voz da Casa Branca, Mike Waltz, deu a afirmação em um episódio de podcast que será lançado em breve",
-      "category": "Mundo"
-    },
-    {
-      "title": "Taís Pina conquista bronze na categoria de -70 kg do Masters de judo de 2026",
-      "url": "https://www.rtp.pt/noticias/judo/tais-pina-conquista-bronze-na-categoria-de-70-kg-do-masters-de-judo-de-2026_d1786761",
-      "source": "RTP Notícias",
-      "region": "Portugal",
-      "publishedAt": "2026-12-19T14:57:38+00:00",
-      "summary": "A judoca portuguesa Taís Pina conquistou hoje a medalha de bronze de -70 kg no Masters de 2026, a primeira de Portugal em Dushambé, ao vencer a espanhola Ai Tsunoda Roustant no combate pelo último lugar do pódio.",
-      "category": "Mundo"
-    },
-    {
-      "title": "Prazo para propostas na privatização da SATA estendido",
-      "url": "https://observador.pt/2026/12/19/prazo-para-propostas-na-privatizacao-da-sata-handling-estendido-ate-29-janeiro/",
-      "source": "Observador",
-      "region": "Portugal",
-      "publishedAt": "2026-12-19T14:52:10+00:00",
-      "summary": "A 9 de novembro, a SATA anunciou que convidou quatro candidatos à privatização da empresa de 'handling' a apresentarem propostas vinculativas. O prazo para tal foi agora estendido para 29 de janeiro.",
-      "category": "Economia"
-    },
-    {
-      "title": "Preocupado com IA, segundo engenheiro do Google deixa cargo em menos de um mês",
-      "url": "https://www.cnnbrasil.com.br/economia/money/inteligencia-artificial/preocupado-com-a-ia-2o-engenheiro-do-google-deixa-cargo-em-menos-de-um-mes/",
-      "source": "CNN Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-19T14:48:10+00:00",
-      "summary": "Na visão do funcionário, a área não está no caminho certo para resolver questões de segurança ou relativas à interpretabilidade da tecnologia",
-      "category": "Ciência & Tech"
-    },
-    {
-      "title": "Material do jornalista detido pela PJ continua apreendido",
-      "url": "https://observador.pt/2026/12/19/jornalista-da-cmtv-detido-pela-pj-diz-que-material-de-reportagem-continua-apreendido-apesar-de-processo-ter-baixado-a-inquerito/",
-      "source": "Observador",
-      "region": "Portugal",
-      "publishedAt": "2026-12-19T14:45:10+00:00",
-      "summary": "João Beirão recordou a detenção em entrevista ao canal Now, explicando que não recebeu “nenhuma justificação” do inspetor da PJ. Luís Neves limita-se a defender direito à informação.",
-      "category": "Mundo"
-    },
-    {
-      "title": "Aviso vermelho de agitação marítima no continente prolongado até às 15h00 de domingo",
-      "url": "https://www.rtp.pt/noticias/pais/aviso-vermelho-de-agitacao-maritima-no-continente-prolongado-ate-as-15h00-de-domingo_n1786759",
-      "source": "RTP Notícias",
-      "region": "Portugal",
-      "publishedAt": "2026-12-19T14:41:20+00:00",
-      "summary": "O aviso vermelho de agitação marítima para toda a costa de Portugal continental foi prolongado até às 15h00 de domingo, informou hoje o IPMA, prevendo ondas até 18 metros de altura, no âmbito da passagem da depressão Diane.",
-      "category": "Mundo"
-    },
-    {
       "title": "MPF processa influenciador e redes sociais por ataques a Ana Elisa",
       "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/mpf-processa-influenciador-e-redes-sociais-por-ataques-ana-elisa",
       "source": "Agência Brasil",
@@ -389,60 +515,6 @@
       "category": "Economia"
     },
     {
-      "title": "CP. Sindicato responsabiliza CP e tutela de impacto da greve",
-      "url": "https://observador.pt/2026/12/19/sindicato-responsabiliza-cp-e-governo-nao-organizaram-servicos-para-greve-para-virarem-a-opiniao-publica-contra-trabalhadores-diz-smaq/",
-      "source": "Observador",
-      "region": "Portugal",
-      "publishedAt": "2026-12-19T14:37:26+00:00",
-      "summary": "O sindicalista acusa a CP de ter tido meios para se organizar mas não o ter feito. E por isso exige ao Conselho de Administração da empresa que se \"explique à opinião pública\".",
-      "category": "Economia"
-    },
-    {
-      "title": "UE condena ataques a navios no Mar Negro atribuídos à Rússia",
-      "url": "https://www.rtp.pt/noticias/guerra-na-ucrania/ue-condena-ataques-a-navios-no-mar-negro-atribuidos-a-russia_n1786745",
-      "source": "RTP Notícias",
-      "region": "Portugal",
-      "publishedAt": "2026-12-19T14:29:50+00:00",
-      "summary": "A União Europeia (UE) condenou hoje \"veementemente\" os ataques com drones atribuídos à Rússia contra navios mercantes no Mar Negro, ocorridos na sexta-feira junto à costa romena.",
-      "category": "Economia"
-    },
-    {
-      "title": "\"Duna: Parte 3\" nos cinemas. Denis Villeneuve encerra a trilogia",
-      "url": "https://www.rtp.pt/noticias/cultura/duna-parte-3-nos-cinemas-denis-villeneuve-encerra-a-trilogia_v1786758",
-      "source": "RTP Notícias",
-      "region": "Portugal",
-      "publishedAt": "2026-12-19T14:29:48+00:00",
-      "summary": "Já chegou às salas de cinema o filme \"Duna: Parte 3\". O realizador Denis Villeneuve encerra a trilogia num filme com Timothée Chalamet e Zendaya.",
-      "category": "Cultura"
-    },
-    {
-      "title": "Diego Ribas relembra negociação com Real Madrid: “Foi decepcionante”",
-      "url": "https://www.cnnbrasil.com.br/esportes/futebol/futebol-internacional/futebol-espanhol/diego-ribas-relembra-negociacao-com-real-madrid-foi-decepcionante/",
-      "source": "CNN Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-19T14:28:59+00:00",
-      "summary": "Ex-meia brasileiro revelou detalhes de uma negociação com o clube espanhol antes de acertar sua transferência para a Juventus, em 2009",
-      "category": "Mundo"
-    },
-    {
-      "title": "Detidos 6 suspeitos de distribuírem carne em mau estado",
-      "url": "https://observador.pt/2026/12/19/detidos-seis-suspeitos-de-distribuirem-carne-em-mau-estado-em-espanha-e-portugal/",
-      "source": "Observador",
-      "region": "Portugal",
-      "publishedAt": "2026-12-19T14:25:33+00:00",
-      "summary": "As empresas ligadas à rede adquiriam e vendiam os produtos \"conscientes\" das condições deficientes. A rede terá falsificado os certificados de desinfeção.",
-      "category": "Economia"
-    },
-    {
-      "title": "Corinthians tenta acordo com Yuri Alberto para evitar dívida de R$ 162 milhões",
-      "url": "https://www.cnnbrasil.com.br/esportes/futebol/corinthians/corinthians-tenta-acordo-com-yuri-alberto-para-evitar-divida-de-r-162-milhoes/",
-      "source": "CNN Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-19T14:16:46+00:00",
-      "summary": "Atacante acionou o Timão na Justiça alegando atrasos salariais; presidente em exercício tenta mitigar danos e evitar transfer ban",
-      "category": "Política"
-    },
-    {
       "title": "Inmet emite alerta laranja para tempestades em quatro estados",
       "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/inmet-emite-alerta-laranja-para-tempestades-em-quatro-estados",
       "source": "Agência Brasil",
@@ -450,78 +522,6 @@
       "publishedAt": "2026-12-19T14:15:00+00:00",
       "summary": "O Instituto Nacional de Meteorologia (Inmet) colocou, neste sábado (19), quatro estados em alerta laranja para tempestades: Paraná e partes de Santa Catarina, São Paulo e Mato Grosso do Sul. O aviso, válido até as 23h59, representa o grau intermediário entre os três níveis emitidos pelo instituto: amarelo, para perigo ",
       "category": "Cultura"
-    },
-    {
-      "title": "14h. MAI recusa comentar detenção de jornalista",
-      "url": "https://observador.pt/programas/noticiario/as-noticias-das-14h-2567/",
-      "source": "Observador",
-      "region": "Portugal",
-      "publishedAt": "2026-12-19T14:12:35+00:00",
-      "summary": "Luís Neves remete para a investigação em curso a detenção de um jornalista da CMTV. Ainda, a costa portuguesa está sob aviso vermelho devido à forte agitação marítima.",
-      "category": "Mundo"
-    },
-    {
-      "title": "Caminhos da Reportagem mostra educação bilíngue na fronteira",
-      "url": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/caminhos-da-reportagem-mostra-educacao-bilingue-na-fronteira",
-      "source": "Agência Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-19T14:06:00+00:00",
-      "summary": "A TV Brasil exibe neste sábado (19) Oiapoque: educação bilíngue na fronteira , episódio inédito do Caminhos da Reportagem que mostra o lugar em que Brasil e Guiana Francesa se encontram e onde português e francês se misturam. A partir desta semana, o programa jornalístico ganha mais um dia de exibição na grade da emiss",
-      "category": "Mundo"
-    },
-    {
-      "title": "Finep lança edital de R$ 50 milhões para cooperativas de reciclagem",
-      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/finep-lanca-edital-de-r-50-milhoes-para-cooperativas-de-reciclagem",
-      "source": "Agência Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-19T13:43:00+00:00",
-      "summary": "O Ministério da Ciência, Tecnologia e Inovação (MCTI) lançou uma seleção pública de Soluções Tecnológicas para Cooperativas de Reciclagem. O edital foi divulgado nesta sexta-feira (18) pela Financiadora de Estudos e Projetos (Finep), instituição vinculada ao MCTI, durante a ExpoCatadores 2026, encontro nacional de cata",
-      "category": "Ciência & Tech"
-    },
-    {
-      "title": "Receita Federal apreende R$ 6 milhões em mochilas falsificadas no Rio",
-      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/receita-federal-apreende-r-6-milhoes-em-mochilas-falsificadas-no-rio",
-      "source": "Agência Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-19T13:30:00+00:00",
-      "summary": "A Receita Federal apreendeu, nesta semana, três contêineres vindos da China, com cerca de 63,4 toneladas de mochilas infantis suspeitas de falsificação. As cargas foram interceptadas nos portos do Rio de Janeiro e de Itaguaí, na Região Metropolitana, e estão avaliadas em aproximadamente R$ 6 milhões. Durante a inspeção",
-      "category": "Mundo"
-    },
-    {
-      "title": "Rio alerta para mudança na circulação do vírus da Influenza A",
-      "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/rio-alerta-para-mudanca-na-circulacao-do-virus-da-influenza-a",
-      "source": "Agência Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-19T12:48:00+00:00",
-      "summary": "A baixa cobertura vacinal contra o vírus Influenza A levou a Secretaria de Estado de Saúde (SES-RJ) a divulgar um alerta sobre a mudança no perfil de circulação do vírus no estado do Rio de Janeiro. Segundo dados da vigilância de Síndrome Respiratória Aguda Grave (SRAG) atualizados em 15 de dezembro de 2026, o subtipo ",
-      "category": "Ciência & Tech"
-    },
-    {
-      "title": "Receita recupera R$ 30 bilhões em negociações tributárias",
-      "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/receita-recupera-r-30-bilhoes-em-negociacoes-tributarias",
-      "source": "Agência Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-19T12:24:00+00:00",
-      "summary": "A Receita Federal avançou na condução de transações tributárias que somam aproximadamente R$ 30 bilhões em créditos fiscais envolvendo o Grupo Americanas, do setor de varejo, e a Raízen, que atua nos segmentos de energia e agronegócio. As negociações representam um marco na recuperação de recursos públicos e na redução",
-      "category": "Mundo"
-    },
-    {
-      "title": "TV Brasil celebra Leny Andrade no programa Cena Musical",
-      "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/tv-brasil-celebra-leny-andrade-no-programa-cena-musical",
-      "source": "Agência Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-19T12:04:00+00:00",
-      "summary": "Para homenagear a saudosa cantora Leny Andrade, ícone da música nacional e do jazz que deixou um legado inesquecível, marcado por sua voz inconfundível e interpretações memoráveis, o programa Cena Musical apresenta o show exclusivo \"Leny Sempre Presente\" neste sábado (19), às 23h, na TV Brasil. O projeto inédito reúne ",
-      "category": "Cultura"
-    },
-    {
-      "title": "Wi-Fi Brasil leva internet a 2.845 municípios e amplia acesso à saúde",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/wi-fi-brasil-leva-internet-2845-municipios-e-amplia-acesso-saude",
-      "source": "Agência Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-19T11:42:00+00:00",
-      "summary": "Pontos de conexão à internet gratuitos foram instalados, desde 2023, em 2.845 municípios dos 26 estados e do Distrito Federal, por meio do programa Wi-Fi Brasil, do Ministério das Comunicações. Ao todo, 23,8 mil estruturas chegaram a localidades com dificuldades de acesso à rede, como comunidades indígenas, quilombolas",
-      "category": "Ciência & Tech"
     }
   ],
   "sources": [
