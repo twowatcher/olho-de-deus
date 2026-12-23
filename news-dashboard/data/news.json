@@ -1,184 +1,427 @@
 {
-  "updatedAt": "2026-12-22T21:55:59.371353+00:00",
+  "updatedAt": "2026-12-23T02:15:20.927924+00:00",
   "items": [
     {
-      "title": "Assista ao BATV",
-      "url": "https://g1.globo.com/ba/bahia/ao-vivo/assista-aos-telejornais-da-tv-bahia.ghtml",
+      "title": "Ufam abre seleção para contratar profissionais de Libras; salário é de R$ 5,2 mil",
+      "url": "https://g1.globo.com/am/amazonas/noticia/2026/12/22/ufam-abre-selecao-para-contratar-profissionais-de-libras-salario-e-de-r-52-mil.ghtml",
       "source": "G1",
       "region": "Brasil",
-      "publishedAt": "2026-12-22T21:52:20+00:00",
-      "summary": "Assista ao BATV",
+      "publishedAt": "2026-12-23T02:06:27+00:00",
+      "summary": "Ufam abre seleção para contratar profissionais de Libras; salário é de R$ 5,2 mil Reprodução A Universidade Federal do Amazonas (Ufam) abriu processo seletivo simplificado para contratar dez profissionais técnicos especializados em tradução e interpretação de Língua Brasileira de Sinais (Libras). As inscrições serão fe",
+      "category": "Esportes"
+    },
+    {
+      "title": "Empresário morto após ser atropelado por UTV em praia de Roraima é sepultado no Amazonas",
+      "url": "https://g1.globo.com/am/amazonas/noticia/2026/12/22/empresario-morto-apos-ser-atropelado-por-utv-em-praia-de-roraima-e-sepultado-no-amazonas.ghtml",
+      "source": "G1",
+      "region": "Brasil",
+      "publishedAt": "2026-12-23T02:04:06+00:00",
+      "summary": "Alexandre Portela tinha 34 anos e deixa esposa e dois filhos Reprodução/Instagram O empresário Alexandre Portela Soares Filho, de 34 anos, foi sepultado no Amazonas, nesta terça-feira (22). Ele morreu na madrugada de segunda-feira (21) após ser atropelado por um veículo UTV na praia do Gnomo, em Boa Vista. Natural de R",
       "category": "Mundo"
     },
     {
-      "title": "EPTV 2 Piracicaba ao vivo",
-      "url": "https://g1.globo.com/sp/piracicaba-regiao/ao-vivo/eptv-2-piracicaba-ao-vivo.ghtml",
+      "title": "Onda de calor faz consumo de energia elétrica disparar no Brasil; demanda atinge recorde histórico em dezembro",
+      "url": "https://g1.globo.com/jornal-nacional/noticia/2026/12/22/onda-de-calor-faz-consumo-de-energia-eletrica-disparar-no-brasil-demanda-atinge-recorde-historico-em-dezembro.ghtml",
       "source": "G1",
       "region": "Brasil",
-      "publishedAt": "2026-12-22T21:52:06+00:00",
-      "summary": "EPTV 2 Piracicaba ao vivo Assista diariamente ao telejornal da EPTV pela internet.",
-      "category": "Ciência & Tech"
-    },
-    {
-      "title": "EPTV 2 Campinas ao vivo",
-      "url": "https://g1.globo.com/sp/campinas-regiao/ao-vivo/veja-o-eptv-2-campinas-ao-vivo.ghtml",
-      "source": "G1",
-      "region": "Brasil",
-      "publishedAt": "2026-12-22T21:51:42+00:00",
-      "summary": "EPTV 2 Campinas ao vivo Assista diariamente ao telejornal da EPTV pela internet.",
-      "category": "Ciência & Tech"
-    },
-    {
-      "title": "Seis mortos em Zaporizhia e Kiev alvo de ataque com mísseis balísticos",
-      "url": "https://www.rtp.pt/noticias/guerra-na-ucrania/seis-mortos-em-zaporizhia-e-kiev-alvo-de-ataque-com-misseis-balisticos_n1787363",
-      "source": "RTP Notícias",
-      "region": "Portugal",
-      "publishedAt": "2026-12-22T21:51:42+00:00",
-      "summary": "A menos de 48 horas da trégua negociada entre Kiev e Moscovo, uma chuva de mísseis balísticos precipitou-se sobre a capital ucraniana. E em Zaporizhia há já a registar seis vítimas mortais nos ataques lançados esta noite pelas forças russas.",
+      "publishedAt": "2026-12-23T01:56:30+00:00",
+      "summary": "Onda de calor faz consumo de energia elétrica disparar no Brasil; demanda atinge recorde histórico em dezembro Jornal Nacional/ Reprodução A onda de calor fez o consumo de energia elétrica disparar no Brasil. A demanda atingiu o recorde histórico em dezembro, segundo o Operador Nacional do Sistema. O dono dessa roupa d",
       "category": "Clima"
     },
     {
-      "title": "Suspeito de morder e arrancar parte de dedo do companheiro da ex é preso no PI",
-      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/22/suspeito-morder-dedo-preso.ghtml",
-      "source": "G1",
+      "title": "Clint Eastwood, lendário ator e diretor, morre aos 96 anos",
+      "url": "https://www.cnnbrasil.com.br/pop/cinema/clint-eastwood-astro-de-hollywood-e-diretor-de-cinema-morre-aos-96-anos/",
+      "source": "CNN Brasil",
       "region": "Brasil",
-      "publishedAt": "2026-12-22T21:51:21+00:00",
-      "summary": "Suspeito de morder e arrancar parte de dedo do companheiro da ex é preso no PI Reprodução/ PCPI O homem identificado como Elias de Jesus Nonato foi preso na tarde desta terça-feira (22), suspeito de morder e arrancar parte do polegar do atual companheiro da ex-esposa, em Simões, no Sul do Piauí. Segundo a Polícia Civil",
+      "publishedAt": "2026-12-23T01:55:41+00:00",
+      "summary": "Astro ficou conhecido por filmes como “Gran Torino”, “Menina de Ouro” e “Os Imperdoáveis”; carreira no cinema atravessou mais de sete décadas",
       "category": "Cultura"
     },
     {
-      "title": "Falha de energia afeta operação na Linha 8-Diamante nesta terça-feira; passageiros relatam espera de 45 minutos",
-      "url": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/22/falha-de-energia-afeta-operacao-na-linha-8-diamante-nesta-terca-feira-passageiros-relatam-espera-de-45-minutos.ghtml",
+      "title": "VÍDEOS: NE2 de terça-feira, 22 de dezembro de 2026",
+      "url": "https://g1.globo.com/pe/pernambuco/videos-ne2/playlist/videos-ne2-de-terca-feira-22-de-dezembro-de-2026.ghtml",
       "source": "G1",
       "region": "Brasil",
-      "publishedAt": "2026-12-22T21:49:30+00:00",
-      "summary": "Falha de energia afeta Linha 8-Diamante; passageiros relatam espera de 45 minutos Uma falha no sistema de energia provocou problemas na circulação dos trens da Linha 8-Diamante, operada pela ViaMobilidade, no fim da tarde desta terça-feira (22). Passageiros relataram espera de até 45 minutos sem a chegada de trens na e",
+      "publishedAt": "2026-12-23T01:54:30+00:00",
+      "summary": "Assista aos vídeos do telejornal com as notícias de Pernambuco.",
       "category": "Mundo"
     },
     {
-      "title": "IPVA 2027 no Acre: veja calendário de pagamento e descontos de 10%",
-      "url": "https://g1.globo.com/ac/acre/noticia/2026/12/22/ipva-2027-no-acre-veja-calendario-de-pagamento-e-descontos-de-10percent.ghtml",
+      "title": "Incêndio atinge casas na Terra Firme, em Belém",
+      "url": "https://g1.globo.com/pa/para/noticia/2026/12/22/incendio-atinge-casas-na-terra-firme-em-belem.ghtml",
       "source": "G1",
       "region": "Brasil",
-      "publishedAt": "2026-12-22T21:49:29+00:00",
-      "summary": "Confira o calendário do IPVA 2027 Clemerson Ribeiro/Secom A Secretaria de Estado da Fazenda do Acre (Sefaz) divulgou o calendário para o pagamento do Imposto sobre a Propriedade de Veículos Automotores (IPVA) referente ao exercício de 2027. Os donos de veículos poderão pagar o imposto à vista, com desconto de 10%. Nest",
+      "publishedAt": "2026-12-23T01:53:34+00:00",
+      "summary": "Incêndio atinge casas na Terra Firme, em Belém. Reprodução/Redes sociais Um incêndio de grandes proporções atinge casas na noite desta terça-feira (22), na rua da Olaria, no bairro da Terra Firme, em Belém. ✅ Clique e siga o canal do g1 PA no WhatsApp Até a publicação desta reportagem, não há informações sobre pessoas ",
+      "category": "Clima"
+    },
+    {
+      "title": "Astro do cinema, Clint Eastwood morre aos 96 anos",
+      "url": "https://g1.globo.com/pop-arte/noticia/2026/12/22/morre-clint-eastwood.ghtml",
+      "source": "G1",
+      "region": "Brasil",
+      "publishedAt": "2026-12-23T01:47:49+00:00",
+      "summary": "Morre Clint Eastwood aos 96 anos O ator e cineasta vencedor do Oscar Clint Eastwood morreu, aos 96 anos, segundo o jornal, ato New York Times. Eastwood morreu na terça-feira (22) em sua casa em Carmel, Califórnia, segundo a porta-voz da família Susie Arons. Eastwood fez história no cinema. Dirigiu cerca de 40 filmes e ",
+      "category": "Cultura"
+    },
+    {
+      "title": "No Pará, lagoa que serve de berçário para espécies da fauna amazônica está completamente seca pela primeira vez",
+      "url": "https://g1.globo.com/jornal-nacional/noticia/2026/12/22/no-para-lagoa-que-serve-de-bercario-para-especies-da-fauna-amazonica-esta-completamente-seca-pela-primeira-vez.ghtml",
+      "source": "G1",
+      "region": "Brasil",
+      "publishedAt": "2026-12-23T01:41:06+00:00",
+      "summary": "PA: lagoa que serve de berçário para espécies da fauna amazônica está completamente seca No nordeste do Pará, o cenário é o oposto. Pela primeira vez, uma lagoa que serve de berçário para espécies da fauna amazônica está completamente seca. Onde antes tinha água, agora o que se vê é terra rachada e filhotes de animais ",
       "category": "Mundo"
     },
     {
-      "title": "Motociclista morre após colidir com caminhão no litoral de SP; VÍDEO",
-      "url": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/22/motociclista-morre-apos-colidir-com-caminhao-no-litoral-de-sp-video.ghtml",
+      "title": "História do nascimento de Jesus ganha versão especial com marionetes de madeira",
+      "url": "https://g1.globo.com/jornal-nacional/noticia/2026/12/22/historia-do-nascimento-de-jesus-ganha-versao-especial-com-marionetes-de-madeira.ghtml",
       "source": "G1",
       "region": "Brasil",
-      "publishedAt": "2026-12-22T21:47:10+00:00",
-      "summary": "Motociclista morre após colidir com caminhão no litoral de SP Um motociclista de 22 anos morreu após colidir com um caminhão em Guarujá, no litoral de São Paulo. Uma mulher, de 23 anos, que estava na garupa da moto, também ficou ferida. Ela foi socorrida e encaminhada ao Hospital Santo Amaro (HSA). O acidente ocorreu n",
+      "publishedAt": "2026-12-23T01:31:49+00:00",
+      "summary": "Nascimento de Jesus ganha uma versão especial em vilarejo de Minas Gerais Em Minas Gerais, a história do nascimento de Jesus ganhou uma versão toda especial, com marionetes de madeira. O espetáculo é em um distrito de Nova Lima, na Grande BH, que fica entre vales e montanhas. Começa antes de anoitecer. É em frente ao a",
+      "category": "Mundo"
+    },
+    {
+      "title": "Acidente entre duas motocicletas deixa um morto e dois feridos na BR-163, em Santarém",
+      "url": "https://g1.globo.com/pa/santarem-regiao/noticia/2026/12/22/acidente-entre-duas-motocicletas-deixa-um-morto-e-dois-feridos-na-br-163-em-santarem.ghtml",
+      "source": "G1",
+      "region": "Brasil",
+      "publishedAt": "2026-12-23T01:29:04+00:00",
+      "summary": "Acidente entre duas motocicletas deixa um morto e dois feridos na BR-163, em Santarém Blog do Tabocal Notícias Uma pessoa morreu e outras duas ficaram feridas em um acidente envolvendo duas motocicletas na noite desta terça-feira (22), no km 22 da BR-163, na comunidade Tabocal, em Santarém, no oeste do Pará. ✅ Clique a",
+      "category": "Mundo"
+    },
+    {
+      "title": "Menino de 6 anos atropelado na porta de casa em Capanema recebe alta, no PA",
+      "url": "https://g1.globo.com/pa/para/noticia/2026/12/22/menino-de-6-anos-atropelado-na-porta-de-casa-em-capanema-recebe-alta-no-pa.ghtml",
+      "source": "G1",
+      "region": "Brasil",
+      "publishedAt": "2026-12-23T01:28:56+00:00",
+      "summary": "Criança atropelada em Capanema recebe alta de hospital Um menino de 6 anos, atropelado na porta de casa, na frente do pai, em Capanema, no nordeste do Pará, recebeu alta na tarde desta terça-feira (22). Ele passou por vários exames na noite de segunda (21), que não apontaram nenhuma fratura. O restante da recuperação s",
       "category": "Saúde"
     },
     {
-      "title": "Como os bancos estão a responder à ameaça de ciberataques",
-      "url": "https://observador.pt/especiais/planos-de-acao-sem-demora-para-fintar-os-avancos-da-ia-como-os-bancos-estao-a-responder-a-ameaca-crescente-de-ciberataques/",
+      "title": "Mais de 5 toneladas de resíduos de óleo são recolhidas em praias da Paraíba",
+      "url": "https://g1.globo.com/jornal-nacional/noticia/2026/12/22/mais-de-5-toneladas-de-residuos-de-oleo-sao-recolhidas-em-praias-da-paraiba.ghtml",
+      "source": "G1",
+      "region": "Brasil",
+      "publishedAt": "2026-12-23T01:24:51+00:00",
+      "summary": "Manchas de óleo atingem mais três praias no litoral da Paraíba Manchas de óleo atingiram mais três praias no litoral da Paraíba. Um dos litorais mais procurados pelos turistas no Brasil atingido por óleo. Imagens de satélite mostram a presença dos resíduos no mar. As primeiras manchas apareceram na semana, em Pitimbu, ",
+      "category": "Mundo"
+    },
+    {
+      "title": "01h Mais de metade das crianças acolhidas tinha até seis anos",
+      "url": "https://www.rtp.pt/noticias/noticiario-antena1/01h-mais-de-metade-das-criancas-acolhidas-tinha-ate-seis-anos_a1_1787381",
+      "source": "RTP Notícias",
+      "region": "Portugal",
+      "publishedAt": "2026-12-23T01:18:03+00:00",
+      "summary": "",
+      "category": "Mundo"
+    },
+    {
+      "title": "1h. Sporting venceu Estoril Praia por 3-1",
+      "url": "https://observador.pt/programas/noticiario/as-noticias-da-1h-2482/",
       "source": "Observador",
       "region": "Portugal",
-      "publishedAt": "2026-12-22T21:46:38+00:00",
-      "summary": "O BCE tem vindo a lançar alertas sobre a necessidade de os bancos robustecerem as defesas, até pelo surgimento de modelos de IA mais avançados",
-      "category": "Ciência & Tech"
-    },
-    {
-      "title": "Adolescente é apreendido com submetralhadora feita com impressora 3D em Fortaleza",
-      "url": "https://g1.globo.com/ce/ceara/noticia/2026/12/22/adolescente-e-apreendido-com-submetralhadora-feita-com-impressora-3d-em-fortaleza.ghtml",
-      "source": "G1",
-      "region": "Brasil",
-      "publishedAt": "2026-12-22T21:46:13+00:00",
-      "summary": "Adolescente é apreendido com submetralhadora feita com impressora 3D em Fortaleza. Um adolescente de 17 anos foi apreendido com uma submetralhadora calibre 9 mm em Fortaleza, nesta segunda-feira (21). A Polícia Militar do Ceará disse que a arma foi fabricada com uma impressora 3D. O adolescente foi capturado no bairro ",
-      "category": "Mundo"
-    },
-    {
-      "title": "Assista ao BATV da TV Subaé",
-      "url": "https://g1.globo.com/ba/feira-de-santana-regiao/ao-vivo/assista-aos-telejornais-da-tv-subae.ghtml",
-      "source": "G1",
-      "region": "Brasil",
-      "publishedAt": "2026-12-22T21:44:39+00:00",
-      "summary": "Assista ao BATV da TV Subaé",
-      "category": "Mundo"
-    },
-    {
-      "title": "Jovem desaparecido há 14 dias é encontrado morto em área de mata e amigo é preso em MT",
-      "url": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/22/jovem-desaparecido-ha-14-dias-e-encontrado-morto-em-area-de-mata-e-amigo-e-preso-em-mt.ghtml",
-      "source": "G1",
-      "region": "Brasil",
-      "publishedAt": "2026-12-22T21:43:51+00:00",
-      "summary": "Gabriel Domingos Rodrigues Ferreira, de 21 anos Reprodução O corpo de Gabriel Domingos Rodrigues Ferreira, de 21 anos, que estava desaparecido desde o dia 8 de dezembro, foi encontrado nesta terça-feira (22), em uma área de mata na saída de Aragarças (GO), município que faz divisa com Barra do Garças, a 516 km de Cuiab",
-      "category": "Mundo"
-    },
-    {
-      "title": "CPCOM celebra 10 anos com avanços no atendimento à saúde da mulher em Boa Vista",
-      "url": "https://g1.globo.com/rr/roraima/especial-publicitario/prefeitura-de-boa-vista/boa-vista-a-capital-modelo-da-amazonia/noticia/2026/12/22/cpcom-celebra-10-anos-com-avancos-no-atendimento-a-saude-da-mulher-em-boa-vista.ghtml",
-      "source": "G1",
-      "region": "Brasil",
-      "publishedAt": "2026-12-22T21:43:15+00:00",
-      "summary": "Unidade é referência na investigação e detecção precoce de alterações ginecológicas e mamárias. PMBV Há 10 anos, o Centro de Tratamento e Prevenção do Câncer de Colo e Mama – Silvana Helena Souza Gomes (CPCOM) integra a rede municipal de saúde, oferecendo atendimento especializado às mulheres. Ao longo desse período, a",
-      "category": "Saúde"
-    },
-    {
-      "title": "Siga o EPTV 2 Ribeirão e Franca",
-      "url": "https://g1.globo.com/sp/ribeirao-preto-franca/ao-vivo/eptv-2-ribeirao-e-franca-ao-vivo.ghtml",
-      "source": "G1",
-      "region": "Brasil",
-      "publishedAt": "2026-12-22T21:42:32+00:00",
-      "summary": "Siga o EPTV 2 Ribeirão e Franca Acompanhe as notícias desta terça-feira (22).",
-      "category": "Mundo"
-    },
-    {
-      "title": "CNH do Brasil reduz em R$ 8,2 bi gastos de motoristas no primeiro ano de novas regras",
-      "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/cnh-do-brasil-reduz-em-r-82-bi-gastos-de-motoristas-no-primeiro-ano-de-novas-regras/",
-      "source": "CNN Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-22T21:39:05+00:00",
-      "summary": "Balanço da Senatran aponta recuo de R$ 3.103 para R$ 1.202 no preço médio da habilitação nas categorias A e B",
-      "category": "Economia"
-    },
-    {
-      "title": "Sindicato dos Médicos acusa IPO Porto de falhas salariais",
-      "url": "https://observador.pt/2026/12/22/sindicato-dos-medicos-do-norte-acusa-ipo-porto-de-falhar-pagamentos-a-profissionais/",
-      "source": "Observador",
-      "region": "Portugal",
-      "publishedAt": "2026-12-22T21:31:10+00:00",
-      "summary": "IPO esclarece que \"todos os profissionais da instituição receberam o vencimento de dezembro\"",
-      "category": "Saúde"
-    },
-    {
-      "title": "Vini Jr. quebra silêncio e admite: “Meu maior sonho é voltar para o Flamengo”",
-      "url": "https://www.cnnbrasil.com.br/esportes/futebol/flamengo/vini-jr-quebra-silencio-e-admite-meu-maior-sonho-e-voltar-para-o-flamengo/",
-      "source": "CNN Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-22T21:27:57+00:00",
-      "summary": "Astro do Real Madrid, Vini Jr. falou sobre a forte identificação com o Rubro-Negro e planos futuros na carreira",
-      "category": "Mundo"
-    },
-    {
-      "title": "Principal rival de Zelensky pode regressar a Kiev",
-      "url": "https://observador.pt/programas/a-guerra-traduzida/principal-rival-de-zelensky-pode-regressar-a-kiev/",
-      "source": "Observador",
-      "region": "Portugal",
-      "publishedAt": "2026-12-22T21:20:47+00:00",
-      "summary": "O antigo general ucraniano Valery Zaluzhnyi há muito visto como o principal rival político de Zelensky numas eventuais futuras eleições na Ucrânia, estará a posicionar-se politicamente.",
+      "publishedAt": "2026-12-23T01:17:33+00:00",
+      "summary": "Depois de fechar a 15º jornada do campeonato, os leões mantêm-se em terceiro lugar. Ainda, Presidente da República continua sem revelar o que vai fazer em relação ao Orçamento do Estado.",
       "category": "Política"
     },
     {
-      "title": "Kremlin: cessar-fogo de Natal e Ano Novo \"está confirmado\"",
-      "url": "https://observador.pt/programas/a-guerra-traduzida/kremlin-cessar-fogo-de-natal-e-ano-novo-esta-confirmado/",
+      "title": "Chuva provoca estragos em mais de 80% das cidades do Mato Grosso do Sul; duas pessoas estão desaparecidas",
+      "url": "https://g1.globo.com/jornal-nacional/noticia/2026/12/22/chuva-provoca-estragos-em-mais-de-80percent-das-cidades-do-mato-grosso-do-sul-duas-pessoas-estao-desaparecidas.ghtml",
+      "source": "G1",
+      "region": "Brasil",
+      "publishedAt": "2026-12-23T01:16:29+00:00",
+      "summary": "Sobe para dois o número de desaparecidos nas enchentes em Mato Grosso do Sul Subiu para dois o número de desaparecidos nas enchentes em Mato Grosso do Sul. Aumentaram também os bloqueios nas estradas. Mais da metade dos municípios decretou situação de emergência ou calamidade pública. Depois que a água passa, fica a de",
+      "category": "Clima"
+    },
+    {
+      "title": "Trump: \"Não há plano imediato para o Irão\"",
+      "url": "https://observador.pt/2026/12/23/trump-recebe-eisenkot-em-mar-a-lago-irao-deve-comportar-se-gola-podera-voltar-a-siria-e-israel-ja-nao-precisa-de-ajuda-dos-eua/",
       "source": "Observador",
       "region": "Portugal",
-      "publishedAt": "2026-12-22T21:20:46+00:00",
-      "summary": "Questionado sobre o impacto dos recentes ataques ucranianos à ponte da Crimeia, Dmitry Peskov garante que a trégua «está confirmada» e que não há alterações à posição de Moscovo.",
+      "publishedAt": "2026-12-23T00:48:36+00:00",
+      "summary": "Antes do início da reunião, Trump tinha descrito Eisenkot como um \"homem simpático\"",
       "category": "Mundo"
     },
     {
-      "title": "Moagem de cana no Norte e Nordeste alcança 46% do previsto na safra 2026/27",
-      "url": "https://www.cnnbrasil.com.br/agro/moagem-de-cana-no-norte-e-nordeste-alcanca-46-do-previsto-na-safra-2026-27/",
+      "title": "Ventura diz que \"agora é o tempo\" de António Seguro",
+      "url": "https://observador.pt/2026/12/23/ventura-diz-que-agora-e-o-tempo-de-seguro-e-nao-quer-condiciona-lo/",
+      "source": "Observador",
+      "region": "Portugal",
+      "publishedAt": "2026-12-23T00:40:38+00:00",
+      "summary": "\"Qualquer coisa que diga agora podia ser visto como um condicionamento ao Presidente da República\", diz Ventura",
+      "category": "Política"
+    },
+    {
+      "title": "Angola aprova aumento de 10% nos salários públicos em 2027",
+      "url": "https://observador.pt/2026/12/23/governo-angolano-aprova-aumento-salarial-de-10-para-funcao-publica-a-partir-de-2027/",
+      "source": "Observador",
+      "region": "Portugal",
+      "publishedAt": "2026-12-23T00:40:10+00:00",
+      "summary": "A medida visa aumentar os rendimentos dos funcionários públicos, estimular o consumo, o investimento e a criação de emprego",
+      "category": "Economia"
+    },
+    {
+      "title": "Descoberto túmulo do filho e mulher do lendário Ramsés II",
+      "url": "https://observador.pt/2026/12/23/importancia-excecional-arqueologos-descobrem-tumulo-do-filho-do-lendario-ramses-ii-no-egito/",
+      "source": "Observador",
+      "region": "Portugal",
+      "publishedAt": "2026-12-23T00:39:37+00:00",
+      "summary": "A descoberta ocorreu em Saqqara, um dos sítios arqueológicos mais importantes do Egito, situado na província de Gizé, a cerca de 30 quilómetros a sul da capital",
+      "category": "Mundo"
+    },
+    {
+      "title": "Análise: Crise no STF testa autoridade de Edson Fachin",
+      "url": "https://www.cnnbrasil.com.br/politica/analise-crise-no-stf-testa-autoridade-de-edson-fachin/",
       "source": "CNN Brasil",
       "region": "Brasil",
-      "publishedAt": "2026-12-22T21:19:32+00:00",
-      "summary": "Processamento soma 27,38 milhões de toneladas até 15 de novembro, com queda de 2,8% na comparação anual; setor mantém direcionamento majoritário da matéria-prima para a produção de etanol",
+      "publishedAt": "2026-12-23T00:37:39+00:00",
+      "summary": "Crise interna no Supremo persiste mesmo durante o recesso do Judiciário, e Fachin busca consenso sem sucesso entre os ministros; análise de Jussara Soares para o Hora H",
+      "category": "Política"
+    },
+    {
+      "title": "Sismo de magnitude 2,7 na escala de Richter em Sesimbra",
+      "url": "https://observador.pt/2026/12/23/sismo-de-magnitude-27-na-escala-de-richter-registado-em-sesimbra/",
+      "source": "Observador",
+      "region": "Portugal",
+      "publishedAt": "2026-12-23T00:33:29+00:00",
+      "summary": "\"Até à elaboração deste comunicado não foi recebida nenhuma informação confirmando que este sismo tenha sido sentido\"",
+      "category": "Mundo"
+    },
+    {
+      "title": "Sobe para 88 o número de mortos no Equador devido às chuvas",
+      "url": "https://observador.pt/2026/12/23/sobe-para-88-o-numero-de-mortos-no-equador-devido-as-chuvas-do-el-nino/",
+      "source": "Observador",
+      "region": "Portugal",
+      "publishedAt": "2026-12-23T00:33:20+00:00",
+      "summary": "Nas primeiras horas desta terça-feira, San Vicente voltou a enfrentar chuvas fortes, que provocaram mais danos nas vias",
+      "category": "Clima"
+    },
+    {
+      "title": "Eurropa aumenta importação de especiarias em 51% numa década",
+      "url": "https://observador.pt/2026/12/23/ue-importa-mais-de-407-mil-toneladas-de-especiarias-em-2025-mais-51-do-que-em-2015/",
+      "source": "Observador",
+      "region": "Portugal",
+      "publishedAt": "2026-12-23T00:33:06+00:00",
+      "summary": "China foi o principal país de origem das especiarias importadas pela UE, representando 43% do total",
+      "category": "Mundo"
+    },
+    {
+      "title": "Passes mantêm preço no Porto mas títulos ocasionais sobem",
+      "url": "https://observador.pt/2026/12/23/passes-mantem-preco-na-area-metropolitana-do-porto-mas-os-titulos-ocasionais-sobem/",
+      "source": "Observador",
+      "region": "Portugal",
+      "publishedAt": "2026-12-23T00:32:55+00:00",
+      "summary": "O aumento dos títulos ocasionais segue a Taxa de Atualização Tarifária definida pela Autoridade da Mobilidade e Transportes, que foi fixada em 2,66% para 2027",
+      "category": "Economia"
+    },
+    {
+      "title": "Fronteiras da UE preparadas para aumento de viagens no Natal",
+      "url": "https://observador.pt/2026/12/23/quase-todas-as-fronteiras-da-ue-preparadas-para-aumento-de-viajantes-no-natal-diz-bruxelas/",
+      "source": "Observador",
+      "region": "Portugal",
+      "publishedAt": "2026-12-23T00:32:47+00:00",
+      "summary": "\"Como acontece com qualquer sistema desta dimensão, podem surgir problemas, mas temos conseguido resolver a maioria\"",
+      "category": "Mundo"
+    },
+    {
+      "title": "Lazio reconquista Supertaça de Itália sete anos depois",
+      "url": "https://observador.pt/2026/12/23/lazio-reconquista-supertaca-de-italia-sete-anos-depois-ao-vencer-inter-milao/",
+      "source": "Observador",
+      "region": "Portugal",
+      "publishedAt": "2026-12-23T00:32:38+00:00",
+      "summary": "Os romanos já não ganhavam ao Inter desde agosto de 2022",
+      "category": "Mundo"
+    },
+    {
+      "title": "00h Concorrência multa hospitais privados por combinarem preços",
+      "url": "https://www.rtp.pt/noticias/noticiario-antena1/00h-concorrencia-multa-hospitais-privados-por-combinarem-precos_a1_1787379",
+      "source": "RTP Notícias",
+      "region": "Portugal",
+      "publishedAt": "2026-12-23T00:28:02+00:00",
+      "summary": "",
+      "category": "Economia"
+    },
+    {
+      "title": "Sporting x Estoril. “3 golos bem anulados ao Sporting”",
+      "url": "https://observador.pt/programas/sem-falta/sporting-x-estoril-3-golos-bem-anulados-ao-sporting/",
+      "source": "Observador",
+      "region": "Portugal",
+      "publishedAt": "2026-12-23T00:25:47+00:00",
+      "summary": "Pedro Henriques aponta dois penáltis por assinalar, um a favor do Estoril, outro a favor do Sporting. Apesar de alguns erros, nota 5 para a equipa de arbitragem, sobretudo para a VAR Claudia Ribeiro.",
+      "category": "Esportes"
+    },
+    {
+      "title": "Trump está avaliando Eisenkot para continuar desgaste contra Irã, diz professor sobre reunião entre líderes",
+      "url": "https://www.cnnbrasil.com.br/internacional/trump-esta-avaliando-eisenkot-para-continuar-desgaste-contra-ira-diz-professor-sobre-reuniao-entre-lideres/",
+      "source": "CNN Brasil",
+      "region": "Brasil",
+      "publishedAt": "2026-12-23T00:07:16+00:00",
+      "summary": "Novo premier israelense chega à Flórida para encontro com Trump; em entrevista ao Hora H, especialista Alexandre Coelho destaca perfil mais diplomático de Eisenkot em relação a Netanyahu",
+      "category": "Mundo"
+    },
+    {
+      "title": "Acordo sobre embaixadores abre caminho para retomada de negociações com EUA, diz Itamaraty",
+      "url": "https://www.cnnbrasil.com.br/internacional/acordo-sobre-embaixadores-abre-caminho-para-retomada-de-negociacoes-com-eua-diz-itamaraty/",
+      "source": "CNN Brasil",
+      "region": "Brasil",
+      "publishedAt": "2026-12-22T23:59:24+00:00",
+      "summary": "Ministério das Relações Exteriores diz que chegada Daniel Perez ao Brasil marcará início das tratativas para regularizar a situação de vistos de outras autoridades brasileiras; nota também cita comércio e cooperação para o combate ao crime organizado",
+      "category": "Mundo"
+    },
+    {
+      "title": "Ele comprou móveis em marketplace online na expectativa de decorar a casa, mas recebeu peças em miniaturas e fez filha cair na gargalhada",
+      "url": "https://www.cnnbrasil.com.br/curiosidades/ele-comprou-moveis-em-marketplace-online-na-expectativa-de-decorar-a-casa-mas-recebeu-pecas-em-miniaturas-e-fez-filha-cair-na-gargalhada/",
+      "source": "CNN Brasil",
+      "region": "Brasil",
+      "publishedAt": "2026-12-22T23:57:34+00:00",
+      "summary": "Consumidor acreditou ter comprado itens de tamanho normal mas esqueceu de verificar as dimensões dos objetos antes de pagar",
+      "category": "Mundo"
+    },
+    {
+      "title": "Com 53 mortes em cinco anos, Anac reforça medidas de segurança para voos de helicóptero",
+      "url": "https://www.cnnbrasil.com.br/nacional/brasil/com-53-mortes-em-cinco-anos-anac-reforca-medidas-de-seguranca-para-voos-de-helicoptero/",
+      "source": "CNN Brasil",
+      "region": "Brasil",
+      "publishedAt": "2026-12-22T23:54:06+00:00",
+      "summary": "Alerta reúne cinco riscos recorrentes identificados em 116 ocorrências entre julho de 2021 e junho de 2026 e apresenta recomendações para prevenir acidentes; categoria mais frequente foi a perda de controle em voo",
+      "category": "Mundo"
+    },
+    {
+      "title": "Zanin antecipa voto, e STF tem 2 a 1 para limitar decisões individuais",
+      "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/zanin-antecipa-voto-e-stf-tem-2-1-para-limitar-decisoes-individuais",
+      "source": "Agência Brasil",
+      "region": "Brasil",
+      "publishedAt": "2026-12-22T23:39:00+00:00",
+      "summary": "O ministro Cristiano Zanin antecipou voto nesta terça-feira (22) e acompanhou o entendimento de Gilmar Mendes a favor de limitar decisões monocráticas (decisões individuais de ministros) no Supremo Tribunal Federal (STF). Com a manifestação, o placar passou a ser de 2 a 1 pela proposta que busca impedir que um ministro",
+      "category": "Política"
+    },
+    {
+      "title": "Shell e Eneva fecham acordos para explorar petróleo e gás na Venezuela",
+      "url": "https://www.cnnbrasil.com.br/infra/shell-e-eneva-fecham-acordos-para-explorar-petroleo-e-gas-na-venezuela/",
+      "source": "CNN Brasil",
+      "region": "Brasil",
+      "publishedAt": "2026-12-22T23:33:47+00:00",
+      "summary": "Britânica recebeu licença de exploração e produção de gás natural em alto-mar; brasileira firmou contrato de participação produtiva com a estatal PDVSA",
+      "category": "Mundo"
+    },
+    {
+      "title": "Anac amplia presença de fiscais em 19 aeroportos do país",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/anac-amplia-presenca-de-fiscais-em-19-aeroportos-do-pais",
+      "source": "Agência Brasil",
+      "region": "Brasil",
+      "publishedAt": "2026-12-22T23:12:00+00:00",
+      "summary": "Com os aeroportos brasileiros mais movimentados no final de ano, a Agência Nacional de Aviação Civil (Anac) vai ampliar a presença de fiscais em 19 terminais aéreos até o dia 6 de janeiro. O objetivo da operação batizada de Fim de Ano é verificar o cumprimento das normas que garantem os direitos dos passageiros, as con",
+      "category": "Mundo"
+    },
+    {
+      "title": "Prefeitura do Rio prevê calor de 40ºC por ao menos três dias seguidos",
+      "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/prefeitura-do-rio-preve-calor-de-40oc-por-ao-menos-tres-dias-seguidos",
+      "source": "Agência Brasil",
+      "region": "Brasil",
+      "publishedAt": "2026-12-22T23:11:00+00:00",
+      "summary": "Os termômetros podem superar os 40 graus Celsius (ºC) na cidade do Rio de Janeiro nos próximos três dias. A capital fluminense entrou nesta terça-feira (22) no nível de Calor 4, acionado pela prefeitura quando há previsão de permanência ou aumento de temperatura já muito alta, entre 40ºC e 44ºC, por ao menos três dias ",
+      "category": "Clima"
+    },
+    {
+      "title": "Brasil aceita novo embaixador dos EUA, e governo Trump devolve visto de embaixadora brasileira",
+      "url": "https://www.cnnbrasil.com.br/internacional/rubio-anuncia-acordo-com-governo-brasileiro-sobre-agrement-para-embaixador-americano/",
+      "source": "CNN Brasil",
+      "region": "Brasil",
+      "publishedAt": "2026-12-22T23:05:18+00:00",
+      "summary": "Departamento de Estado fala em \"aprofundar os laços comerciais e cooperar no combate a criminosos transnacionais\"; Itamaraty diz que acordo abre caminho para retomada de negociações sobre comércio e combate ao crime",
+      "category": "Política"
+    },
+    {
+      "title": "Granja Faria posterga pagamento de distribuição de lucros de 2026 para 2027",
+      "url": "https://www.cnnbrasil.com.br/agro/granja-faria-posterga-pagamento-de-distribuicao-de-lucros-de-2026-para-2027/",
+      "source": "CNN Brasil",
+      "region": "Brasil",
+      "publishedAt": "2026-12-22T23:00:02+00:00",
+      "summary": "Empresa transfere para 2027 os valores inicialmente programados para pagamento neste ano e esclarece que a distribuição de lucros não foi cancelada",
+      "category": "Economia"
+    },
+    {
+      "title": "Trump e Eisenkot iniciam negociações e abrem novo capítulo nas relações entre EUA e Israel",
+      "url": "https://www.cnnbrasil.com.br/internacional/trump-e-eisenkot-iniciam-negociacoes-e-abrem-novo-capitulo-nas-relacoes-entre-eua-e-israel/",
+      "source": "CNN Brasil",
+      "region": "Brasil",
+      "publishedAt": "2026-12-22T23:00:00+00:00",
+      "summary": "Encontro pode oferecer ao governo americano uma margem maior de cooperação em questões como Gaza, Irã e a diplomacia no Oriente Médio",
+      "category": "Política"
+    },
+    {
+      "title": "Lazio vence Inter de Milão em pleno San Siro e conquista a Supercopa da Itália pela sexta vez",
+      "url": "https://www.cnnbrasil.com.br/esportes/futebol/futebol-internacional/futebol-italiano/lazio-vence-inter-de-milao-em-pleno-san-siro-e-conquista-a-supercopa-da-italia-pela-sexta-vez/",
+      "source": "CNN Brasil",
+      "region": "Brasil",
+      "publishedAt": "2026-12-22T22:59:38+00:00",
+      "summary": "Dois gols de Gustav Isaksen e uma série de defesas espetaculares de Christos Mandas garantiram o título para a líder do Campeonato Italiano",
+      "category": "Esportes"
+    },
+    {
+      "title": "BC comunica exposição de dados de 471 mil chaves Pix",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/bc-comunica-exposicao-de-dados-de-471-mil-chaves-pix",
+      "source": "Agência Brasil",
+      "region": "Brasil",
+      "publishedAt": "2026-12-22T22:49:00+00:00",
+      "summary": "Um total de 471.843 chaves Pix de clientes da Neon Pagamentos S.A. tiveram dados expostos, informou nesta terça-feira (22) o Banco Central (BC). Esse foi o sétimo incidente com o Pix em 2026 e o 27º desde o lançamento do sistema instantâneo de pagamentos, em novembro de 2020. Segundo o BC, a exposição ocorreu de 1º de ",
+      "category": "Mundo"
+    },
+    {
+      "title": "Análise: Por que a tomada hostil do prédio da Cruz Vermelha por Trump deveria acender alertas de corrupção?",
+      "url": "https://www.cnnbrasil.com.br/internacional/analise-por-que-a-tomada-hostil-do-predio-da-cruz-vermelha-por-trump-deveria-acender-alertas-de-corrupcao/",
+      "source": "CNN Brasil",
+      "region": "Brasil",
+      "publishedAt": "2026-12-22T22:37:07+00:00",
+      "summary": "Imóvel em Washington foi negociado por valor muito abaixo do preço de mercado sem concorrência pública; acordo de 25 milhões de dólares envolve a sede da organização avaliada em até 200 milhões por especialistas",
+      "category": "Economia"
+    },
+    {
+      "title": "Lazio reconquista Supertaça de Itália sete anos depois ao vencer Inter Milão",
+      "url": "https://www.rtp.pt/noticias/futebol-internacional/lazio-reconquista-supertaca-de-italia-sete-anos-depois-ao-vencer-inter-milao_d1787371",
+      "source": "RTP Notícias",
+      "region": "Portugal",
+      "publishedAt": "2026-12-22T22:32:48+00:00",
+      "summary": "A Lazio, líder isolada do escalão principal, reconquistou hoje a Supertaça italiana de futebol sete anos depois, ao vencer o Inter Milão (2-1), campeão e detentor da Taça, na 39.ª edição, com dois golos do dinamarquês Gustav Isaksen.",
+      "category": "Esportes"
+    },
+    {
+      "title": "Governo não encontra novas manchas de óleo no mar do Nordeste",
+      "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/governo-nao-encontra-novas-manchas-de-oleo-no-mar-do-nordeste",
+      "source": "Agência Brasil",
+      "region": "Brasil",
+      "publishedAt": "2026-12-22T21:58:00+00:00",
+      "summary": "As equipes federais não identificaram novas manchas de óleo no mar nas áreas monitoradas do litoral da Paraíba, de Pernambuco e do Rio Grande do Norte. Apesar da ausência de novos registros na água, equipes ainda encontraram pequenos fragmentos do material espalhados pela areia. Nas vistorias realizadas na segunda-feir",
+      "category": "Política"
+    },
+    {
+      "title": "“Devemos estar preparados para incidente em larga escala”, alerta coordenador do Centro Nacional de Cibersegurança",
+      "url": "https://www.rtp.pt/noticias/pais/devemos-estar-preparados-para-incidente-em-larga-escala-alerta-coordenador-do-centro-nacional-de-ciberseguranca_n1787366",
+      "source": "RTP Notícias",
+      "region": "Portugal",
+      "publishedAt": "2026-12-22T21:55:17+00:00",
+      "summary": "Lino Santos, coordenador do Centro Nacional de Cibersegurança, avisa que os planos de contingência de cidadãos e empresas “devem estar preparados para um apagão digital”. Em entrevista à RTP Notícias, o responsável realça a importância de utilizar “múltiplos fatores e autenticação” e fazer atualizações de segurança.",
+      "category": "Economia"
+    },
+    {
+      "title": "Seis mortos em Zaporizhia e Kiev alvo de ataque com mísseis balísticos",
+      "url": "https://www.rtp.pt/noticias/mundo/seis-mortos-em-zaporizhia-e-kiev-alvo-de-ataque-com-misseis-balisticos_n1787363",
+      "source": "RTP Notícias",
+      "region": "Portugal",
+      "publishedAt": "2026-12-22T21:51:42+00:00",
+      "summary": "A menos de 48 horas da trégua negociada entre Kiev e Moscovo, uma chuva de mísseis balísticos abateu-se sobre a capital ucraniana. E em Zaporizhia há já a registar seis vítimas mortais nos ataques lançados esta noite pelas forças russas.",
+      "category": "Clima"
+    },
+    {
+      "title": "Rio espera receber 1,1 milhão de turistas nas próximas duas semanas",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/rio-espera-receber-11-milhao-de-turistas-nas-proximas-duas-semanas",
+      "source": "Agência Brasil",
+      "region": "Brasil",
+      "publishedAt": "2026-12-22T21:47:00+00:00",
+      "summary": "A cidade do Rio de Janeiro deve receber 1,1 milhão de turistas nas próximas duas semanas, quando ocorrem as festividades de Natal e Ano Novo. A estimativa foi divulgada nesta terça-feira (22) pela prefeitura, que apresentou o plano operacional para o período. A previsão para o período de 23 de dezembro a 3 de janeiro r",
       "category": "Mundo"
     },
     {
@@ -191,24 +434,6 @@
       "category": "Esportes"
     },
     {
-      "title": "Capital da Ucrânia enfrenta ataques russos com mísseis balísticos, diz prefeito",
-      "url": "https://www.cnnbrasil.com.br/internacional/capital-da-ucrania-enfrenta-ataques-russos-com-misseis-balisticos-diz-prefeito/",
-      "source": "CNN Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-22T21:19:00+00:00",
-      "summary": "Explosões atingem a cidade; outro ataque que durou cerca de três horas deixou ao menos seis mortos em Zaporizhzhia. Bombardeios ocorrem a poucos dias da trégua de fim de ano com a Rússia",
-      "category": "Política"
-    },
-    {
-      "title": "Eisenkot busca repactuar as relações de Israel com aliados antigos, diz professor",
-      "url": "https://www.cnnbrasil.com.br/internacional/eisenkot-busca-repactuar-as-relacoes-de-israel-com-aliados-antigos-diz-professor/",
-      "source": "CNN Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-22T21:17:06+00:00",
-      "summary": "Segundo Sidney Leite, em entrevista ao CNN 360º, novo líder israelense chega aos EUA com abordagem mais diplomática e deseja reconstruir laços com antigos parceiros internacionais",
-      "category": "Mundo"
-    },
-    {
       "title": "Nuno Santos homenageado em Alvalade antes do Sporting-Estoril Praia",
       "url": "https://www.rtp.pt/noticias/futebol-nacional/nuno-santos-homenageado-em-alvalade-antes-do-sporting-estoril-praia_d1787361",
       "source": "RTP Notícias",
@@ -216,33 +441,6 @@
       "publishedAt": "2026-12-22T21:14:15+00:00",
       "summary": "O futebolista Nuno Santos, que terminou a carreira aos 31 anos, foi hoje homenageado no Estádio José Alvalade, em Lisboa, antes do encontro entre o Sporting e o Estoril Praia, da 15.ª jornada da I Liga.",
       "category": "Esportes"
-    },
-    {
-      "title": "Aliados de Flávio questionam operação da PF contra senador e criticam “seletividade na aplicação da lei”",
-      "url": "https://www.cnnbrasil.com.br/politica/aliados-de-flavio-questionam-operacao-da-pf-contra-senador-e-criticam-seletividade-na-aplicacao-da-lei/",
-      "source": "CNN Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-22T21:07:47+00:00",
-      "summary": "Carlos Bolsonaro afirmou que a casa do irmão foi \"revirada de cabeça para baixo\", enquanto Rogério Marinho cobrou investigações contra ministros do STF",
-      "category": "Política"
-    },
-    {
-      "title": "Diretor de comunicação da câmara pede desculpa a Seguro",
-      "url": "https://observador.pt/2026/12/22/diretor-municipal-de-comunicacao-de-braga-pede-desculpa-ao-presidente-da-republica/",
-      "source": "Observador",
-      "region": "Portugal",
-      "publishedAt": "2026-12-22T21:07:21+00:00",
-      "summary": "Pedro Guilherme diz que \"o comentário em causa foi feito a título estritamente pessoal e é da minha inteira e exclusiva responsabilidade\"",
-      "category": "Política"
-    },
-    {
-      "title": "Considerado como “invasor perfeito”, esse minúsculo besouro infestou todos os continentes, exceto a Antártida, e se tornou uma grande ameaça mundial",
-      "url": "https://www.cnnbrasil.com.br/ciencia/considerado-como-invasor-perfeito-esse-minusculo-besouro-infestou-todos-os-continentes-exceto-a-antartida-e-se-tornou-uma-grande-ameaca-mundial/",
-      "source": "CNN Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-22T21:02:06+00:00",
-      "summary": "O besouro perfura as árvores, criando túneis para formar galerias de reprodução. Junto com ele, em bolsas atrás de suas mandíbulas, estão os esporos de um fungo, que são liberados à medida que o inseto rói a madeira",
-      "category": "Economia"
     },
     {
       "title": "Policiais são denunciados por obstruir câmeras na Operação Contenção",
@@ -260,15 +458,6 @@
       "region": "Brasil",
       "publishedAt": "2026-12-22T21:01:00+00:00",
       "summary": "A governadora do Distrito Federal, Celina Leão, encaminhou à Câmara Legislativa do Distrito Federal (CLDF) um projeto de lei que estabelece mecanismos para executar o acordo firmado entre o Governo do DF e a União para enfrentar a crise financeira do Banco de Brasília (BRB). A proposta foi enviada em regime de urgência",
-      "category": "Política"
-    },
-    {
-      "title": "PT confirma Rubens Pereira Jr. como líder do partido na Câmara a partir de fevereiro de 2027",
-      "url": "https://www.cnnbrasil.com.br/politica/pt-confirma-rubens-pereira-jr-como-lider-do-partido-na-camara-a-partir-de-fevereiro-de-2027/",
-      "source": "CNN Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-22T21:00:38+00:00",
-      "summary": "Em seu terceiro mandato como deputado federal, o parlamentar maranhense substituirá Pedro Uczai (PT-SC) na liderança da bancada na Casa",
       "category": "Política"
     },
     {
@@ -290,33 +479,6 @@
       "category": "Economia"
     },
     {
-      "title": "Marcinho VP e Doca são denunciados por coordenar homicídios de rivais na zona Oeste do Rio",
-      "url": "https://www.cnnbrasil.com.br/nacional/sudeste/rj/marcinho-vp-e-doca-sao-denunciados-por-coordenar-homicidios-de-rivais-na-zona-oeste-do-rio/",
-      "source": "CNN Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-22T20:58:18+00:00",
-      "summary": "Promotorias de Justiça de Investigação Penal Especializada do Núcleo Rio de Janeiro acusam 11 integrantes da facção criminosa por atuar na expansão territorial da facção na Grande Jacarepaguá",
-      "category": "Mundo"
-    },
-    {
-      "title": "Premiê do Iraque pede aos EUA que não use o país para atacar nações vizinhas",
-      "url": "https://www.cnnbrasil.com.br/internacional/premie-do-iraque-pede-aos-eua-que-nao-use-o-pais-para-atacar-nacoes-vizinhas/",
-      "source": "CNN Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-22T20:54:43+00:00",
-      "summary": "Ali al-Zaidi cobrou diplomata americano após ação de drone que deixou quatro mortos no sul do país; Irã responsabilizou Washington pelo bombardeio que atingiu comandante do Kataib Hezbollah e oficiais iranianos",
-      "category": "Mundo"
-    },
-    {
-      "title": "Encontrado mosaico raro da \"primeira universidade do mundo\"",
-      "url": "https://observador.pt/2026/12/22/encontrado-mosaico-de-150-metros-quadrados-da-primeira-universidade-do-mundo-onde-estudou-alexandre-o-grande/",
-      "source": "Observador",
-      "region": "Portugal",
-      "publishedAt": "2026-12-22T20:54:39+00:00",
-      "summary": "Mosaico é uma das representações mais raras do género datados da Antiguidade.",
-      "category": "Mundo"
-    },
-    {
       "title": "Trump acusa Netanyahu de \"tentar sabotar o novo governo\" israelita",
       "url": "https://www.rtp.pt/noticias/mundo/trump-acusa-netanyahu-de-tentar-sabotar-o-novo-governo-israelita_n1787354",
       "source": "RTP Notícias",
@@ -324,33 +486,6 @@
       "publishedAt": "2026-12-22T20:53:50+00:00",
       "summary": "O Presidente norte-americano, Donald Trump, disse hoje não ter visto os avisos sobre o Irão do ex-primeiro-ministro israelita Benjamin Netanyahu, pouco antes de reunir com o seu sucessor, Gadi Eisenkot, comentando que está \"a tentar sabotar o novo Governo\".",
       "category": "Política"
-    },
-    {
-      "title": "Soja, milho e trigo caem em Chicago enquanto operadores aguardam relatório de inflação dos EUA",
-      "url": "https://www.cnnbrasil.com.br/agro/soja-milho-e-trigo-caem/",
-      "source": "CNN Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-22T20:49:04+00:00",
-      "summary": "Mercado opera em queda diante da expectativa do relatório sobre a inflação nos Estados Unidos e novas leis de controle sobre chips",
-      "category": "Economia"
-    },
-    {
-      "title": "Nike cogita romper contrato vitalício com LeBron James por investimento rival",
-      "url": "https://www.cnnbrasil.com.br/esportes/basquete/nike-cogita-romper-contrato-vitalicio-com-lebron-james-por-investimento-rival/",
-      "source": "CNN Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-22T20:48:14+00:00",
-      "summary": "Marca esportiva avalia encerrar parceria com astro da NBA caso ele mantenha participação em liga de basquete concorrente",
-      "category": "Esportes"
-    },
-    {
-      "title": "Lula ignora Milei e convida vice para a sua tomada de posse",
-      "url": "https://observador.pt/2026/12/22/lula-convida-vice-de-milei-para-tomada-de-posse-presidente-argentino-fica-de-fora/",
-      "source": "Observador",
-      "region": "Portugal",
-      "publishedAt": "2026-12-22T20:48:12+00:00",
-      "summary": "Não inclusão de Milei no convite deve-se a uma \"clara diferença entre os mandatários\", justifica Buenos Aires",
-      "category": "Mundo"
     },
     {
       "title": "Constituição das Cortes em Espanha. Deputados tomam posse na quarta-feira",
@@ -362,15 +497,6 @@
       "category": "Política"
     },
     {
-      "title": "Cuba. \"Não é fácil perceber como pode repetir a Venezuela\"",
-      "url": "https://observador.pt/programas/gabinete-de-guerra/cuba-nao-e-facil-perceber-como-pode-repetir-a-venezuela/",
-      "source": "Observador",
-      "region": "Portugal",
-      "publishedAt": "2026-12-22T20:47:01+00:00",
-      "summary": "Para Francisco Pereira Coutinho, regime em Cuba é mais sólido que venezuelano, o que dificulta intervenção dos EUA. Antecipa também que trégua de Natal na Ucrânia não será respeitada por ambas partes.",
-      "category": "Cultura"
-    },
-    {
       "title": "Mostra com 80 obras de Picasso circula pelo país e chega ao Rio",
       "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/mostra-com-80-obras-de-picasso-circula-pelo-pais-e-chega-ao-rio",
       "source": "Agência Brasil",
@@ -378,24 +504,6 @@
       "publishedAt": "2026-12-22T20:47:00+00:00",
       "summary": "Na manhã desta terça-feira (22), uma fila com dezenas de pessoas se formava do lado de fora da Galeria Vão, novo espaço cultural que fica no Centro de Ciências e Culturas do Sesc RJ, na região central do Rio de Janeiro. A espera do público era para acompanhar a inauguração da exposição gratuita Picasso ─ A Construção d",
       "category": "Ciência & Tech"
-    },
-    {
-      "title": "Detido homem suspeito de violar e agredir a companheira",
-      "url": "https://observador.pt/2026/12/22/detido-homem-em-lisboa-suspeito-de-violar-e-agredir-a-companheira/",
-      "source": "Observador",
-      "region": "Portugal",
-      "publishedAt": "2026-12-22T20:45:15+00:00",
-      "summary": "O detido foi presente esta terça-feira ao Tribunal de Lisboa para primeiro interrogatório e aplicação das respetivas medidas de coação",
-      "category": "Mundo"
-    },
-    {
-      "title": "Associações contestam festival Summer Fest na Praia Grande",
-      "url": "https://observador.pt/2026/12/22/associacoes-qsintra-e-finis-terrae-contra-festival-summer-fest-na-praia-grande/",
-      "source": "Observador",
-      "region": "Portugal",
-      "publishedAt": "2026-12-22T20:44:31+00:00",
-      "summary": "Um festival desta natureza \"põe também em causa o direito ao descanso dos moradores\"",
-      "category": "Cultura"
     },
     {
       "title": "Eisenkot nos EUA. Trump recebe novo primeiro-ministro israelita",
@@ -407,24 +515,6 @@
       "category": "Política"
     },
     {
-      "title": "Trump acusa Netanyahu de \"tentar prejudicar o novo Governo\"",
-      "url": "https://observador.pt/2026/12/22/trump-diz-que-ha-otimismo-antes-da-reuniao-com-novo-primeiro-ministro-de-israel-e-acusa-netanyahu-de-tentar-prejudicar-o-novo-governo/",
-      "source": "Observador",
-      "region": "Portugal",
-      "publishedAt": "2026-12-22T20:43:30+00:00",
-      "summary": "Trump diz que Eisenkot tem uma posição firme em relação ao Irão",
-      "category": "Política"
-    },
-    {
-      "title": "PS diz que o plano de reestruturação do Grupo SATA \"falhou\"",
-      "url": "https://observador.pt/2026/12/22/ps-dos-acores-diz-que-o-plano-de-reestruturacao-do-grupo-sata-falhou/",
-      "source": "Observador",
-      "region": "Portugal",
-      "publishedAt": "2026-12-22T20:42:10+00:00",
-      "summary": "\"Perderam-se anos e oportunidades. O setor recuperou da pandemia e, mesmo assim, o Governo Regional não aproveitou esse período para tornar a empresa viável\", afirmou Carlos Silva",
-      "category": "Política"
-    },
-    {
       "title": "Greve à recolha do lixo em Lisboa deixa câmara preocupada",
       "url": "https://www.rtp.pt/noticias/pais/greve-a-recolha-do-lixo-em-lisboa-deixa-camara-preocupada_v1787356",
       "source": "RTP Notícias",
@@ -432,96 +522,6 @@
       "publishedAt": "2026-12-22T20:31:50+00:00",
       "summary": "A Câmara Municipal de Lisboa vai distribuir 50 grandes contentores de lixo pela cidade para tentar minimizar os impactos causados pela greve dos trabalhadores da higiene urbana.",
       "category": "Política"
-    },
-    {
-      "title": "Fla e Palmeiras abrem 2027 com decisão da Supercopa Rei em Brasília",
-      "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/fla-e-palmeiras-abrem-2027-com-decisao-da-supercopa-rei-em-brasilia",
-      "source": "Agência Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-22T20:25:00+00:00",
-      "summary": "Flamengo e Palmeiras disputarão a Supercopa Rei, o primeiro título de 2027, em 24 de janeiro (um domingo), no Estádio Mané Garricha, em Brasília (DF). O anúncio foi feito nesta terça-feira (22) pela CBF. A decisão em jogo único colocará frente a frente os rubro-negros, campeões brasileiros, e os alviverdes, vencedores ",
-      "category": "Esportes"
-    },
-    {
-      "title": "Presidente da República já tomou decisão sobre Orçamento do Estado",
-      "url": "https://www.rtp.pt/noticias/economia/presidente-da-republica-ja-tomou-decisao-sobre-orcamento-do-estado_v1787355",
-      "source": "RTP Notícias",
-      "region": "Portugal",
-      "publishedAt": "2026-12-22T20:23:47+00:00",
-      "summary": "O presidente da República garante que já tomou a decisão sobre o Orçamento do Estado. A decisão pode ser anunciada até quarta-feira, o dia limite para se pronunciar sobre o documento.",
-      "category": "Política"
-    },
-    {
-      "title": "O que deve estar num kit de emergência? As recomendações das autoridades",
-      "url": "https://www.rtp.pt/noticias/pais/o-que-deve-estar-num-kit-de-emergencia-as-recomendacoes-das-autoridades_v1787353",
-      "source": "RTP Notícias",
-      "region": "Portugal",
-      "publishedAt": "2026-12-22T20:21:47+00:00",
-      "summary": "Um ciberataque em larga escala pode afetar serviços essenciais e deixar famílias sem acesso a sistemas de que dependem diariamente.",
-      "category": "Mundo"
-    },
-    {
-      "title": "Com 34,9°C, São Paulo tem recorde de calor do ano nesta terça-feira",
-      "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/com-349degc-sao-paulo-tem-recorde-de-calor-do-ano-nesta-terca-feira",
-      "source": "Agência Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-22T20:21:00+00:00",
-      "summary": "A temperatura na cidade de São Paulo chegou a 34,9°C nesta terça-feira (22) e é recorde de calor neste ano de 2026. A marca foi registrada no Mirante de Santana, estação meteorológica do Instituto Nacional de Meteorologia (Inmet), às 15h. O índice máximo anterior era de 34,6°C, aferido no dia 10 de janeiro. Notícias re",
-      "category": "Clima"
-    },
-    {
-      "title": "Vaga global de ciberataques. Vários países afetados por ataques informáticos",
-      "url": "https://www.rtp.pt/noticias/mundo/vaga-global-de-ciberataques-varios-paises-afetados-por-ataques-informaticos_v1787352",
-      "source": "RTP Notícias",
-      "region": "Portugal",
-      "publishedAt": "2026-12-22T20:20:47+00:00",
-      "summary": "Uma vaga de ciberataques está a atingir empresas e instituições em vários países do mundo.",
-      "category": "Economia"
-    },
-    {
-      "title": "Ataque informático à CGD. Governo ativa gabinete de crise em modo alerta",
-      "url": "https://www.rtp.pt/noticias/pais/ataque-informatico-a-cgd-governo-ativa-gabinete-de-crise-em-modo-alerta_v1787351",
-      "source": "RTP Notícias",
-      "region": "Portugal",
-      "publishedAt": "2026-12-22T20:18:47+00:00",
-      "summary": "O Governo ativou o gabinete de crise do Sistema de Segurança Interna para modo de alerta perante o elevado número de ataques informáticos. O último aconteceu na Caixa Geral de Depósitos.",
-      "category": "Política"
-    },
-    {
-      "title": "Anvisa proíbe venda de incensos, cosméticos e produto médico",
-      "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/anvisa-proibe-venda-de-incensos-cosmeticos-e-produto-medico",
-      "source": "Agência Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-22T20:16:00+00:00",
-      "summary": "A Agência Nacional de Vigilância Sanitária (Anvisa) determinou, nesta terça-feira (22), a proibição de produtos como incensos, cosméticos e dispositivo médico. Ausência de regularização e fórmulas diferentes das aprovadas são alguns dos problemas. O órgão determinou a apreensão dos seguintes produtos: Incenso HXJ Chen,",
-      "category": "Saúde"
-    },
-    {
-      "title": "Brasileira se torna primeira mestra surdocega da América Latina",
-      "url": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/brasileira-se-torna-primeira-mestra-surdocega-da-america-latina",
-      "source": "Agência Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-22T19:54:00+00:00",
-      "summary": "O ano era 1992, a cidade era Itabuna, no sul da Bahia. Grávida de seis meses, Sandra Farias deu à luz duas meninas, Janinne e Jéssica. Em decorrência da prematuridade do parto, Janinne ficou surdocega. Em busca de profissionais que ajudassem no desenvolvimento da criança, a família se mudou para Salvador. Essa mudança ",
-      "category": "Mundo"
-    },
-    {
-      "title": "Com 3.379 casos de Mpox, Brasil reforça importância da vacinação",
-      "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/brasil-com-3379-casos-de--mpox-em-2026-brasil-reforca-importancia-vacinacao",
-      "source": "Agência Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-22T17:33:00+00:00",
-      "summary": "O Brasil já contabilizou 3.379 casos de mpox em 2026. Desse total, 351 pessoas diagnosticadas com a doença infecciosa causada pelo Monkeypox virus tiveram que ser hospitalizadas. Cinco pessoas morreram: três no Rio de Janeiro e duas em São Paulo. Os dados foram divulgados pelo Ministério da Saúde nesta terça-feira (22)",
-      "category": "Ciência & Tech"
-    },
-    {
-      "title": "Seis em cada dez roubos na capital paulista têm celulares como alvo",
-      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/seis-em-cada-dez-roubos-na-capital-paulista-tem-celulares-como-alvo",
-      "source": "Agência Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-22T17:01:00+00:00",
-      "summary": "Um levantamento do Instituto Sou da Paz, com base em dados da Secretaria de Segurança Pública, mostrou que o roubo de celulares representou 60,9% do total de crimes de roubo de rua na cidade de São Paulo, de janeiro a outubro deste ano. A proporção se manteve estável e é similar às observadas nos dois anos anteriores: ",
-      "category": "Mundo"
     }
   ],
   "sources": [
