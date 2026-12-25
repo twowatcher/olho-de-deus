@@ -1,32 +1,374 @@
 {
-  "updatedAt": "2026-12-24T21:58:58.485937+00:00",
+  "updatedAt": "2026-12-25T02:31:02.484182+00:00",
   "items": [
     {
-      "title": "Siga o EPTV 2 Ribeirão e Franca",
-      "url": "https://g1.globo.com/sp/ribeirao-preto-franca/ao-vivo/eptv-2-ribeirao-e-franca-ao-vivo.ghtml",
-      "source": "G1",
-      "region": "Brasil",
-      "publishedAt": "2026-12-24T21:51:01+00:00",
-      "summary": "Siga o EPTV 2 Ribeirão e Franca Siga as notícias desta quinta-feira, 24 de dezembro.",
+      "title": "As notícias das 2h",
+      "url": "https://observador.pt/programas/noticiario/as-noticias-das-2h-2508/",
+      "source": "Observador",
+      "region": "Portugal",
+      "publishedAt": "2026-12-25T02:13:53+00:00",
+      "summary": "As notícias na Rádio Observador. Aconteça o que acontecer.",
       "category": "Mundo"
     },
     {
-      "title": "Assista ao BATV",
-      "url": "https://g1.globo.com/ba/bahia/ao-vivo/assista-aos-telejornais-da-tv-bahia.ghtml",
+      "title": "Os cientistas estão decifrando o código da comunicação entre espécies. Isso é algo bom?",
+      "url": "https://www.cnnbrasil.com.br/ciencia/os-cientistas-estao-decifrando-o-codigo-da-comunicacao-entre-especies-isso-e-algo-bom/",
+      "source": "CNN Brasil",
+      "region": "Brasil",
+      "publishedAt": "2026-12-25T02:00:39+00:00",
+      "summary": "Estudos com roedores e primatas revelam sistemas de comunicação complexos antes considerados exclusivos dos seres humanos",
+      "category": "Ciência & Tech"
+    },
+    {
+      "title": "Análise: Lula admite dificuldades e promete avanços no novo mandato",
+      "url": "https://www.cnnbrasil.com.br/politica/analise-lula-admite-dificuldades-e-promete-avancos-no-novo-mandato/",
+      "source": "CNN Brasil",
+      "region": "Brasil",
+      "publishedAt": "2026-12-25T01:16:59+00:00",
+      "summary": "Em pronunciamento de Natal transmitido em cadeia nacional, o presidente Lula reconheceu dificuldades e fez promessas para o próximo mandato",
+      "category": "Política"
+    },
+    {
+      "title": "1h. Natal. Ministra da Saúde admite constrangimentos",
+      "url": "https://observador.pt/programas/noticiario/as-noticias-da-1h-2484/",
+      "source": "Observador",
+      "region": "Portugal",
+      "publishedAt": "2026-12-25T01:13:27+00:00",
+      "summary": "Ana Paula Martins admite que este ano não trouxe particulares melhorias no que toca à disponibilidade de médicos no Natal. Ainda, Papa Leão XIV deseja que a \"paz do Natal\" se espalhe pelo mundo.",
+      "category": "Saúde"
+    },
+    {
+      "title": "China confirma três casos de coronavírus MERS, com uma morte, e OMS investiga origem",
+      "url": "https://g1.globo.com/saude/noticia/2026/12/24/china-confirma-tres-casos-de-coronavirus-mers-com-uma-morte-e-oms-investiga-origem.ghtml",
       "source": "G1",
       "region": "Brasil",
-      "publishedAt": "2026-12-24T21:50:50+00:00",
-      "summary": "Assista ao BATV",
+      "publishedAt": "2026-12-25T00:55:34+00:00",
+      "summary": "China confirma três casos de coronavírus MERS, com uma morte, e OMS investiga origem Adobe Stock A China comunicou os resultados de análises laboratoriais realizadas em três casos de coronavírus da Síndrome Respiratória do Oriente Médio (MERS) detectados em seu território, anunciou a Organização Mundial da Saúde (OMS) ",
+      "category": "Saúde"
+    },
+    {
+      "title": "Calor em São Paulo bate recorde pelo terceiro dia e desafia motoboys",
+      "url": "https://g1.globo.com/jornal-nacional/noticia/2026/12/24/calor-em-sao-paulo-bate-recorde-pelo-terceiro-dia-e-desafia-motoboys.ghtml",
+      "source": "G1",
+      "region": "Brasil",
+      "publishedAt": "2026-12-25T00:48:30+00:00",
+      "summary": "Motoboys enfrentam calor intenso na véspera de Natal Pelo terceiro dia consecutivo, a cidade de São Paulo bateu recorde de temperatura. E o calor intenso tornou ainda mais desafiadora a rotina de quem trabalha na rua, levando encomendas para lá e para cá, na véspera de Natal. O Sol estava tão forte que dava pra ver as ",
+      "category": "Clima"
+    },
+    {
+      "title": "Deslizamento atinge casa em SP e deixa duas pessoas feridas",
+      "url": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/deslizamento-atinge-casa-em-sp-e-deixa-duas-pessoas-feridas/",
+      "source": "CNN Brasil",
+      "region": "Brasil",
+      "publishedAt": "2026-12-25T00:44:41+00:00",
+      "summary": "Vítimas foram retiradas dos escombros conscientes, receberam atendimento e foram encaminhadas a uma unidade de saúde; uma delas teve fratura exposta na perna",
+      "category": "Ciência & Tech"
+    },
+    {
+      "title": "Natal reúne histórias de esperança e solidariedade em hospitais e nas ruas",
+      "url": "https://g1.globo.com/jornal-nacional/noticia/2026/12/24/natal-reune-historias-de-esperanca-e-solidariedade-em-hospitais-e-nas-ruas.ghtml",
+      "source": "G1",
+      "region": "Brasil",
+      "publishedAt": "2026-12-25T00:43:04+00:00",
+      "summary": "Natal é época de encontro, comemoração e de renovar esperanças O Natal costuma ser uma época de encontros e de celebração. Para muita gente, é tempo também de alinhar expectativas e renovar esperanças. A véspera de Natal vai ser mais uma noite em claro para a Milena. A Luana vai passar por cirurgia para corrigir uma ma",
+      "category": "Clima"
+    },
+    {
+      "title": "Projeto aprovado no Congresso pode reduzir em dois terços o número de vagas para jovens aprendizes",
+      "url": "https://g1.globo.com/jornal-nacional/noticia/2026/12/24/projeto-aprovado-no-congresso-pode-reduzir-em-dois-tercos-o-numero-de-vagas-para-jovens-aprendizes.ghtml",
+      "source": "G1",
+      "region": "Brasil",
+      "publishedAt": "2026-12-25T00:37:16+00:00",
+      "summary": "Projeto aprovado pelo Congresso pode reduzir em 2/3 o número de vagas a jovens aprendizes Um projeto aprovado pelo Congresso pode reduzir em quase dois terços o número de vagas que as empresas são obrigadas a oferecer a jovens aprendizes. O Brasil tem hoje 718 mil jovens aprendizes. Um estudo do Ministério do Trabalho ",
+      "category": "Política"
+    },
+    {
+      "title": "Natal em Nova York atrai 8 milhões de turistas com luzes, atrações e tradições",
+      "url": "https://g1.globo.com/jornal-nacional/noticia/2026/12/24/natal-em-nova-york-atrai-8-milhoes-de-turistas-com-luzes-atracoes-e-tradicoes.ghtml",
+      "source": "G1",
+      "region": "Brasil",
+      "publishedAt": "2026-12-25T00:27:10+00:00",
+      "summary": "Nova York atrai mais de oito milhões de visitantes na temporada de festas de fim de ano Nos Estados Unidos, mais de 8 milhões de pessoas visitaram ou vão visitar Nova York na temporada de festas de fim de ano. É um número recorde para a cidade. Os turistas vão até lá em peso para ver pessoalmente alguns dos clássicos e",
+      "category": "Clima"
+    },
+    {
+      "title": "Os judeus, a pedagogia nacional e o Testamento do Führer",
+      "url": "https://observador.pt/opiniao/os-judeus-a-pedagogia-nacional-e-o-testamento-politico-do-fuhrer/",
+      "source": "Observador",
+      "region": "Portugal",
+      "publishedAt": "2026-12-25T00:24:35+00:00",
+      "summary": "A Areal Editores faria bem em corrigir a propaganda dos seus manuais de forma a transformá-los em simples manuais escolares. Ensinar não é escamotear, mistificar, mentir e doutrinar.",
       "category": "Mundo"
     },
     {
-      "title": "AO VIVO: Assista ao GR2",
-      "url": "https://g1.globo.com/pe/petrolina-regiao/ao-vivo/ao-vivo-assista-ao-gr2.ghtml",
+      "title": "Rússia e Ucrânia iniciam trégua de Natal após onda de ataques",
+      "url": "https://g1.globo.com/jornal-nacional/noticia/2026/12/24/russia-e-ucrania-iniciam-tregua-de-natal-apos-onda-de-ataques.ghtml",
       "source": "G1",
       "region": "Brasil",
-      "publishedAt": "2026-12-24T21:50:45+00:00",
-      "summary": "AO VIVO: Assista ao GR2 Acompanhe o GR2 desta quinta-feira (24), com apresentação de João Barbosa",
+      "publishedAt": "2026-12-25T00:23:59+00:00",
+      "summary": "Começa cessa-fogo entre Ucrânia e Rússia Começou a valer a trégua de Natal entre Rússia e Ucrânia. Os dois governos registraram violações do cessar-fogo, mas consideraram incidentes isolados. Horas antes da trégua de Natal, a Rússia lançou uma nova onda de ataques contra a Ucrânia. Foram mais de duzentos drones e mísse",
+      "category": "Política"
+    },
+    {
+      "title": "VÍDEOS: Jornal do Acre 2ª Edição desta quinta-feira, 24 de dezembro de 2026",
+      "url": "https://g1.globo.com/ac/acre/playlist/videos-jornal-do-acre-2-edicao-desta-quinta-feira-24-de-dezembro-de-2026.ghtml",
+      "source": "G1",
+      "region": "Brasil",
+      "publishedAt": "2026-12-25T00:23:58+00:00",
+      "summary": "",
       "category": "Mundo"
+    },
+    {
+      "title": "O Natal não está dentro de nós",
+      "url": "https://observador.pt/opiniao/o-natal-nao-esta-dentro-de-nos/",
+      "source": "Observador",
+      "region": "Portugal",
+      "publishedAt": "2026-12-25T00:23:10+00:00",
+      "summary": "Quando é que nos apercebemos da mentira e do nível de engano que estamos a promover?",
+      "category": "Mundo"
+    },
+    {
+      "title": "Natal Animal",
+      "url": "https://observador.pt/opiniao/natal-animal/",
+      "source": "Observador",
+      "region": "Portugal",
+      "publishedAt": "2026-12-25T00:23:06+00:00",
+      "summary": "Deus não veio à terra para a dominar, mas para a amar: por isso morrerá na Cruz, porque não há maior amor do que dar a vida pelos amigos.",
+      "category": "Mundo"
+    },
+    {
+      "title": "Aqui podia morar gente, mas o Estado não deixa",
+      "url": "https://observador.pt/opiniao/aqui-podia-morar-gente-mas-o-estado-nao-deixa/",
+      "source": "Observador",
+      "region": "Portugal",
+      "publishedAt": "2026-12-25T00:20:26+00:00",
+      "summary": "Que importa que determinadas exigências construtivas tornem uma habitação incomportável para uma família, desde que o legislador se possa congratular por ter elevados padrões de habitabilidade?",
+      "category": "Mundo"
+    },
+    {
+      "title": "Justiça decreta prisão de suspeito após deslizamento matar três pessoas em SP",
+      "url": "https://g1.globo.com/jornal-nacional/noticia/2026/12/24/justica-decreta-prisao-de-suspeito-apos-deslizamento-matar-tres-pessoas-em-sp.ghtml",
+      "source": "G1",
+      "region": "Brasil",
+      "publishedAt": "2026-12-25T00:19:09+00:00",
+      "summary": "Justiça decreta prisão de responsável por obra irregular ao lado de imóvel que desabou em Franco da Rocha A Justiça de São Paulo decretou a prisão do responsável por uma obra irregular que fica ao lado do sobrado que desabou nesta quarta-feira (23) na região metropolitana de São Paulo. Três pessoas da mesma família mor",
+      "category": "Mundo"
+    },
+    {
+      "title": "Na véspera do Natal, papa Leão pede unidade em um mundo “complicado”",
+      "url": "https://www.cnnbrasil.com.br/internacional/na-vespera-do-natal-papa-leao-pede-unidade-em-um-mundo-complicado/",
+      "source": "CNN Brasil",
+      "region": "Brasil",
+      "publishedAt": "2026-12-25T00:17:25+00:00",
+      "summary": "Pontífice comparou tensões tensões geopolíticas atuais às da época da Guerra Fria e citou uma mensagem de Natal de 1964 do falecido papa Paulo VI",
+      "category": "Mundo"
+    },
+    {
+      "title": "Mãe e filha morrem em acidente em rodovia no interior do TO",
+      "url": "https://g1.globo.com/to/tocantins/noticia/2026/12/24/mae-e-filha-morrem-em-acidente-na-to-164-no-interior-do-tocantins.ghtml",
+      "source": "G1",
+      "region": "Brasil",
+      "publishedAt": "2026-12-25T00:14:56+00:00",
+      "summary": "Mãe e filha morreram em acidente de trânsito Reprodução/Escola Municipal Núcleo São Miguel Uma mulher e uma criança morreram em um acidente de trânsito nesta quinta-feira (24), na TO-164, próximo a Colméia, na região norte do Tocantins. Segundo a Secretaria da Segurança Pública (SSP), as vítimas foram identificadas com",
+      "category": "Mundo"
+    },
+    {
+      "title": "As notícias das 00h",
+      "url": "https://observador.pt/programas/noticiario/as-noticias-das-00h-2504/",
+      "source": "Observador",
+      "region": "Portugal",
+      "publishedAt": "2026-12-25T00:14:03+00:00",
+      "summary": "As notícias na Rádio Observador. Aconteça o que acontecer.",
+      "category": "Mundo"
+    },
+    {
+      "title": "Celebração de mais de 300 anos atrai turistas no Japão; conheça o Chichibu Yomatsuri",
+      "url": "https://www.cnnbrasil.com.br/internacional/celebracao-de-mais-de-300-anos-atrai-turistas-no-japao-conheca-o-chichibu-yomatsuri/",
+      "source": "CNN Brasil",
+      "region": "Brasil",
+      "publishedAt": "2026-12-25T00:11:52+00:00",
+      "summary": "Evento realizado em dezembro na cidade de Chichibu é Patrimônio Cultural Imaterial da Humanidade pela Unesco desde 2016; Iuri Pitta, âncora da CNN, apresenta esse tradicional evento ao Hora H",
+      "category": "Cultura"
+    },
+    {
+      "title": "Trump diz que Rubio conversa com Cuba e descreve país como “muito enfraquecido”",
+      "url": "https://www.cnnbrasil.com.br/internacional/trump-diz-que-rubio-conversa-com-cuba-e-descreve-pais-como-muito-enfraquecido/",
+      "source": "CNN Brasil",
+      "region": "Brasil",
+      "publishedAt": "2026-12-25T00:09:02+00:00",
+      "summary": "Questionado pela imprensa se busca a mudança de regime em Havana, o presidente americano evitou responder: \"Vamos ver o que acontece\"",
+      "category": "Política"
+    },
+    {
+      "title": "A tempestade na redoma do Chega",
+      "url": "https://observador.pt/opiniao/a-tempestade-na-redoma-do-chega/",
+      "source": "Observador",
+      "region": "Portugal",
+      "publishedAt": "2026-12-25T00:07:19+00:00",
+      "summary": "Acontecimentos recentes envolvendo a saída de Bruno Nunes da bancada parlamentar do Chega e as subsequentes trocas de acusações internas.",
+      "category": "Mundo"
+    },
+    {
+      "title": "Sensores e drones monitoram riscos de enchentes e deslizamentos no RS",
+      "url": "https://g1.globo.com/jornal-nacional/noticia/2026/12/24/sensores-e-drones-monitoram-riscos-de-enchentes-e-deslizamentos-no-rs.ghtml",
+      "source": "G1",
+      "region": "Brasil",
+      "publishedAt": "2026-12-25T00:06:24+00:00",
+      "summary": "Pesquisadores do RS desenvolvem tecnologias para antecipar situações climáticas de risco Pesquisadores do Rio Grande do Sul desenvolveram novas tecnologias para antecipar situações de risco e manter a população protegida diante das mudanças climáticas e dos efeitos do El Niño. Vizinha do Rio das Antas, em Bento Gonçalv",
+      "category": "Ciência & Tech"
+    },
+    {
+      "title": "Eleições livres para diretor de escola, mas só para dois",
+      "url": "https://observador.pt/opiniao/eleicoes-livres-para-diretor-de-escola-mas-so-para-dois/",
+      "source": "Observador",
+      "region": "Portugal",
+      "publishedAt": "2026-12-25T00:06:12+00:00",
+      "summary": "A comunidade escolar vai poder votar no diretor, mas só depois de o conselho geral escolher em quem se pode votar. Será isto uma eleição livre?",
+      "category": "Política"
+    },
+    {
+      "title": "A canção «Pai Nosso Galego»",
+      "url": "https://observador.pt/opiniao/a-cancao-pai-nosso-galego/",
+      "source": "Observador",
+      "region": "Portugal",
+      "publishedAt": "2026-12-25T00:04:44+00:00",
+      "summary": "Não temos de escolher entre sermos portugueses e reconhecermos que as histórias de Portugal e da Galiza se entrelaçam há séculos.",
+      "category": "Mundo"
+    },
+    {
+      "title": "Reter o Talento para Salvar as Pensões.",
+      "url": "https://observador.pt/opiniao/reter-o-talento-para-salvar-as-pensoes/",
+      "source": "Observador",
+      "region": "Portugal",
+      "publishedAt": "2026-12-25T00:03:15+00:00",
+      "summary": "A sustentabilidade das reformas não depende do número de jovens, mas de quantos têm emprego formal e produtivo.",
+      "category": "Economia"
+    },
+    {
+      "title": "Porque incomoda tanto o presépio?",
+      "url": "https://observador.pt/opiniao/porque-incomoda-tanto-o-presepio/",
+      "source": "Observador",
+      "region": "Portugal",
+      "publishedAt": "2026-12-25T00:02:39+00:00",
+      "summary": "Ninguém é obrigado a rezar diante de um presépio. Mas ninguém deveria ser obrigado a esconder a sua fé para que outro se sinta livre de não a professar.",
+      "category": "Cultura"
+    },
+    {
+      "title": "Chuvas em Mato Grosso do Sul deixam quase mil pessoas fora de casa e bloqueiam rodovias",
+      "url": "https://g1.globo.com/jornal-nacional/noticia/2026/12/24/chuvas-em-mato-grosso-do-sul-deixam-quase-mil-pessoas-fora-de-casa-e-bloqueiam-rodovias.ghtml",
+      "source": "G1",
+      "region": "Brasil",
+      "publishedAt": "2026-12-25T00:01:04+00:00",
+      "summary": "Enchentes em MS deixam quase mil pessoas fora de casa na véspera de Natal As enchentes em Mato Grosso do Sul mudaram os planos de muitas famílias neste fim de ano. Quase mil pessoas estão fora de casa, e os bloqueios nas estradas dificultam as viagens de quem esperava passar o Natal com os parentes. Na véspera de Natal",
+      "category": "Clima"
+    },
+    {
+      "title": "Barco bate em tora de madeira durante viagem para Codajás e assusta passageiros no Amazonas",
+      "url": "https://g1.globo.com/am/amazonas/noticia/2026/12/24/barco-bate-em-tora-de-madeira-durante-viagem-para-codajas-e-assusta-passageiros-no-amazonas.ghtml",
+      "source": "G1",
+      "region": "Brasil",
+      "publishedAt": "2026-12-25T00:00:26+00:00",
+      "summary": "Barco bate em tora de madeira durante viagem para Codajás e assusta passageiros no AM Passageiros de uma embarcação que seguia para o município de Codajás, no interior do Amazonas, passaram por um susto após o barco bater em uma tora de madeira durante a viagem. Segundo o proprietário, o acidente não deixou tripulantes",
+      "category": "Mundo"
+    },
+    {
+      "title": "Lula cita aumento nas vagas de trabalho e projeta desafio de “melhorar a qualidade do emprego”",
+      "url": "https://www.cnnbrasil.com.br/politica/lula-cita-aumento-nas-vagas-de-trabalho-e-projeta-desafio-de-melhorar-a-qualidade-do-emprego/",
+      "source": "CNN Brasil",
+      "region": "Brasil",
+      "publishedAt": "2026-12-24T23:40:19+00:00",
+      "summary": "Em pronunciamento de Natal, presidente defendeu investimentos em educação e anunciou a criação do Pé-de-Meia Universitário para estudantes de baixa renda",
+      "category": "Política"
+    },
+    {
+      "title": "Calor nível 5 no Rio: Concessionária pede uso consciente de energia e aponta ligações clandestinas como risco à rede",
+      "url": "https://www.cnnbrasil.com.br/nacional/sudeste/rj/calor-nivel-5-no-rio-concessionaria-pede-uso-consciente-de-energia-e-aponta-ligacoes-clandestinas-como-risco-a-rede/",
+      "source": "CNN Brasil",
+      "region": "Brasil",
+      "publishedAt": "2026-12-24T23:38:07+00:00",
+      "summary": "Sequência de eventos climáticos em cinco dias exigiu substituição de 200 postes e reparo urgente na rede",
+      "category": "Ciência & Tech"
+    },
+    {
+      "title": "Em pronunciamento, Lula admite custo de vida “alto” e reconhece desafios na segurança, saúde e qualidade do emprego",
+      "url": "https://www.cnnbrasil.com.br/politica/em-pronunciamento-lula-admite-custo-de-vida-alto-e-comemora-fim-das-bets-e-da-escala-6x1/",
+      "source": "CNN Brasil",
+      "region": "Brasil",
+      "publishedAt": "2026-12-24T23:37:57+00:00",
+      "summary": "Presidente fez balanço dos quatro anos de governo em mensagem de Natal e reconheceu desafios nas áreas de segurança pública, saúde e qualidade do emprego",
+      "category": "Política"
+    },
+    {
+      "title": "Lula promete tarifa zero no transporte público aos fins de semana em 2027",
+      "url": "https://www.cnnbrasil.com.br/politica/lula-promete-tarifa-zero-no-transporte-publico-aos-fins-de-semana-em-2027/",
+      "source": "CNN Brasil",
+      "region": "Brasil",
+      "publishedAt": "2026-12-24T23:37:04+00:00",
+      "summary": "Em pronunciamento de Natal, presidente projetou avanço da medida para o quarto mandato; estudo do Ipea estima custo anual de até R$ 15,4 bilhões para gratuidade aos fins de semana e feriados",
+      "category": "Política"
+    },
+    {
+      "title": "23h Papa compara os dias de hoje aos da guerra fria",
+      "url": "https://www.rtp.pt/noticias/noticiario-antena1/23h-papa-compara-os-dias-de-hoje-aos-da-guerra-fria_a1_1787680",
+      "source": "RTP Notícias",
+      "region": "Portugal",
+      "publishedAt": "2026-12-24T23:23:01+00:00",
+      "summary": "",
+      "category": "Mundo"
+    },
+    {
+      "title": "Trump evita dizer se busca mudança de regime em Cuba",
+      "url": "https://www.cnnbrasil.com.br/internacional/trump-evita-dizer-se-busca-mudanca-de-regime-em-cuba/",
+      "source": "CNN Brasil",
+      "region": "Brasil",
+      "publishedAt": "2026-12-24T23:17:00+00:00",
+      "summary": "Presidente americano foi questionado por jornalistas em Mar-a-Lago sobre os planos do governo para a ilha, mas deu respostas vagas",
+      "category": "Política"
+    },
+    {
+      "title": "As previsões pouco otimistas do JPMorgan para a economia brasileira em 2027",
+      "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/as-previsoes-pouco-otimistas-do-jpmorgan-para-a-economia-brasileira-em-2027/",
+      "source": "CNN Brasil",
+      "region": "Brasil",
+      "publishedAt": "2026-12-24T23:15:35+00:00",
+      "summary": "Banco projeta crescimento de até 0,6%, não descarta recessão e prevê dívida pública acima de 90% do PIB, em cenário de inflação pressionada e juros elevados",
+      "category": "Economia"
+    },
+    {
+      "title": "22h Na ginjinha do Barreiro Pr Marcelo fala do OE",
+      "url": "https://www.rtp.pt/noticias/noticiario-antena1/22h-na-ginjinha-do-barreiro-pr-marcelo-fala-do-oe_a1_1787679",
+      "source": "RTP Notícias",
+      "region": "Portugal",
+      "publishedAt": "2026-12-24T22:47:01+00:00",
+      "summary": "",
+      "category": "Mundo"
+    },
+    {
+      "title": "Papa Leão XIV deseja que a \"paz do Natal\" se espalhe por todo o mundo",
+      "url": "https://www.rtp.pt/noticias/mundo/papa-leao-xiv-deseja-que-a-paz-do-natal-se-espalhe-por-todo-o-mundo_n1787678",
+      "source": "RTP Notícias",
+      "region": "Portugal",
+      "publishedAt": "2026-12-24T22:40:48+00:00",
+      "summary": "O Papa Leão XIV manifestou hoje o desejo de que a \"paz do Natal\" se espalhe por todo o mundo, durante a homilia da missa da véspera de Natal, celebrada na Basílica de São Pedro, no Vaticano.",
+      "category": "Mundo"
+    },
+    {
+      "title": "Rei Felipe VI alerta para clima de confronto em Espanha e pede serenidade",
+      "url": "https://www.rtp.pt/noticias/mundo/rei-felipe-vi-alerta-para-clima-de-confronto-em-espanha-e-pede-serenidade_n1787676",
+      "source": "RTP Notícias",
+      "region": "Portugal",
+      "publishedAt": "2026-12-24T22:13:43+00:00",
+      "summary": "O Rei Felipe VI alertou hoje, na tradicional mensagem de Natal, para um \"clima de confronto\" e pediu serenidade em Espanha, quando a direita vai assumir o poder no país previsivelmente com o apoio da extrema-direita.",
+      "category": "Clima"
+    },
+    {
+      "title": "Trump não vai vetar lei que restringe exportações de semicondutores",
+      "url": "https://www.rtp.pt/noticias/economia/trump-nao-vai-vetar-lei-que-restringe-exportacoes-de-semicondutores_n1787663",
+      "source": "RTP Notícias",
+      "region": "Portugal",
+      "publishedAt": "2026-12-24T22:04:39+00:00",
+      "summary": "O Presidente norte-americano, Donald Trump, anunciou hoje que não vai vetar a legislação aprovada pelo Congresso para reforçar as restrições à exportação de semicondutores para Inteligência Artificial (IA), apesar das reservas que manifestou sobre o diploma.",
+      "category": "Política"
     },
     {
       "title": "Porto, Benfica e Sporting deixam mensagens de boas festas",
@@ -38,69 +380,6 @@
       "category": "Mundo"
     },
     {
-      "title": "Mais de 8 mil passageiros devem passar pelo Terminal Rodoviário de Macapá no fim de ano",
-      "url": "https://g1.globo.com/ap/amapa/noticia/2026/12/24/mais-de-8-mil-passageiros-devem-passar-pelo-terminal-rodoviario-de-macapa-no-fim-de-ano.ghtml",
-      "source": "G1",
-      "region": "Brasil",
-      "publishedAt": "2026-12-24T21:45:52+00:00",
-      "summary": "Procura por viagens para interior do estado cresce neste período de fim de ano Com a proximidade das festas de fim de ano, o Terminal Rodoviário de Macapá registra aumento no fluxo de passageiros que viajam para outros municípios do Amapá. A expectativa é transportar entre 8 mil e 10 mil passageiros no período de 15 de",
-      "category": "Mundo"
-    },
-    {
-      "title": "Assista ao BATV da TV Subaé",
-      "url": "https://g1.globo.com/ba/feira-de-santana-regiao/ao-vivo/assista-aos-telejornais-da-tv-subae.ghtml",
-      "source": "G1",
-      "region": "Brasil",
-      "publishedAt": "2026-12-24T21:43:19+00:00",
-      "summary": "Assista ao BATV da TV Subaé",
-      "category": "Mundo"
-    },
-    {
-      "title": "Campinas registra 37,7°C na véspera de Natal e tem dia mais quente do ano, aponta Ciiagro",
-      "url": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/24/campinas-registra-vespera-natal-dia-mais-quente-ano.ghtml",
-      "source": "G1",
-      "region": "Brasil",
-      "publishedAt": "2026-12-24T21:37:03+00:00",
-      "summary": "Sol brilha no céu da cidade de Campinas, no interior de São Paulo DENNY CESARE/CÓDIGO19/ESTADÃO CONTEÚDO A véspera de Natal tem sido quente para quem decidiu passar a data em Campinas (SP). Com 37,7ºC, registrados às 17h20 desta quinta-feira (24), a cidade alcançou o dia mais quente do ano, superando os 37,28°C contabi",
-      "category": "Mundo"
-    },
-    {
-      "title": "Acidente entre três veículos deixa dois mortos em MG",
-      "url": "https://g1.globo.com/mg/triangulo-mineiro/noticia/2026/12/24/acidente-entre-tres-veiculos-deixa-dois-mortos-em-mg.ghtml",
-      "source": "G1",
-      "region": "Brasil",
-      "publishedAt": "2026-12-24T21:31:53+00:00",
-      "summary": "Acidente aconteceu próximo a Guimarânia Redes Sociais/Reprodução Um acidente envolvendo três veículos deixou duas pessoas mortas nas proximidades do trevo de acesso a Guimarânia, no Alto Paranaíba. Uma criança que também estaria envolvida na ocorrência ainda não havia sido localizada até a última atualização do Corpo d",
-      "category": "Mundo"
-    },
-    {
-      "title": "Paraibana conhece policial que doou medula óssea e salvou sua vida após dois anos de espera: 'Foi um sonho realizado', diz mulher",
-      "url": "https://g1.globo.com/pb/paraiba/noticia/2026/12/24/paraibana-conhece-policial-que-doou-medula-ossea-e-salvou-sua-vida-apos-dois-anos-de-espera.ghtml",
-      "source": "G1",
-      "region": "Brasil",
-      "publishedAt": "2026-12-24T21:30:52+00:00",
-      "summary": "Paraibana conhece policial de SP que doou medula óssea e ajudou a salvar sua vida Há dois anos, a paraibana Jucinara Santos, de 27 anos, moradora de Juazeirinho, no interior da Paraíba, recebeu uma doação de medula óssea que mudou sua vida. Na época, ela não sabia quem era o homem responsável pelo transplante. O doador",
-      "category": "Mundo"
-    },
-    {
-      "title": "Rogério Mecânico, vereador de Mairinque, morre aos 50 anos",
-      "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/24/rogerio-mecanico-vereador-de-mairinque-morre-aos-50-anos.ghtml",
-      "source": "G1",
-      "region": "Brasil",
-      "publishedAt": "2026-12-24T21:30:29+00:00",
-      "summary": "Rogério Mecânico foi eleito vereador de Mairinque (SP) pelo Partido Renovação Democrática (PRD), em 2024 Câmara Municipal de Mairinque / Divulgação O vereador de Mairinque (SP) Rogério Constantino Peres, conhecido como Rogério Mecânico, morreu aos 50 anos nesta quinta-feira (24). Rogério estava internado no Instituto D",
-      "category": "Política"
-    },
-    {
-      "title": "Audiência do caso Benício será realizada em 21 de janeiro; Justiça vai decidir se rés irão a júri popular",
-      "url": "https://g1.globo.com/am/amazonas/noticia/2026/12/24/audiencia-do-caso-benicio-sera-realizada-em-21-de-janeiro-justica-vai-decidir-se-res-irao-a-juri-popular.ghtml",
-      "source": "G1",
-      "region": "Brasil",
-      "publishedAt": "2026-12-24T21:29:26+00:00",
-      "summary": "Benício Xavier de Freitas, de 6 anos, faleceu em hospital de Manaus. Arquivo pessoal A audiência de instrução e julgamento (AIJ) do processo sobre a morte de Benício Xavier de Freitas, de 6 anos, está marcada para o dia 21 de janeiro de 2027, em Manaus. A AIJ é o momento em que as versões das testemunhas e as duas rés ",
-      "category": "Saúde"
-    },
-    {
       "title": "Trump diz que decide nas \"próximas semanas\" eventual intervenção militar em Cuba",
       "url": "https://www.rtp.pt/noticias/mundo/trump-diz-que-decide-nas-proximas-semanas-eventual-intervencao-militar-em-cuba_n1787661",
       "source": "RTP Notícias",
@@ -108,33 +387,6 @@
       "publishedAt": "2026-12-24T21:29:19+00:00",
       "summary": "O Presidente dos Estados Unidos, Donald Trump, afirmou hoje que decidirá nas \"próximas semanas\" sobre a necessidade de uma intervenção militar em Cuba, num contexto de crescente tensão entre Washington e Havana.",
       "category": "Política"
-    },
-    {
-      "title": "Bairros de Teresina ficam sem água e energia após fortes ventos",
-      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/24/bairros-de-teresina-fortes-ventos.ghtml",
-      "source": "G1",
-      "region": "Brasil",
-      "publishedAt": "2026-12-24T21:28:47+00:00",
-      "summary": "Bairros de Teresina ficam sem água e energia após fortes ventos Reprodução Bairros de Teresina ficam sem água e energia após fortes ventos Reprodução Bairros de Teresina ficaram sem água e energia elétrica nesta quinta-feira (24), após os fortes ventos registrados na capital. Segundo a concessionária Águas de Teresina,",
-      "category": "Mundo"
-    },
-    {
-      "title": "Na véspera de Natal, queda de estrutura metálica interrompe linha de trem que liga SP ao Aeroporto de Guarulhos",
-      "url": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/24/na-vespera-de-natal-queda-de-estrutura-metalica-interrompe-linha-de-trem-que-liga-sp-ao-aeroporto-de-guarulhos.ghtml",
-      "source": "G1",
-      "region": "Brasil",
-      "publishedAt": "2026-12-24T21:27:59+00:00",
-      "summary": "Estrutura metálica caiu na Linha 13-Jade, da Trivia Trens, após fortes ventos na Zona Leste de SP. Reprodução A circulação de trens da Linha 13-Jade, que liga a capital paulista ao Aeroporto Internacional de Guarulhos, foi interrompida na tarde desta quinta-feira (24), véspera de Natal, após a queda de uma estrutura me",
-      "category": "Esportes"
-    },
-    {
-      "title": "Jornal inglês elege 100 melhores jogadoras de 2026, e Marta fica de fora; veja ranking",
-      "url": "https://www.cnnbrasil.com.br/esportes/futebol/futebol-internacional/jornal-ingles-elege-100-melhores-jogadoras-de-2026-e-marta-fica-de-fora-veja-ranking/",
-      "source": "CNN Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-24T21:27:07+00:00",
-      "summary": "Putellas, que assinou com London City Lionesses, é seguida por Khadija Shaw e Ewa Pajor nas primeiras posições",
-      "category": "Mundo"
     },
     {
       "title": "21h Pr Marcelo volta à ginjinha do Barreiro e fala do OE",
@@ -146,60 +398,6 @@
       "category": "Mundo"
     },
     {
-      "title": "Homem sai ileso após árvore cair sobre sua caminhonete e sua barraca",
-      "url": "https://www.cnnbrasil.com.br/internacional/homem-sai-ileso-apos-arvore-cair-sobre-sua-caminhonete-e-sua-barraca/",
-      "source": "CNN Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-24T21:16:24+00:00",
-      "summary": "Vítima acampava na Louisiana durante forte tempestade e precisou ser resgatada por amigos após estrutura ser atingida; apesar dos extensos danos materiais no veículo, o campista não sofreu nenhum ferimento durante o incidente",
-      "category": "Mundo"
-    },
-    {
-      "title": "As notícias das 21h",
-      "url": "https://observador.pt/programas/noticiario/as-noticias-das-21h-1855/",
-      "source": "Observador",
-      "region": "Portugal",
-      "publishedAt": "2026-12-24T21:14:19+00:00",
-      "summary": "As notícias na Rádio Observador. Aconteça o que acontecer.",
-      "category": "Mundo"
-    },
-    {
-      "title": "Papai Noel passa mal de calor durante evento de Natal em SC, recebe ajuda de visitantes e precisa de cadeira de rodas",
-      "url": "https://www.cnnbrasil.com.br/nacional/sul/sc/papai-noel-passa-mal-de-calor-durante-evento-de-natal-em-sc-recebe-ajuda-de-visitantes-e-precisa-de-cadeira-de-rodas/",
-      "source": "CNN Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-24T21:10:02+00:00",
-      "summary": "Homem aparece com dificuldades, enquanto visitantes tentam ajudá-lo; Defesa Civil de Santa Catarina alerta para temperaturas muito elevadas entre esta quinta-feira (24), véspera de Natal, e sábado (26), em todas as regiões do estado",
-      "category": "Clima"
-    },
-    {
-      "title": "Presidente do TRF-1 manda soltar ex-assessor do STJ denunciado por venda de decisões",
-      "url": "https://www.cnnbrasil.com.br/politica/presidente-do-trf-1-manda-soltar-ex-assessor-do-stj-denunciado-por-venda-de-decisoes/",
-      "source": "CNN Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-24T21:09:46+00:00",
-      "summary": "Preso desde março sob suspeita de tentar obstruir investigações, Márcio José Toledo Pinto terá de usar tornozeleira eletrônica",
-      "category": "Política"
-    },
-    {
-      "title": "Patriarca pede Natal \"mais humano\" alerta para produtividade",
-      "url": "https://observador.pt/2026/12/24/patriarca-de-lisboa-pede-que-todos-sejam-mais-humanos-e-alerta-para-a-regua-da-produtividade/",
-      "source": "Observador",
-      "region": "Portugal",
-      "publishedAt": "2026-12-24T21:09:03+00:00",
-      "summary": "O responsável pela diocese de Lisboa dirige uma particular atenção àqueles que vivem este Natal em situações de solidão",
-      "category": "Mundo"
-    },
-    {
-      "title": "Carlos Miguel faz campanha para Yuri Alberto jogar no Palmeiras: “Muro está baixo”",
-      "url": "https://www.cnnbrasil.com.br/esportes/futebol/carlos-miguel-faz-campanha-para-yuri-alberto-jogar-no-palmeiras-muro-esta-baixo/",
-      "source": "CNN Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-24T21:05:28+00:00",
-      "summary": "Goleiro do Palmeiras comentou post do atacante, que estará livre no mercado em janeiro; atleta abriu mão de R$ 19 milhões",
-      "category": "Economia"
-    },
-    {
       "title": "Voos cancelados causam impacto no Aeroporto Internacional de Guarulhos",
       "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/voos-cancelados-causam-impacto-no-aeroporto-internacional-de-guarulhos",
       "source": "Agência Brasil",
@@ -209,24 +407,6 @@
       "category": "Esportes"
     },
     {
-      "title": "“Abuse dos líquidos”: médico dá dicas para enfrentar calor durante a ceia de Natal",
-      "url": "https://www.cnnbrasil.com.br/saude/abuse-dos-liquidos-medico-da-dicas-para-enfrentar-calor-durante-a-ceia-de-natal/",
-      "source": "CNN Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-24T21:03:57+00:00",
-      "summary": "No CNN 360°, Ricardo Contesini orienta sobre hidratação, alimentação e quando buscar atendimento médico durante a onda de calor",
-      "category": "Saúde"
-    },
-    {
-      "title": "Rússia e Ucrânia trocam acusações de violação do cessar-fogo de Natal",
-      "url": "https://www.cnnbrasil.com.br/internacional/russia-e-ucrania-trocam-acusacoes-de-violacao-do-cessar-fogo-de-natal/",
-      "source": "CNN Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-24T20:58:56+00:00",
-      "summary": "Zelensky denuncia ataques com drones russos, mas afirma que maior parte da linha de frente permanece \"calma\"; não há registro de grandes ofensivas",
-      "category": "Cultura"
-    },
-    {
       "title": "Cidade de São Paulo registra a maior temperatura do ano: 36,9ᵒC",
       "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/cidade-de-sao-paulo-registra-maior-temperatura-do-ano-369c",
       "source": "Agência Brasil",
@@ -234,15 +414,6 @@
       "publishedAt": "2026-12-24T20:57:00+00:00",
       "summary": "A cidade de São Paulo registrou nesta quinta-feira (24) a temperatura mais alta do ano: 36,9ᵒC. A informação foi divulgada pela Defesa Civil estadual. O registro foi feito pela estação meteorológica de Interlagos. Em Mirante do Santana, que também registrou recorde para este ano, o termômetro registrou 36ᵒC. Notícias r",
       "category": "Mundo"
-    },
-    {
-      "title": "Autoridades dos EUA ampliam alertas de enchentes para cidades do leste do país",
-      "url": "https://www.cnnbrasil.com.br/internacional/autoridades-dos-eua-ampliam-alertas-de-enchentes-para-cidades-do-leste-do-pais/",
-      "source": "CNN Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-24T20:53:12+00:00",
-      "summary": "Serviço meteorológico mantém aviso para mais de cinco milhões de pessoas com risco elevado de alagamentos; acumulados no Nordeste e Meio-Atlântico superam a média de dezembro em diversas cidades americanas",
-      "category": "Clima"
     },
     {
       "title": "PGR pede que Fachin reassuma relatoria do caso Master",
@@ -270,15 +441,6 @@
       "publishedAt": "2026-12-24T20:44:49+00:00",
       "summary": "O patriarca de Jerusalém esteve esta quinta-feira na cidade de Belém, na Cisjordânia, para passar uma mensagem de paz e união. Mas no Natal, na Faixa de Gaza, a noite voltou a ser de ataques israelitas.",
       "category": "Mundo"
-    },
-    {
-      "title": "Trump diz que assinará lei que restringe exportação de chips avançados de IA",
-      "url": "https://www.cnnbrasil.com.br/economia/money/tecnologia/trump-diz-que-assinara-lei-que-restringe-exportacao-de-chips-avancados-de-ia/",
-      "source": "CNN Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-24T20:41:17+00:00",
-      "summary": "Medida aprovada pelo Congresso impõe restrições à exportação de chips avançados de inteligência artificial para países como China, Rússia e Irã",
-      "category": "Política"
     },
     {
       "title": "Cuba à espera. Cresce receio de intervenção militar norte-americana",
@@ -317,93 +479,12 @@
       "category": "Política"
     },
     {
-      "title": "Encomendas de Natal. Milhares de compras sobrecarregam distribuidores",
-      "url": "https://www.rtp.pt/noticias/pais/encomendas-de-natal-milhares-de-compras-sobrecarregam-distribuidores_v1787668",
-      "source": "RTP Notícias",
-      "region": "Portugal",
-      "publishedAt": "2026-12-24T20:31:50+00:00",
-      "summary": "Nesta altura do ano, milhares de encomendas sobrecarregam as distribuidoras. Houve um aumento de 40 por cento e uma contratação de mais trabalhadores para que tudo chegue a tempo e horas nesta época das festas.",
-      "category": "Clima"
-    },
-    {
-      "title": "Véspera de Natal. Lojas e mercados cheios para as últimas compras",
-      "url": "https://www.rtp.pt/noticias/pais/vespera-de-natal-lojas-e-mercados-cheios-para-as-ultimas-compras_v1787667",
-      "source": "RTP Notícias",
-      "region": "Portugal",
-      "publishedAt": "2026-12-24T20:28:49+00:00",
-      "summary": "É uma tradição dos portugueses: por todo o país, muitas pessoas aproveitaram até ao último minuto para fazer as ultimas compras de Natal.<br />",
-      "category": "Economia"
-    },
-    {
-      "title": "Cibersegurança. Vários ataques informáticos confirmados nos últimos dias",
-      "url": "https://www.rtp.pt/noticias/pais/ciberseguranca-varios-ataques-informaticos-confirmados-nos-ultimos-dias_v1787666",
-      "source": "RTP Notícias",
-      "region": "Portugal",
-      "publishedAt": "2026-12-24T20:26:49+00:00",
-      "summary": "Desde quarta-feira, foram confirmados vários ataques informáticos, desde Endesa, empresa de águas de Leiria, IKEA, ou o Banco Credibom.",
-      "category": "Economia"
-    },
-    {
-      "title": "Moraes reduz pena de homem que fez vídeos e sentou em sua cadeira no STF durante o 8/1",
-      "url": "https://www.cnnbrasil.com.br/politica/moraes-reduz-pena-de-homem-que-fez-videos-e-sentou-em-sua-cadeira-no-stf-durante-o-8-1/",
-      "source": "CNN Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-24T20:25:43+00:00",
-      "summary": "Condenado inicialmente a 14 anos de prisão, Aildo Francisco Lima teve a pena reduzida para nove anos e seis meses; número de casos revisados chega a 337",
-      "category": "Política"
-    },
-    {
-      "title": "20h Marcelo sobre OE aprovado: \"futuro deve ser previsível\"",
-      "url": "https://www.rtp.pt/noticias/noticiario-antena1/20h-marcelo-sobre-oe-aprovado-futuro-deve-ser-previsivel_a1_1787662",
-      "source": "RTP Notícias",
-      "region": "Portugal",
-      "publishedAt": "2026-12-24T20:18:04+00:00",
-      "summary": "",
-      "category": "Mundo"
-    },
-    {
       "title": "Plataforma P-79 atinge topo de produção diária de 180 mil barris",
       "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/plataforma-p-79-atinge-topo-de-producao-180-mil-barris",
       "source": "Agência Brasil",
       "region": "Brasil",
       "publishedAt": "2026-12-24T20:17:00+00:00",
       "summary": "A plataforma P-79 atingiu a marca de 180 mil barris de petróleo por dia, sua capacidade nominal de produção, nesta quarta-feira (23), segundo informou a Petrobras. A unidade está instalada no campo de Búzios, na Bacia de Santos, e extrai óleo da camada pré-sal. O topo de produção foi obtido com a entrada em operação do",
-      "category": "Mundo"
-    },
-    {
-      "title": "Olise deve deixar Bayern de Munique e assinar com Real Madrid em 2027, diz jornal",
-      "url": "https://www.cnnbrasil.com.br/esportes/futebol/futebol-internacional/olise-deve-deixar-bayern-de-munique-e-assinar-com-real-madrid-em-2027-diz-jornal/",
-      "source": "CNN Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-24T20:16:29+00:00",
-      "summary": "Jornalista Florian Plettenberg, do Skysport, indica que valores e complexidade podem adiar negócio para temporada 2027/28",
-      "category": "Clima"
-    },
-    {
-      "title": "Número de mortos em deslizamento de terra no sul do Peru sobe para 64",
-      "url": "https://www.cnnbrasil.com.br/internacional/numero-de-mortos-em-deslizamento-de-terra-no-sul-do-peru-sobe-para-64/",
-      "source": "CNN Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-24T20:16:08+00:00",
-      "summary": "Enxurrada de lama provocada pelas chuvas do El Niño atinge trecho da Rodovia Interoceânica e bloqueia o transporte regional",
-      "category": "Clima"
-    },
-    {
-      "title": "As notícias das 20h",
-      "url": "https://observador.pt/programas/noticiario/as-noticias-das-20h-2117/",
-      "source": "Observador",
-      "region": "Portugal",
-      "publishedAt": "2026-12-24T20:13:59+00:00",
-      "summary": "As notícias na Rádio Observador. Aconteça o que acontecer.",
-      "category": "Mundo"
-    },
-    {
-      "title": "Do Messias à árvore: quatro perguntas bíblicas sobre o Natal",
-      "url": "https://observador.pt/especiais/o-messias-prometido-a-arvore-de-natal-e-o-adolescente-jesus-quatro-perguntas-biblicas-sobre-o-natal/",
-      "source": "Observador",
-      "region": "Portugal",
-      "publishedAt": "2026-12-24T20:01:43+00:00",
-      "summary": "Na \"Adoração dos Magos\" (1828), Domingos Sequeira retrata a grande comitiva dos magos do Oriente a chegar junto de Jesus e dos seus pais",
       "category": "Mundo"
     },
     {
@@ -416,42 +497,6 @@
       "category": "Clima"
     },
     {
-      "title": "Bolívia. Um morto e 26 resgatados após 44 horas numa mina",
-      "url": "https://observador.pt/2026/12/24/um-mineiro-morto-e-26-resgatados-apos-44-horas-presos-numa-mina-de-ouro-inundada-na-bolivia/",
-      "source": "Observador",
-      "region": "Portugal",
-      "publishedAt": "2026-12-24T19:58:33+00:00",
-      "summary": "O resgate foi concluído depois de mergulhadores militares entrarem no túnel inundado e localizarem os trabalhadores",
-      "category": "Mundo"
-    },
-    {
-      "title": "Duplo sismo terá provocado quase 35 mil mortos na Venezuela",
-      "url": "https://observador.pt/2026/12/24/estudo-admite-que-duplo-sismo-de-junho-tera-provocado-quase-35-000-mortos-na-venezuela/",
-      "source": "Observador",
-      "region": "Portugal",
-      "publishedAt": "2026-12-24T19:54:11+00:00",
-      "summary": "O duplo sismo de junho na Venezuela causou cerca de 35.000 mortos, segundo um estudo probabilístico de uma entidade privada. Balanço oficial aponta para 6.500 mortos.",
-      "category": "Mundo"
-    },
-    {
-      "title": "Primeiro-ministro israelita diz que ainda não foram alcançados objetivos da ofensiva em Gaza",
-      "url": "https://www.rtp.pt/noticias/mundo/primeiro-ministro-israelita-diz-que-ainda-nao-foram-alcancados-objetivos-da-ofensiva-em-gaza_n1787658",
-      "source": "RTP Notícias",
-      "region": "Portugal",
-      "publishedAt": "2026-12-24T19:28:59+00:00",
-      "summary": "O primeiro-ministro israelita, Gadi Eisenkot, afirmou hoje que Israel ainda não alcançou os objetivos da ofensiva militar na Faixa de Gaza, iniciada há mais de três anos, e que a \"vitória\" continua por alcançar.",
-      "category": "Política"
-    },
-    {
-      "title": "Atleta Tiago Luís Pereira reforça FC Barcelona",
-      "url": "https://observador.pt/2026/12/24/tiago-luis-pereira-bronze-no-triplo-nos-mundiais-indoor-reforca-fc-barcelona/",
-      "source": "Observador",
-      "region": "Portugal",
-      "publishedAt": "2026-12-24T19:20:29+00:00",
-      "summary": "Tiago Luís Pereira, medalha de bronze no triplo salto nos Mundiais em pista curta de 2024, foi anunciado como reforço da equipa de atletismo do FC Barcelona.",
-      "category": "Esportes"
-    },
-    {
       "title": "Ondas de calor são desastres silenciosos, alerta pesquisadora",
       "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/ondas-de-calor-sao-desastres-silenciosos-alerta-pesquisadora",
       "source": "Agência Brasil",
@@ -459,51 +504,6 @@
       "publishedAt": "2026-12-24T19:16:00+00:00",
       "summary": "Longe da praia, o vendedor ambulante Selmir Cerqueira sente no corpo os efeitos da onda de calor extremo que atinge o Rio de Janeiro e parte do país nesta véspera de Natal (24). Em uma das esquinas do centro da cidade, ele improvisa uma lona para ter sombra ao lado da barraquinha na qual vende alguns alimentos e bebida",
       "category": "Ciência & Tech"
-    },
-    {
-      "title": "Na ginginha, Marcelo faz “brinde especial\" a Seguro",
-      "url": "https://observador.pt/2026/12/24/marcelo-cumpre-tradicao-da-ginjinha-no-barreiro-e-faz-brinde-especial-a-antonio-jose-seguro/",
-      "source": "Observador",
-      "region": "Portugal",
-      "publishedAt": "2026-12-24T19:13:18+00:00",
-      "summary": "Num balaço que garante ser \"não político\" e apenas \"pessoal\", Marcelo Rebelo de Sousa destacou o regresso ao ensino",
-      "category": "Mundo"
-    },
-    {
-      "title": "As notícias das 19h",
-      "url": "https://observador.pt/programas/noticiario/as-noticias-das-19h-2257/",
-      "source": "Observador",
-      "region": "Portugal",
-      "publishedAt": "2026-12-24T19:13:08+00:00",
-      "summary": "As notícias na Rádio Observador. Aconteça o que acontecer.",
-      "category": "Mundo"
-    },
-    {
-      "title": "Três arguidos em operação de combate ao narcotráfico",
-      "url": "https://observador.pt/2026/12/24/operacao-da-pj-resulta-em-tres-arguidos-e-apreensoes-de-logistica-para-narcotrafico/",
-      "source": "Observador",
-      "region": "Portugal",
-      "publishedAt": "2026-12-24T19:07:32+00:00",
-      "summary": "Uma operação policial de combate às redes de apoio logístico ao narcotráfico marítimo resultou na constituição de três arguidos e na apreensão de uma embarcação e combustível.",
-      "category": "Economia"
-    },
-    {
-      "title": "Irão rejeita envolvimento em ciberataques contra França",
-      "url": "https://observador.pt/2026/12/24/irao-rejeita-envolvimento-em-ciberataques-contra-franca/",
-      "source": "Observador",
-      "region": "Portugal",
-      "publishedAt": "2026-12-24T18:55:42+00:00",
-      "summary": "O presidente do Irão rejeitou qualquer envolvimento do seu país nos ciberataques contra França, durante uma conversa com Emmanuel Macron.",
-      "category": "Política"
-    },
-    {
-      "title": "Países Baixos proíbem venda de óculos com câmara da Meta",
-      "url": "https://observador.pt/2026/12/24/paises-baixos-proibem-venda-dos-oculos-com-camara-da-meta-por-violacao-da-privacidade-empresa-dona-do-facebook-anunciou-que-vai-recorrer/",
-      "source": "Observador",
-      "region": "Portugal",
-      "publishedAt": "2026-12-24T18:48:22+00:00",
-      "summary": "A empresa de Mark Zuckerberg já anunciou que irá recorrer da decisão do Tribunal Distrital de Amesterdão",
-      "category": "Política"
     },
     {
       "title": "Anvisa manda recolher alvejante, esmaltes e finalizador de cabelo",
