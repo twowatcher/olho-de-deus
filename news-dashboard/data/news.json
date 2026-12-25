@@ -1,437 +1,482 @@
 {
-  "updatedAt": "2026-12-25T10:21:55.493915+00:00",
+  "updatedAt": "2026-12-25T17:41:50.795391+00:00",
   "items": [
     {
-      "title": "As notícias das 10h",
-      "url": "https://observador.pt/programas/noticiario/as-noticias-das-10h-2566/",
+      "title": "VÍDEOS: Jornal do Acre 1ª Edição desta sexta-feira, 25 de dezembro de 2026",
+      "url": "https://g1.globo.com/ac/acre/playlist/videos-jornal-do-acre-1-edicao-desta-sexta-feira-25-de-dezembro-de-2026.ghtml",
+      "source": "G1",
+      "region": "Brasil",
+      "publishedAt": "2026-12-25T17:36:57+00:00",
+      "summary": "",
+      "category": "Mundo"
+    },
+    {
+      "title": "PSP abate javali em rua de Famalicão por risco à segurança",
+      "url": "https://observador.pt/2026/12/25/psp-abate-javali-em-rua-de-famalicao-que-constituia-potencial-perigo-para-a-seguranca/",
       "source": "Observador",
       "region": "Portugal",
-      "publishedAt": "2026-12-25T10:17:31+00:00",
+      "publishedAt": "2026-12-25T17:34:25+00:00",
+      "summary": "A PSP abateu um javali avistado na via pública em Famalicão por ser um \"potencial perigo para a segurança dos cidadãos\" e após ter esgotado as \"alternativas viáveis para a sua remoção em segurança\".",
+      "category": "Mundo"
+    },
+    {
+      "title": "VÍDEOS: EPTV 1 Sul de Minas de sexta-feira, 25 de dezembro de 2026",
+      "url": "https://g1.globo.com/mg/sul-de-minas/edicao/2026/12/25/videos-eptv-1-sul-de-minas-de-sexta-feira-25-de-dezembro-de-2026.ghtml",
+      "source": "G1",
+      "region": "Brasil",
+      "publishedAt": "2026-12-25T17:34:06+00:00",
+      "summary": "",
+      "category": "Mundo"
+    },
+    {
+      "title": "Rio Paraguai atinge nível recorde em Assunção",
+      "url": "https://observador.pt/2026/12/25/rio-paraguai-atinge-nivel-recorde-em-assuncao-devido-as-chuvas-do-el-nino-declarado-estado-de-catastrofe-climatica/",
+      "source": "Observador",
+      "region": "Portugal",
+      "publishedAt": "2026-12-25T17:28:08+00:00",
+      "summary": "O rio Paraguai atingiu nível recorde de 9 metros, na capital do país, durante a noite de quinta-feira. Foi decretado o estado de \"catástrofe climática\" no país.",
+      "category": "Mundo"
+    },
+    {
+      "title": "17h Patriarca de Lisboa alerta para aumento de situações de pobreza na capital",
+      "url": "https://www.rtp.pt/noticias/noticiario-antena1/17h-patriarca-de-lisboa-alerta-para-aumento-de-situacoes-de-pobreza-na-capital_a1_1787745",
+      "source": "RTP Notícias",
+      "region": "Portugal",
+      "publishedAt": "2026-12-25T17:26:03+00:00",
+      "summary": "",
+      "category": "Mundo"
+    },
+    {
+      "title": "\"Risco de escalada\". Finlândia terá abatido míssil russo",
+      "url": "https://observador.pt/2026/12/25/risco-de-escalada-real-presidente-da-finlandia-diz-que-objeto-abatido-sera-missil-de-cruzeiro-russo-nato-condena-incidente-perigoso/",
+      "source": "Observador",
+      "region": "Portugal",
+      "publishedAt": "2026-12-25T17:25:01+00:00",
+      "summary": "Presidente da Finlândia, Alexander Stubb, convocou uma conferência de imprensa no dia de Natal para alertar para \"escalada perigosa\"",
+      "category": "Política"
+    },
+    {
+      "title": "Jovem é morto queimado em briga de reeducandos em unidade educacional, em João Pessoa",
+      "url": "https://g1.globo.com/pb/paraiba/noticia/2026/12/25/jovem-e-morto-queimado-em-briga-de-reeducandos-em-unidade-educacional-em-joao-pessoa.ghtml",
+      "source": "G1",
+      "region": "Brasil",
+      "publishedAt": "2026-12-25T17:23:04+00:00",
+      "summary": "Jovem é morto queimado em briga de reeducandos em unidade educacional, em João Pessoa Google Um jovem de 18 anos, que não teve a identidade divulgada, foi morto queimado durante uma briga de reeducandos no Centro Educacional do Jovem (CEJ), localizado no bairro de Mangabeira, em João Pessoa, na tarde desta sexta-feira ",
+      "category": "Mundo"
+    },
+    {
+      "title": "Piloto morre ao ter moto atingida por carro e ser arremessado contra o para-brisa na Rodovia Anhanguera",
+      "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/25/piloto-morre-ao-ter-moto-atingida-por-carro-e-ser-arremessado-contra-o-para-brisa-na-rodovia-anhanguera.ghtml",
+      "source": "G1",
+      "region": "Brasil",
+      "publishedAt": "2026-12-25T17:22:26+00:00",
+      "summary": "Piloto morreu após sua moto ser atingida por um carro na Rodovia Anhanguera (SP-330), em Jundiaí (SP), na madrugada do feriado de Natal Portal CCM - Artesp/Divulgação Um piloto morreu após sua moto ser atingida por um carro na Rodovia Anhanguera (SP-330), em Jundiaí (SP), na madrugada do feriado de Natal, nesta sexta-f",
+      "category": "Cultura"
+    },
+    {
+      "title": "Helicóptero registra resgate de grupo de turistas em situação de perigo no mar do litoral de SP; VEJA",
+      "url": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/25/helicoptero-registra-resgate-de-grupo-de-turistas-em-situacao-de-perigo-no-mar-do-litoral-de-sp-veja.ghtml",
+      "source": "G1",
+      "region": "Brasil",
+      "publishedAt": "2026-12-25T17:18:59+00:00",
+      "summary": "Vídeo mostra resgate de turistas do mar no litoral de SP Um grupo de turistas, com idade entre 12 e 55 anos, precisou ser resgatado do mar de Guarujá, no litoral de São Paulo, após entrar em situação de perigo na água. Imagens feitas por um helicóptero e divulgadas pelo Grupamento de Bombeiros Marítimo (GBMar) mostram ",
+      "category": "Mundo"
+    },
+    {
+      "title": "'Neste Natal, falta alguém à mesa': campanha no AP alerta para o desaparecimento de pessoas",
+      "url": "https://g1.globo.com/ap/amapa/noticia/2026/12/25/neste-natal-falta-alguem-a-mesa-campanha-no-ap-alerta-para-o-desaparecimento-de-pessoas.ghtml",
+      "source": "G1",
+      "region": "Brasil",
+      "publishedAt": "2026-12-25T17:16:43+00:00",
+      "summary": "Campanha da Polícia Civil do Amapá alerta para o desaparecimento de pessoas Polícia Civil/Divulgação O momento de comunhão que marca as celebrações de Natal contrasta, para algumas famílias, com a dor da saudade e a incerteza sobre o paradeiro de entes queridos desaparecidos. O espaço ocupado na ceia por essas pessoas ",
+      "category": "Ciência & Tech"
+    },
+    {
+      "title": "Rei Charles III faz apelo para que IA não 'ofusque' qualidades humanas",
+      "url": "https://g1.globo.com/mundo/noticia/2026/12/25/charles-ia.ghtml",
+      "source": "G1",
+      "region": "Brasil",
+      "publishedAt": "2026-12-25T17:15:24+00:00",
+      "summary": "Papa Leão XIV faz alerta sobre IA e guerras globais O rei Charles III fez um apelo nesta sexta-feira (25) para que os avanços tecnológicos não \"ofusquem\" a humanidade das pessoas em sua tradicional mensagem de Natal, na qual mencionou as mudanças provocadas pela inteligência artificial (IA) e as preocupações geradas po",
+      "category": "Ciência & Tech"
+    },
+    {
+      "title": "As notícias das 17h",
+      "url": "https://observador.pt/programas/noticiario/as-noticias-das-17h-2371/",
+      "source": "Observador",
+      "region": "Portugal",
+      "publishedAt": "2026-12-25T17:14:40+00:00",
       "summary": "As notícias na Rádio Observador. Aconteça o que acontecer.",
       "category": "Mundo"
     },
     {
-      "title": "Onda de calor: saiba reconhecer os sinais de insolação e o que fazer",
-      "url": "https://g1.globo.com/saude/noticia/2026/12/25/insolacao-calor.ghtml",
+      "title": "Psicóloga morre após carro capotar na BR-364",
+      "url": "https://g1.globo.com/go/goias/noticia/2026/12/25/psicologa-morre-apos-carro-capotar-na-br-364.ghtml",
       "source": "G1",
       "region": "Brasil",
-      "publishedAt": "2026-12-25T10:16:09+00:00",
-      "summary": "Altas temperaturas atingem grande parte do Brasil e acendem alerta para riscos à saúde. Saiba reconhecer os sintomas, como agir e quais cuidados ajudam a prevenir problemas.Uma onda de calor atinge grande parte do Brasil neste Natal, com temperaturas que podem ficar até 5 °C acima da média para esta época do ano. O Ins",
-      "category": "Saúde"
-    },
-    {
-      "title": "10h Operação Natal da GNR já contabiliza 9 mortos",
-      "url": "https://www.rtp.pt/noticias/noticiario-antena1/10h-operacao-natal-da-gnr-ja-contabiliza-9-mortos_a1_1787711",
-      "source": "RTP Notícias",
-      "region": "Portugal",
-      "publishedAt": "2026-12-25T10:16:02+00:00",
-      "summary": "",
+      "publishedAt": "2026-12-25T17:14:26+00:00",
+      "summary": "Psicóloga morre após carro capotar na BR-364 A psicóloga Jennifer Rodrigues de Araújo, de 24 anos, morreu após o carro que ela estava capotar na BR-364, em Jataí, no sudoeste de Goiás. O acidente aconteceu na noite de quarta-feira (23), por volta das 21h37, no km 194 da rodovia. ✅ Clique e siga o canal do g1 GO no What",
       "category": "Mundo"
     },
     {
-      "title": "RD Congo. Mais de 100 mortos após chuvas torrenciais em Kinshasa",
-      "url": "https://www.rtp.pt/noticias/mundo/rd-congo-mais-de-100-mortos-apos-chuvas-torrenciais-em-kinshasa_n1787710",
-      "source": "RTP Notícias",
-      "region": "Portugal",
-      "publishedAt": "2026-12-25T10:14:14+00:00",
-      "summary": "Pelo menos 115 pessoas morreram e 12 estão desaparecidas após as chuvas torrenciais que atingiram a capital congolesa nos últimos dias. A informação foi confirmada por um porta-voz do Governo congolês na noite de quinta-feira.",
-      "category": "Política"
-    },
-    {
-      "title": "Taty Girl, Pablo, Pagode do Gil e mais: veja a agenda cultural do fim de semana na Paraíba",
-      "url": "https://g1.globo.com/pb/paraiba/noticia/2026/12/25/veja-a-agenda-cultural-do-fim-de-semana-na-paraiba.ghtml",
-      "source": "G1",
-      "region": "Brasil",
-      "publishedAt": "2026-12-25T10:03:12+00:00",
-      "summary": "Pagode do Gil grava DVD em Cabedelo, na Grande João Pessoa Divulgação A agenda cultural do “Qual a Boa?” reúne shows, espetáculos teatrais, apresentações musicais e eventos gratuitos na Paraíba nesta sexta-feira (25), sábado (26) e domingo (27). ✅ Clique aqui para seguir o canal do g1 PB no WhatsApp Entre os destaques ",
-      "category": "Cultura"
-    },
-    {
-      "title": "Transporte coletivo de Palmas terá escala de domingo nesta sexta-feira (25) e em 1º de janeiro",
-      "url": "https://g1.globo.com/to/tocantins/noticia/2026/12/25/transporte-coletivo-de-palmas-tera-escala-de-domingo-nesta-sexta-feira-25-e-em-1o-de-janeiro.ghtml",
-      "source": "G1",
-      "region": "Brasil",
-      "publishedAt": "2026-12-25T10:02:16+00:00",
-      "summary": "Transporte coletivo de Palmas terá escala normal no Natal e no Ano-Novo O transporte coletivo de Palmas vai operar com escala de domingo nesta sexta-feira (25), feriado de Natal, e no dia 1º de janeiro de 2027, feriado de Ano Novo. Nos dois dias, os passageiros poderão utilizar os ônibus gratuitamente. 📱 Clique aqui pa",
-      "category": "Mundo"
-    },
-    {
-      "title": "Natal longe de casa: brasileiros contam como celebram no inverno europeu e lidam com a saudade da família",
-      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/25/natal-longe-de-casa-brasileiros-contam-como-celebram.ghtml",
-      "source": "G1",
-      "region": "Brasil",
-      "publishedAt": "2026-12-25T10:01:01+00:00",
-      "summary": "Brasileiros comentam sobre celebrar Natal longe de casa Reprodução (Arquivo pessoal) Celebrar o Natal longe da família é uma realidade para muitos dos mais de 5 milhões de brasileiros que vivem no exterior, segundo o Ministério das Relações Exteriores. Entre eles estão dois teresinenses que moram na Europa e encontrara",
-      "category": "Economia"
-    },
-    {
-      "title": "De eclipse solar a chuva de meteoros: veja os fenômenos previstos no céu de Campinas em 2027",
-      "url": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/25/de-eclipse-solar-a-chuva-de-meteoros-veja-os-fenomenos-previstos-no-ceu-de-campinas-em-2027.ghtml",
-      "source": "G1",
-      "region": "Brasil",
-      "publishedAt": "2026-12-25T10:00:54+00:00",
-      "summary": "Veja os fenômenos previstos no céu de Campinas em 2027 O céu da região de Campinas (SP) terá diferentes atrações astronômicas em 2027. Entre os destaques estão um eclipse solar parcial em fevereiro, encontros entre planetas e chuvas de meteoros, como as Eta Aquáridas, uma das melhores oportunidades de observação do ano",
-      "category": "Clima"
-    },
-    {
-      "title": "VÍDEO: Grupo de amigos do Acre viaja mais de 4 mil km de carro em 15 dias para passar o Natal em Gramado",
-      "url": "https://g1.globo.com/ac/acre/noticia/2026/12/25/video-grupo-de-amigos-do-acre-viaja-mais-de-4-mil-km-de-carro-em-15-dias-para-passar-o-natal-em-gramado.ghtml",
-      "source": "G1",
-      "region": "Brasil",
-      "publishedAt": "2026-12-25T10:00:01+00:00",
-      "summary": "Amigos do Acre viajam mais de 4 mil km de carro para passar o Natal em Gramado 🎄❄️O que começou como uma conversa na ceia de Natal do ano passado se concretizou em uma viagem de 4,2 mil km pelas estradas brasileiras. É que um grupo de amigos e familiares saiu de Rio Branco no dia 8 de dezembro e percorreu sete estados ",
-      "category": "Mundo"
-    },
-    {
-      "title": "Nove mortos nas estradas portuguesas na primeira semana da Operação Natal e Ano Novo",
-      "url": "https://www.rtp.pt/noticias/pais/nove-mortos-nas-estradas-portuguesas-na-primeira-semana-da-operacao-natal-e-ano-novo_n1787708",
-      "source": "RTP Notícias",
-      "region": "Portugal",
-      "publishedAt": "2026-12-25T09:50:17+00:00",
-      "summary": "Os acidentes rodoviários fizeram mais duas vítimas nas últimas 24 horas, elevando para nove o número de mortos na estrada, indicou a GNR.",
-      "category": "Mundo"
-    },
-    {
-      "title": "Natal na Paraíba: conheça histórias de quem dedica a data a ajudar o próximo",
-      "url": "https://g1.globo.com/pb/paraiba/noticia/2026/12/25/natal-na-paraiba-conheca-historias-de-quem-dedica-a-data-a-ajudar-o-proximo.ghtml",
-      "source": "G1",
-      "region": "Brasil",
-      "publishedAt": "2026-12-25T09:46:41+00:00",
-      "summary": "Fraternidade Irmãos de Francisco, em Campina Grande Reprodução / Fraternidade Irmãos de Francisco O Natal carrega o significado de partilha, cuidado e encontro. Na Paraíba, esses gestos também ganham forma em iniciativas que transformam a solidariedade em refeições, alimentos e acolhimento. Em Campina Grande, uma frate",
-      "category": "Mundo"
-    },
-    {
-      "title": "Candidato dos Estudantes favorito na Sérvia",
-      "url": "https://observador.pt/2026/12/25/candidato-dos-estudantes-favorito-na-servia/",
-      "source": "Observador",
-      "region": "Portugal",
-      "publishedAt": "2026-12-25T09:45:13+00:00",
-      "summary": "A Lista dos Estudantes, que ainda não assumiu o Governo da Sérvia, apoia Radomir Saicic, professor de Química Orgânica na Universidade de Belgrado. As eleições presidenciais acontecem no domingo.",
-      "category": "Política"
-    },
-    {
-      "title": "Almoço de Natal: veja alerta de médico para excessos e saiba como evitar problemas digestivos",
-      "url": "https://www.cnnbrasil.com.br/saude/almoco-de-natal-veja-alerta-de-medico-para-excessos-e-saiba-como-evitar-problemas-digestivos/",
+      "title": "El Niño: Defesa Civil orienta como se proteger do calor e dos temporais no verão; veja a previsão para cada região",
+      "url": "https://www.cnnbrasil.com.br/nacional/brasil/el-nino-defesa-civil-orienta-como-se-proteger-do-calor-e-dos-temporais-no-verao-veja-a-previsao-para-cada-regiao/",
       "source": "CNN Brasil",
       "region": "Brasil",
-      "publishedAt": "2026-12-25T09:43:13+00:00",
-      "summary": "Danilo Munhóz orienta sobre alimentação equilibrada, hidratação e mastigação adequada para evitar problemas digestivos nas festas de final de ano",
-      "category": "Saúde"
-    },
-    {
-      "title": "Greves afetam recolha de lixo em Lisboa",
-      "url": "https://observador.pt/2026/12/25/greves-afetam-recolha-de-lixo-em-lisboa/",
-      "source": "Observador",
-      "region": "Portugal",
-      "publishedAt": "2026-12-25T09:36:11+00:00",
-      "summary": "A Câmara de Lisboa anunciou um plano de contingência, com 55 grandes contentores distribuídos pelas freguesias da cidade, para que as pessoas possam depositar os resíduos.",
-      "category": "Política"
-    },
-    {
-      "title": "Tigerman volta com \"Fuck Christmas, I got the blues\"",
-      "url": "https://observador.pt/2026/12/25/the-legendary-tigerman-volta-ao-zdb-com-fuck-christmas-i-got-the-blues/",
-      "source": "Observador",
-      "region": "Portugal",
-      "publishedAt": "2026-12-25T09:34:17+00:00",
-      "summary": "Paulo Furtado fez pela primeira vez este concerto no dia 25 de dezembro de 1999. O espetáculo foi conquistando público, que esgota consecutiva e anualmente uma ou mais datas.",
-      "category": "Mundo"
-    },
-    {
-      "title": "Américo Aguiar pede atenção aos que precisam de ser cuidados",
-      "url": "https://observador.pt/2026/12/25/cardeal-americo-aguiar-pede-atencao-aos-que-precisam-de-ser-cuidados-no-natal/",
-      "source": "Observador",
-      "region": "Portugal",
-      "publishedAt": "2026-12-25T09:30:10+00:00",
-      "summary": "Setúbal, 25 dez 2026 (Lusa) -- O cardeal Américo Aguiar, bispo de Setúbal, pediu hoje aos fiéis católicos, na mensagem de Natal, que ajudem quem precisa e apelou à tolerância e gratidão.",
-      "category": "Mundo"
-    },
-    {
-      "title": "Japão dá luz verde a Orçamento com gastos recorde com Defesa",
-      "url": "https://observador.pt/2026/12/25/governo-do-japao-da-luz-verde-a-orcamento-com-gastos-recorde-em-defesa/",
-      "source": "Observador",
-      "region": "Portugal",
-      "publishedAt": "2026-12-25T09:30:03+00:00",
-      "summary": "A primeira-ministra conservadora, Sanae Takaichi, tem defendido, como um dos seus principais compromissos, planos para estimular a economia japonesa, que enfrenta décadas de estagnação.",
-      "category": "Economia"
-    },
-    {
-      "title": "Cinco pessoas condenadas por incêndio que matou 23 crianças",
-      "url": "https://observador.pt/2026/12/25/tailandia-condena-cinco-pessoas-por-incendio-em-autocarro-que-matou-23-criancas/",
-      "source": "Observador",
-      "region": "Portugal",
-      "publishedAt": "2026-12-25T09:26:39+00:00",
-      "summary": "Foi o pior acidente rodoviário da última década no país asiático. Os corpos das vítimas estavam tão carbonizados que não foi inicialmente possível confirmar o número exato de mortos.",
+      "publishedAt": "2026-12-25T17:08:12+00:00",
+      "summary": "Prognóstico indica temperaturas acima da média em quase todo o Brasil até março e mais chuva no Sudeste e no Sul",
       "category": "Clima"
     },
     {
-      "title": "Cinco urgências de ginecologia e obstetrícia encerradas no dia de Natal",
-      "url": "https://www.rtp.pt/noticias/pais/cinco-urgencias-de-ginecologia-e-obstetricia-encerradas-no-dia-de-natal_n1787707",
-      "source": "RTP Notícias",
-      "region": "Portugal",
-      "publishedAt": "2026-12-25T09:24:54+00:00",
-      "summary": "De acordo com a informação disponível na página do Serviço Nacional de Saúde, estão encerradas as urgências de ginecologia e obstetrícia de Portimão, Portalegre, Santarém, Abrantes e Caldas da Rainha.",
-      "category": "Saúde"
-    },
-    {
-      "title": "Trabalhadores do handling arrancam greve até final do ano",
-      "url": "https://observador.pt/2026/12/25/trabalhadores-do-handling-da-ryanair-arrancam-greve-ate-final-do-ano/",
-      "source": "Observador",
-      "region": "Portugal",
-      "publishedAt": "2026-12-25T09:23:57+00:00",
-      "summary": "Estes trabalhadores decidiram avançar para a greve, acusando a companhia aérea de recusar aumentar os salários e outras componentes remuneratórias acima de 2%.",
-      "category": "Mundo"
-    },
-    {
-      "title": "China anuncia reforço da despesa social em 2027",
-      "url": "https://observador.pt/2026/12/25/china-anuncia-reforco-da-despesa-social-em-2027-face-a-fraqueza-do-consumo/",
-      "source": "Observador",
-      "region": "Portugal",
-      "publishedAt": "2026-12-25T09:23:27+00:00",
-      "summary": "A China deverá terminar 2026 marcada pela fraqueza do consumo interno e por uma crise imobiliária que continua a agravar-se. Apoios para recém-licenciados, jovens casais e pensionistas aumentam.",
-      "category": "Mundo"
-    },
-    {
-      "title": "9h GNR contabiliza 9 mortos na Operação Natal",
-      "url": "https://www.rtp.pt/noticias/noticiario-antena1/9h-gnr-contabiliza-9-mortos-na-operacao-natal_a1_1787706",
-      "source": "RTP Notícias",
-      "region": "Portugal",
-      "publishedAt": "2026-12-25T09:19:02+00:00",
-      "summary": "",
-      "category": "Mundo"
-    },
-    {
-      "title": "O clube que chegou à Liga dos Campeões de desporto adaptado",
-      "url": "https://observador.pt/especiais/o-pequeno-clube-que-chegou-a-liga-dos-campeoes-no-desporto-adaptado/",
-      "source": "Observador",
-      "region": "Portugal",
-      "publishedAt": "2026-12-25T09:18:17+00:00",
-      "summary": "Criado para atletas cegos, o goalball mistura destreza, concentração e resistência física. Em Lisboa, o Clube Atlético e Cultural nasceu com o 25 de abril e continua a revolucionar na modalidade.",
-      "category": "Esportes"
-    },
-    {
-      "title": "A mãe tem um namorado novo. Como preparar as crianças?",
-      "url": "https://observador.pt/especiais/a-mae-tem-um-namorado-novo-como-preparar-as-criancas-quando-apresentar-aos-filhos-sera-que-o-pai-vai-ficar-triste/",
-      "source": "Observador",
-      "region": "Portugal",
-      "publishedAt": "2026-12-25T09:18:15+00:00",
-      "summary": "Não há um momento certo ou uma situação ideal para apresentar um novo namorado ou namorada aos filhos. Mas há cuidados que podem fazer a diferença e ajudar na adaptação.",
-      "category": "Mundo"
-    },
-    {
-      "title": "9h. Ucrânia. Em pleno cessar-fogo, 4 pessoas ficaram feridas",
-      "url": "https://observador.pt/programas/noticiario/as-noticias-das-9h-2572/",
-      "source": "Observador",
-      "region": "Portugal",
-      "publishedAt": "2026-12-25T09:14:03+00:00",
-      "summary": "Feridas na sequência de ataques em Zaporíjia. Foram usados drones, artilharia e um míssil. Ficaram danificadas casas, apartamentos e veículos. Um ataque durante o último dia do cessar-fogo de Natal.",
-      "category": "Mundo"
-    },
-    {
-      "title": "Voadora em shopping: polícia pede imagens e busca casal filmado brigando com criança",
-      "url": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/25/voadora-em-shopping-policia-pede-imagens-e-busca-casal-filmado-brigando-com-crianca.ghtml",
-      "source": "G1",
+      "title": "Sarney apresenta melhora, está consciente, mas segue na UTI em SP",
+      "url": "https://www.cnnbrasil.com.br/politica/ex-presidente-jose-sarney-apresenta-melhora-esta-consciente-mas-segue-na-uti/",
+      "source": "CNN Brasil",
       "region": "Brasil",
-      "publishedAt": "2026-12-25T09:10:52+00:00",
-      "summary": "Mulher leva voadora após filmar casal agredindo criança em shopping A Polícia Civil solicitou acesso às imagens das câmeras de monitoramento do Brisamar Shopping, em São Vicente, no litoral de São Paulo, onde uma mulher de 51 anos afirmou ter levado uma voadora e socos após filmar um casal que, segundo ela, agrediu uma",
-      "category": "Mundo"
+      "publishedAt": "2026-12-25T17:07:09+00:00",
+      "summary": "Ex-presidente de 96 anos foi trazido ao Hospital Sírio-Libanês, em São Paulo, para tratar uma broncopneumonia e infecção urinária",
+      "category": "Política"
     },
     {
-      "title": "Pés humanos e partes de pernas são encontrados dentro de tambor em aterro de SP",
-      "url": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/25/pes-humanos-e-partes-de-pernas-sao-encontrados-dentro-de-tambor-em-aterro-de-sp.ghtml",
-      "source": "G1",
+      "title": "Ações caem no Japão e na China com tensões sobre exportação de chips de IA",
+      "url": "https://www.cnnbrasil.com.br/economia/money/mercado/acoes-caem-no-japao-e-na-china-no-pregao-de-natal/",
+      "source": "CNN Brasil",
       "region": "Brasil",
-      "publishedAt": "2026-12-25T09:10:05+00:00",
-      "summary": "Membros humanos foram encontrados em aterro em Itariri (SP) Polícia Militar Partes de pernas e pés humanos foram encontradas dentro de um tambor no aterro municipal de Itariri, no interior de São Paulo. Segundo a Polícia Militar (PM), havia cerca de 15 segmentos de membros inferiores no recipiente. A Polícia Civil inve",
-      "category": "Cultura"
-    },
-    {
-      "title": "Perito aponta possíveis causas do desabamento de piscina em prédio no litoral de SP",
-      "url": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/25/perito-aponta-possiveis-causas-do-desabamento-de-piscina-em-predio-no-litoral-de-sp.ghtml",
-      "source": "G1",
-      "region": "Brasil",
-      "publishedAt": "2026-12-25T09:09:28+00:00",
-      "summary": "Piscina de prédio desaba e forma 'cachoeira' no litoral de SP Falhas no projeto estrutural, problemas na execução da obra e possíveis deficiências durante o teste de carga estão entre as hipóteses levantadas por um engenheiro e perito judicial ouvido pelo g1 sobre as possíveis causas do desabamento de uma piscina em um",
+      "publishedAt": "2026-12-25T17:06:28+00:00",
+      "summary": "Proposta restringe a venda de microchips avançados para a China e outros países considerados ameaças à indústria americana",
       "category": "Ciência & Tech"
     },
     {
-      "title": "Cotação do seguro mudou? Veja se foi prazo, dado corrigido ou outro plano",
-      "url": "https://www.cnnbrasil.com.br/noticias/cotacao-do-seguro-mudou-veja-se-foi-prazo-dado-corrigido-ou-outro-plano/",
-      "source": "CNN Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-25T09:00:50+00:00",
-      "summary": "Uma cotação de seguro auto pode mudar porque o prazo de validade venceu, porque algum dado foi atualizado ou porque o plano escolhido não é mais o mesmo. Veja como entender cada caso, guardar as versões e comparar as propostas com tranquilidade antes de contratar pelo celular",
-      "category": "Mundo"
-    },
-    {
-      "title": "Gêmeos de Uberaba escolhem a mesma profissão e querem trabalhar juntos: 'é como se fôssemos um só'",
-      "url": "https://g1.globo.com/mg/triangulo-mineiro/noticia/2026/12/25/gemeos-de-uberaba-escolhem-a-mesma-profissao-e-querem-trabalhar-juntos-e-como-se-fossemos-um-so.ghtml",
+      "title": "Natal na Rua do Porto: após 15 dias fechados por cheias, restaurantes abrem no feriado e apostam no fim de ano para recuperar prejuízos",
+      "url": "https://g1.globo.com/sp/piracicaba-regiao/noticia/2026/12/25/natal-na-rua-do-porto-apos-15-dias-fechados-por-cheias-restaurantes-abrem-no-feriado-e-apostam-no-fim-de-ano-para-recuperar-prejuizos.ghtml",
       "source": "G1",
       "region": "Brasil",
-      "publishedAt": "2026-12-25T09:00:03+00:00",
-      "summary": "Gêmeos Gustavo e Henrique compartilham a vida e a mesma profissão Gustavo e Henrique Fernandes Teixeira são irmãos gêmeos e não fazem questão de se diferenciar. Pelo contrário: 'grudadinhos' desde o útero, cresceram juntos e, na vida adulta, escolheram a mesma profissão. Estudantes de enfermagem em Uberaba, no Triângul",
-      "category": "Mundo"
-    },
-    {
-      "title": "Grupo Alquimia, Beatles Forever e Offbeat: o que curtir no fim de semana de Natal em Juiz de Fora e região",
-      "url": "https://g1.globo.com/mg/zona-da-mata/noticia/2026/12/25/grupo-alquimia-beatles-forever-e-offbeat-o-que-curtir-no-fim-de-semana-de-natal-em-juiz-de-fora-e-regiao.ghtml",
-      "source": "G1",
-      "region": "Brasil",
-      "publishedAt": "2026-12-25T09:00:00+00:00",
-      "summary": "O g1 lista algumas das atrações nas cidades da Zona da Mata e no Campo das Vertentes entre 25 e 27 de dezembro g1 🎅 O fim de semana de Natal chegou, e o g1 reuniu algumas opções de lazer para você curtir em Juiz de Fora e região entre os dias 25 e 27 de dezembro. Fique por dentro de shows, festas de Natal, tributos mus",
-      "category": "Mundo"
-    },
-    {
-      "title": "LeBron James vira “Papai Noel” da NBA para 21º jogo de Natal na carreira",
-      "url": "https://www.cnnbrasil.com.br/esportes/basquete/lebron-james-vira-papai-noel-da-nba-para-21o-jogo-de-natal-na-carreira/",
-      "source": "CNN Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-25T08:53:49+00:00",
-      "summary": "Aos 41 anos, astro disputa 20ª partida seguida na tradicional rodada do dia 25 de dezembro, que celebra quase 80 anos de história",
-      "category": "Esportes"
-    },
-    {
-      "title": "Greves afetam recolha de lixo em Lisboa a partir de hoje",
-      "url": "https://www.rtp.pt/noticias/pais/greves-afetam-recolha-de-lixo-em-lisboa-a-partir-de-hoje_n1787705",
-      "source": "RTP Notícias",
-      "region": "Portugal",
-      "publishedAt": "2026-12-25T08:49:41+00:00",
-      "summary": "A recolha de lixo em Lisboa vai sofrer constrangimentos a partir de hoje e até 03 de janeiro devido às greves dos trabalhadores da higiene urbana, segundo as estruturas sindicais e o município.",
-      "category": "Mundo"
-    },
-    {
-      "title": "Palmeiras vai na contramão de rivais brasileiros e investe pesado em contratações",
-      "url": "https://www.cnnbrasil.com.br/esportes/futebol/palmeiras/palmeiras-vai-na-contramao-de-rivais-brasileiros-e-investe-pesado-em-contratacoes/",
-      "source": "CNN Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-25T08:29:54+00:00",
-      "summary": "Verdão se destaca no mercado de transferências enquanto Flamengo, Cruzeiro e rivais paulistas adotam contenção de despesas",
-      "category": "Economia"
-    },
-    {
-      "title": "São Paulo indica perfil e define prioridades para contratar no mercado",
-      "url": "https://www.cnnbrasil.com.br/esportes/futebol/sao-paulo/sao-paulo-indica-perfil-e-define-prioridades-para-contratar-no-mercado/",
-      "source": "CNN Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-25T08:25:19+00:00",
-      "summary": "Clube busca atletas em fim de contrato e destaques da Série B para reestruturação financeira.",
-      "category": "Economia"
-    },
-    {
-      "title": "NBA tem tradicional rodada de Natal com Lakers x LeBron e reedição de final; veja jogos",
-      "url": "https://www.cnnbrasil.com.br/esportes/basquete/nba-tem-tradicional-rodada-de-natal-com-lakers-x-lebron-e-reedicao-de-final-veja-jogos/",
-      "source": "CNN Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-25T08:20:22+00:00",
-      "summary": "Veja todos os jogos da tradicional celebração da liga americana de basquete nesta sexta (25) e sábado (26)",
-      "category": "Esportes"
-    },
-    {
-      "title": "8h PSP regista mais de mil acidentes em 7 dias",
-      "url": "https://www.rtp.pt/noticias/noticiario-antena1/8h-psp-regista-mais-de-mil-acidentes-em-7-dias_a1_1787704",
-      "source": "RTP Notícias",
-      "region": "Portugal",
-      "publishedAt": "2026-12-25T08:15:02+00:00",
-      "summary": "",
-      "category": "Mundo"
-    },
-    {
-      "title": "Engasgo e a manobra de Heimlich: saiba como agir e evitar acidentes com bebês e crianças",
-      "url": "https://www.cnnbrasil.com.br/saude/engasgo-e-a-manobra-de-heimlich-saiba-como-agir-e-evitar-acidentes-com-bebes-e-criancas/",
-      "source": "CNN Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-25T08:00:06+00:00",
-      "summary": "Técnica combina cinco golpes nas costas e cinco compressões no tórax enquanto se aguarda o socorro médico; prevenção exige atenção durante alimentação e brincadeiras",
-      "category": "Saúde"
-    },
-    {
-      "title": "Restrições dos EUA podem fortalecer indústria chinesa e prejudicar economia global, dizem especialistas",
-      "url": "https://www.cnnbrasil.com.br/internacional/restricoes-dos-eua-podem-fortalecer-industria-chinesa-e-prejudicar-economia-global-dizem-especialistas/",
-      "source": "CNN Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-25T07:42:13+00:00",
-      "summary": "Projeto aprovado sem votos contrários no Congresso americano limita exportações de chips avançados e ameaça a trégua comercial entre Washington e Pequim",
-      "category": "Política"
-    },
-    {
-      "title": "Preço pago ao produtor de suínos fica abaixo do custo de produção",
-      "url": "https://www.cnnbrasil.com.br/agro/preco-pago-ao-produtor-de-suinos-fica-abaixo-do-custo/",
-      "source": "CNN Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-25T07:40:45+00:00",
-      "summary": "Setor enfrenta ano de margens negativas enquanto cotações do animal vivo despencam mesmo com estabilidade no valor dos insumos; restrições das Filipinas pressionam mais os preços na reta final de 2026",
-      "category": "Economia"
-    },
-    {
-      "title": "Análise: Lula terá de converter vitória em confiança em quarto mandato",
-      "url": "https://www.cnnbrasil.com.br/politica/analise-lula-tera-de-converter-vitoria-em-confianca-em-quarto-mandato/",
-      "source": "CNN Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-25T07:36:50+00:00",
-      "summary": "Analista da CNN Jussara Soares afirma que recuperação da confiança popular dependerá das entregas do governo e da melhora da economia",
-      "category": "Política"
-    },
-    {
-      "title": "Demanda por etanol marítimo no Brasil pode crescer 100 vezes em 2027",
-      "url": "https://www.cnnbrasil.com.br/agro/demanda-por-etanol-maritimo-no-brasil-pode-crescer-100-vezes-em-2027/",
-      "source": "CNN Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-25T07:30:42+00:00",
-      "summary": "Testes bem-sucedidos, interesse de armadores europeus e ampliação da oferta devem impulsionar mercado de biocombustíveis para navegação, avalia Argus",
-      "category": "Economia"
-    },
-    {
-      "title": "Trem de passageiros Brasília-Luziânia tem interessados e deve sair no início de 2027, diz ministro",
-      "url": "https://www.cnnbrasil.com.br/infra/trem-de-passageiros-brasilia-luziania-tem-interessados-e-deve-sair-no-inicio-de-2027-diz-ministro/",
-      "source": "CNN Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-25T07:30:17+00:00",
-      "summary": "George Santoro afirma que a expectativa é de que projeto, que ainda está sob análise da ANTT, entre na carteira no primeiro trimestre do ano",
-      "category": "Política"
-    },
-    {
-      "title": "7h O Papa lamenta as tensões que assolam o mundo",
-      "url": "https://www.rtp.pt/noticias/noticiario-antena1/7h-o-papa-lamenta-as-tensoes-que-assolam-o-mundo_a1_1787703",
-      "source": "RTP Notícias",
-      "region": "Portugal",
-      "publishedAt": "2026-12-25T07:17:02+00:00",
-      "summary": "",
-      "category": "Mundo"
-    },
-    {
-      "title": "6h Depois dos livros e do cinema, Harry Potter chega hoje à televisão",
-      "url": "https://www.rtp.pt/noticias/noticiario-antena1/6h-depois-dos-livros-e-do-cinema-harry-potter-chega-hoje-a-televisao_a1_1787698",
-      "source": "RTP Notícias",
-      "region": "Portugal",
-      "publishedAt": "2026-12-25T06:18:03+00:00",
-      "summary": "",
+      "publishedAt": "2026-12-25T17:05:08+00:00",
+      "summary": "Restaurantes de Piracicaba esperam movimento para recuperar prejuízos das cheias Após 15 dias com os restaurantes, bares e bancas de artesanato fechados devido às repetidas cheias do Rio Piracicaba em dezembro deste ano, alguns comerciantes da Rua do Porto, um dos principais pontos turísticos de Piracicaba (SP), abrira",
       "category": "Cultura"
     },
     {
-      "title": "5h Papa Leão XIV lamenta estado da geopolítica mundial",
-      "url": "https://www.rtp.pt/noticias/noticiario-antena1/5h-papa-leao-xiv-lamenta-estado-da-geopolitica-mundial_a1_1787697",
+      "title": "Homem é morto com golpe de facão em Santo Antônio da Alegria, SP",
+      "url": "https://g1.globo.com/sp/ribeirao-preto-franca/noticia/2026/12/25/homem-e-morto-com-golpe-de-facao-em-santo-antonio-da-alegria-sp.ghtml",
+      "source": "G1",
+      "region": "Brasil",
+      "publishedAt": "2026-12-25T17:04:38+00:00",
+      "summary": "Homem é morto com golpe de facão em Santo Antônio da Alegria, SP Um homem foi morto com pelo menos dois golpes de facão em um posto de combustível na manhã desta sexta-feira (25), em Santo Antônio da Alegria (SP), na região de Ribeirão Preto. O crime aconteceu por volta das 10h50 e foi gravado por câmeras de segurança.",
+      "category": "Economia"
+    },
+    {
+      "title": "Operação com drone apreende porções de drogas e prende dois homens em Itapeva",
+      "url": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/25/operacao-com-drone-apreende-porcoes-de-drogas-e-prende-dois-homens-em-itapeva.ghtml",
+      "source": "G1",
+      "region": "Brasil",
+      "publishedAt": "2026-12-25T17:04:26+00:00",
+      "summary": "O caso é investigado pela Polícia Civil de Itapeva (SP) Divulgação/Polícia Civil Uma operação conjunta da autoridade policial e da Guarda Civil Municipal (GCM) resultou na prisão de dois adultos e na apreensão de um adolescente por suspeita de envolvimento com o tráfico de drogas, na manhã desta quarta-feira (24), na V",
+      "category": "Mundo"
+    },
+    {
+      "title": "Festas natalinas, Bell Marques, Mikael Santos e mais: veja o que fazer em SE neste fim de semana",
+      "url": "https://g1.globo.com/se/sergipe/noticia/2026/12/25/festas-natalinas-bell-marques-mikael-santos-e-mais-veja-o-que-fazer-em-se-neste-fim-de-semana.ghtml",
+      "source": "G1",
+      "region": "Brasil",
+      "publishedAt": "2026-12-25T16:59:47+00:00",
+      "summary": "O g1 SE separou os principais eventos que acontecem em Sergipe entre os dias 25 a 27 de dezembro com data, horário e local para você se programar. ✅ Clique aqui para seguir o canal do g1 SE no WhatsApp Vila do Natal Vila do Natal em Aracaju Júlia Rodrigues/Governo de Sergipe A Vila do Natal chega ao seu último final de",
+      "category": "Política"
+    },
+    {
+      "title": "Buscas Póvoa Varzim. Jovem desaparecido na praia de Pedras Negras",
+      "url": "https://www.rtp.pt/noticias/pais/buscas-povoa-varzim-jovem-desaparecido-na-praia-de-pedras-negras_n1787743",
       "source": "RTP Notícias",
       "region": "Portugal",
-      "publishedAt": "2026-12-25T06:18:02+00:00",
+      "publishedAt": "2026-12-25T16:46:31+00:00",
+      "summary": "Um jovem de 23 anos desapareceu, esta sexta-feira, na Praia de Pedras Negras na Póvoa de Varzim. De acordo com o Comando Distrital de Operações de Socorro, estava acompanhado por outro que foi resgatado e levado para o hospital.",
+      "category": "Saúde"
+    },
+    {
+      "title": "Velocista sul-africano Clarence Munyai morre aos 28 anos",
+      "url": "https://observador.pt/2026/12/25/velocista-sul-africano-clarence-munyai-morre-aos-28-anos/",
+      "source": "Observador",
+      "region": "Portugal",
+      "publishedAt": "2026-12-25T16:42:12+00:00",
+      "summary": "O velocista sul-africano Clarence Munyai, que representou o seu país nos Jogos Olímpicos Rio2016 e Tóquio2020, morreu aos 28 anos, anunciou a família, sem esclarecer as causas do óbito.",
+      "category": "Esportes"
+    },
+    {
+      "title": "Em meio a chuvas intensas e calor excessivo, SP amplia monitoramento da qualidade da água nas praias com satélites e IA; entenda",
+      "url": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/em-meio-a-chuvas-intensas-e-calor-excessivo-sp-amplia-monitoramento-da-qualidade-da-agua-nas-praias-com-satelites-e-ia-entenda/",
+      "source": "CNN Brasil",
+      "region": "Brasil",
+      "publishedAt": "2026-12-25T16:40:13+00:00",
+      "summary": "Ação integrada prevê 76 vistorias em estruturas de saneamento e protocolo de resposta rápida a episódios de poluição em 16 municípios litorâneos até o Carnaval",
+      "category": "Ciência & Tech"
+    },
+    {
+      "title": "Fogo em casa de madeira faz 2 desalojados em Almada",
+      "url": "https://observador.pt/2026/12/25/incendio-em-habitacao-de-madeira-faz-dois-desalojados-no-concelho-de-almada/",
+      "source": "Observador",
+      "region": "Portugal",
+      "publishedAt": "2026-12-25T16:34:29+00:00",
+      "summary": "Duas pessoas ficaram desalojadas na sequência de um incêndio que deflagrou na casa onde viviam na Charneca da Caparica, no concelho de Almada, distrito de Setúbal, informou fonte da Proteção Civil.",
+      "category": "Clima"
+    },
+    {
+      "title": "Rei Carlos III pede que não se deixe a IA ofuscar \"luz da humanidade\"",
+      "url": "https://www.rtp.pt/noticias/mundo/rei-carlos-iii-pede-que-nao-se-deixe-a-ia-ofuscar-luz-da-humanidade_n1787741",
+      "source": "RTP Notícias",
+      "region": "Portugal",
+      "publishedAt": "2026-12-25T16:33:04+00:00",
+      "summary": "Numa mensagem de Natal, o rei de Inglaterra apelou a que não se deixe que os avanços tecnológicos \"ofusquem\" a humanidade. Carlos III alertou para as mudanças provocadas pela inteligência artificial (IA) e as preocupações que suscitam.",
+      "category": "Ciência & Tech"
+    },
+    {
+      "title": "Rei Carlos III pede que não se deixe a IA ofuscar humanidade",
+      "url": "https://observador.pt/2026/12/25/rei-carlos-iii-pede-que-nao-se-deixe-a-ia-ofuscar-humanidade/",
+      "source": "Observador",
+      "region": "Portugal",
+      "publishedAt": "2026-12-25T16:31:30+00:00",
+      "summary": "O rei de Inglaterra apelou a que não se deixe que os avanços tecnológicos \"ofusquem\" a humanidade, numa mensagem de Natal em que abordou as mudanças provocadas pela inteligência artificial (IA).",
+      "category": "Ciência & Tech"
+    },
+    {
+      "title": "Fachin diz que pedido da PGR para reassumir relatoria do Master será analisado com “rigor jurídico”",
+      "url": "https://www.cnnbrasil.com.br/politica/fachin-diz-que-pedido-da-pgr-para-reassumir-relatoria-do-master-sera-analisado-com-rigor-juridico/",
+      "source": "CNN Brasil",
+      "region": "Brasil",
+      "publishedAt": "2026-12-25T16:26:00+00:00",
+      "summary": "Paulo Gonet enviou manifestação na qual solicita a retirada do caso das mãos do ministro André Mendonça",
+      "category": "Política"
+    },
+    {
+      "title": "Conanda repudia decreto que dificulta aborto legal em crianças vítimas de violência sexual: “Grave retrocesso”",
+      "url": "https://www.cnnbrasil.com.br/politica/conanda-repudia-decreto-que-dificulta-aborto-legal-em-criancas-vitimas-de-violencia-sexual-grave-retrocesso/",
+      "source": "CNN Brasil",
+      "region": "Brasil",
+      "publishedAt": "2026-12-25T16:23:01+00:00",
+      "summary": "Derrubada partiu de projeto da deputada Chris Tonietto (PL-RJ), com parecer favorável da senadora Damares Alves (Republicanos-DF), no Senado Federal",
+      "category": "Política"
+    },
+    {
+      "title": "16h Patriarca de Lisboa alerta para o aumento da pobreza generalizada",
+      "url": "https://www.rtp.pt/noticias/noticiario-antena1/16h-patriarca-de-lisboa-alerta-para-o-aumento-da-pobreza-generalizada_a1_1787742",
+      "source": "RTP Notícias",
+      "region": "Portugal",
+      "publishedAt": "2026-12-25T16:20:03+00:00",
       "summary": "",
       "category": "Mundo"
     },
     {
-      "title": "4h Operação Natal. Ministro da Administração Interna apela ao civismo ao volante",
-      "url": "https://www.rtp.pt/noticias/noticiario-antena1/4h-operacao-natal-ministro-da-administracao-interna-apela-ao-civismo-ao-volante_a1_1787692",
-      "source": "RTP Notícias",
+      "title": "As notícias das 16h",
+      "url": "https://observador.pt/programas/noticiario/as-noticias-das-16h-2454/",
+      "source": "Observador",
       "region": "Portugal",
-      "publishedAt": "2026-12-25T04:15:02+00:00",
-      "summary": "",
+      "publishedAt": "2026-12-25T16:13:47+00:00",
+      "summary": "As notícias na Rádio Observador. Aconteça o que acontecer.",
+      "category": "Mundo"
+    },
+    {
+      "title": "LeBron James: “Papai Noel” da NBA joga 21º Natal",
+      "url": "https://www.cnnbrasil.com.br/esportes/basquete/lebron-james-papai-noel-da-nba-joga-21o-natal/",
+      "source": "CNN Brasil",
+      "region": "Brasil",
+      "publishedAt": "2026-12-25T16:03:28+00:00",
+      "summary": "Aos 41 anos, lenda da NBA disputa 20º jogo consecutivo na data, com 79ª edição da rodada em 2026 e busca por novos recordes",
+      "category": "Esportes"
+    },
+    {
+      "title": "Buscas por jovem desaparecido em praia na Póvoa de Varzim",
+      "url": "https://observador.pt/2026/12/25/buscas-por-jovem-desaparecido-em-praia-na-povoa-de-varzim/",
+      "source": "Observador",
+      "region": "Portugal",
+      "publishedAt": "2026-12-25T16:00:49+00:00",
+      "summary": "O alerta foi dado pelas 13h56. Dois jovens entraram no mar da Póvoa de Varzim. Um foi resgatado e transportado para uma unidade hospitalar e outro está por resgatar.",
+      "category": "Saúde"
+    },
+    {
+      "title": "Clima natalino: famosos mostram casas decoradas para o Natal; veja",
+      "url": "https://www.cnnbrasil.com.br/pop/celebridades/clima-natalino-famosos-mostram-casas-decoradas-para-o-natal-veja/",
+      "source": "CNN Brasil",
+      "region": "Brasil",
+      "publishedAt": "2026-12-25T15:57:08+00:00",
+      "summary": "Boca Rosa, Larissa Manoela, Nattanzinho, Virginia, João Gomes e vários outros famosos capricharam na decoração natalina e postaram nas redes sociais",
+      "category": "Clima"
+    },
+    {
+      "title": "Vídeo: turista morre após ser espancado por jovens em orla no Guarujá (SP)",
+      "url": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/video-turista-morre-apos-ser-espancado-por-jovens-em-orla-no-guaruja-sp/",
+      "source": "CNN Brasil",
+      "region": "Brasil",
+      "publishedAt": "2026-12-25T15:55:38+00:00",
+      "summary": "Ronaldo do Prado Silva, de 50 anos, tentou intervir em uma discussão e sofreu várias agressões; vídeo mostra ao menos cinco pessoas chutando o homem em diversas partes do corpo",
+      "category": "Cultura"
+    },
+    {
+      "title": "Richarlison: Noiva posta fotos de Natal sem ele após polêmica",
+      "url": "https://www.cnnbrasil.com.br/esportes/futebol/futebol-internacional/richarlison-noiva-posta-fotos-de-natal-sem-ele-apos-polemica/",
+      "source": "CNN Brasil",
+      "region": "Brasil",
+      "publishedAt": "2026-12-25T15:55:16+00:00",
+      "summary": "Amanda Araújo publicou registros com o filho e sem o jogador, dias após influenciadora revelar mensagens antigas do atleta",
+      "category": "Esportes"
+    },
+    {
+      "title": "Datafolha: avaliação negativa do Congresso é de 32%; positiva, 20%",
+      "url": "https://www.cnnbrasil.com.br/politica/datafolha-avaliacao-negativa-do-congresso-e-de-32-positiva-20/",
+      "source": "CNN Brasil",
+      "region": "Brasil",
+      "publishedAt": "2026-12-25T15:52:32+00:00",
+      "summary": "Pesquisa divulgada nesta sexta-feira (25) aponta alta de seis pontos percentuais na avaliação negativa do Congresso Nacional em relação a dezembro de 2022, próximo ao fim da legislatura anterior",
       "category": "Política"
     },
     {
-      "title": "3h Ministra da Saúde põe Hospital Amadora Sintra nas prioridades para 2027",
-      "url": "https://www.rtp.pt/noticias/noticiario-antena1/3h-ministra-da-saude-poe-hospital-amadora-sintra-nas-prioridades-para-2027_a1_1787689",
+      "title": "São Paulo define estratégia de contratações para 2027",
+      "url": "https://www.cnnbrasil.com.br/esportes/futebol/sao-paulo/sao-paulo-define-estrategia-de-contratacoes-para-2027/",
+      "source": "CNN Brasil",
+      "region": "Brasil",
+      "publishedAt": "2026-12-25T15:50:08+00:00",
+      "summary": "Clube busca atletas em fim de contrato e destaques de divisões inferiores para reorganizar as finanças",
+      "category": "Esportes"
+    },
+    {
+      "title": "Nigéria: tumulto mata 19 após boato sobre distribuição de comida",
+      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/nigeria-tumulto-mata-19-apos-boato-sobre-distribuicao-de-comida",
+      "source": "Agência Brasil",
+      "region": "Brasil",
+      "publishedAt": "2026-12-25T15:26:00+00:00",
+      "summary": "Pelo menos 19 pessoas morreram e 12 ficaram feridas durante um tumulto na cidade de Calabar, no sul da Nigéria, nesta sexta-feira (25), quando uma multidão se reuniu após a divulgação de informações falsas sobre uma distribuição de arroz no Natal. O porta-voz da polícia do estado de Cross River, Sunday Akata, disse que",
+      "category": "Mundo"
+    },
+    {
+      "title": "Alerta laranja de chuva forte em São Miguel e Santa Maria",
+      "url": "https://observador.pt/2026/12/25/ipma-eleva-para-laranja-aviso-de-chuva-forte-em-sao-miguel-e-santa-maria/",
+      "source": "Observador",
+      "region": "Portugal",
+      "publishedAt": "2026-12-25T15:19:19+00:00",
+      "summary": "IPMA já tinha emitido aviso amarelo para São Miguel e Santa Maria, tendo em conta as previsões de precipitação por vezes forte até às 23h locais de hoje (meia-noite em Lisboa), mas subiu para laranja.",
+      "category": "Clima"
+    },
+    {
+      "title": "Patriarca de Lisboa alerta para o aumento das situações de pobreza na capital",
+      "url": "https://www.rtp.pt/noticias/pais/patriarca-de-lisboa-alerta-para-o-aumento-das-situacoes-de-pobreza-na-capital_n1787739",
       "source": "RTP Notícias",
       "region": "Portugal",
-      "publishedAt": "2026-12-25T03:40:03+00:00",
-      "summary": "",
+      "publishedAt": "2026-12-25T15:19:18+00:00",
+      "summary": "O patriarca de Lisboa alertou hoje para o aumento das situações de pobreza nesta diocese, sobretudo de trabalhadores a quem o salário não chega, reformados que não têm o suficiente para as despesas e de toxicodependentes.",
+      "category": "Ciência & Tech"
+    },
+    {
+      "title": "Do pão de ló aos conventos: que mistérios há na doçaria?",
+      "url": "https://observador.pt/especiais/nao-temos-nada-que-nos-diga-que-os-doces-foram-inventados-nos-conventos-sera-que-conhecemos-a-docaria-portuguesa/",
+      "source": "Observador",
+      "region": "Portugal",
+      "publishedAt": "2026-12-25T15:19:14+00:00",
+      "summary": "O livro \"Os Doces Mais Antigos de Portugal\" reúne histórias surpreendentes e desfaz mitos de mais de dois mil anos da doçaria nacional, contados ao Observador pelo autor, João Pedro Gomes.",
+      "category": "Cultura"
+    },
+    {
+      "title": "Bispo de Angra afirma que paz tem origem em Deus e não apenas de tratados humanos",
+      "url": "https://www.rtp.pt/noticias/pais/bispo-de-angra-afirma-que-paz-tem-origem-em-deus-e-nao-apenas-de-tratados-humanos_n1787732",
+      "source": "RTP Notícias",
+      "region": "Portugal",
+      "publishedAt": "2026-12-25T15:18:40+00:00",
+      "summary": "O bispo de Angra, Armando Esteves Domingues, afirmou hoje na homilia de Natal que num contexto mundial marcado por conflitos, sofrimento, insegurança e profundas incertezas, a verdadeira paz \"não nasce apenas de tratados humanos\", mas tem origem em Deus.",
+      "category": "Mundo"
+    },
+    {
+      "title": "Covid-19: nova variante já se espalhou para todas as regiões do Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/covid-19-nova-variante-ja-se-espalhou-para-todas-regioes-do-brasil",
+      "source": "Agência Brasil",
+      "region": "Brasil",
+      "publishedAt": "2026-12-25T15:18:00+00:00",
+      "summary": "Levantamento da Fiocruz, feito com base em dados da plataforma Gisaid até 20 de dezembro, mostrou que a linhagem PJ.2.1 do vírus Sars-CoV-2 (transmissor da covid-19) já se espalhou para todas as regiões do país. A variante, que chegou ao Brasil no final de agosto, está presente em 17 unidades da federação, incluindo to",
       "category": "Saúde"
+    },
+    {
+      "title": "As notícias das 15h",
+      "url": "https://observador.pt/programas/noticiario/as-noticias-das-15h-2555/",
+      "source": "Observador",
+      "region": "Portugal",
+      "publishedAt": "2026-12-25T15:17:26+00:00",
+      "summary": "As notícias na Rádio Observador. Aconteça o que acontecer.",
+      "category": "Mundo"
+    },
+    {
+      "title": "15h Combustíveis sobem na próxima semana",
+      "url": "https://www.rtp.pt/noticias/noticiario-antena1/15h-combustiveis-sobem-na-proxima-semana_a1_1787740",
+      "source": "RTP Notícias",
+      "region": "Portugal",
+      "publishedAt": "2026-12-25T15:16:03+00:00",
+      "summary": "",
+      "category": "Mundo"
+    },
+    {
+      "title": "GDF cria estatal para administrar reestruturação do BRB",
+      "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/gdf-cria-estatal-para-administrar-reestruturacao-do-brb",
+      "source": "Agência Brasil",
+      "region": "Brasil",
+      "publishedAt": "2026-12-25T15:01:00+00:00",
+      "summary": "A governadora do Distrito Federal, Celina Leão, sancionou lei que cria empresa responsável por reestruturar o Banco de Brasília (BRB). O banco estatal vive uma grave crise causada por operações fraudulentas do Banco Master, descobertas durante a Operação Compliance Zero , da Polícia Federal. Sancionada nesta quarta-fei",
+      "category": "Economia"
+    },
+    {
+      "title": "14h Ligeira subida dos combustíveis na próxima semana",
+      "url": "https://www.rtp.pt/noticias/noticiario-antena1/14h-ligeira-subida-dos-combustiveis-na-proxima-semana_a1_1787738",
+      "source": "RTP Notícias",
+      "region": "Portugal",
+      "publishedAt": "2026-12-25T14:41:02+00:00",
+      "summary": "",
+      "category": "Mundo"
+    },
+    {
+      "title": "\"Floresta Encantada\" em Arcos de Valdevez. Esperados 100 visitantes até 10 de janeiro",
+      "url": "https://www.rtp.pt/noticias/cultura/floresta-encantada-em-arcos-de-valdevez-esperados-100-visitantes-ate-10-de-janeiro_v1787737",
+      "source": "RTP Notícias",
+      "region": "Portugal",
+      "publishedAt": "2026-12-25T14:37:49+00:00",
+      "summary": "A Floresta Encantada de Arcos de Valdevez deve atingir os 100 mil visitantes. Está de portas abertas até 10 de janeiro, no Parque Biológico da Porta do Mezio.",
+      "category": "Mundo"
+    },
+    {
+      "title": "Um presépio por lugar. Iniciativa quer incentivar moradores a conviver",
+      "url": "https://www.rtp.pt/noticias/pais/um-presepio-por-lugar-iniciativa-quer-incentivar-moradores-a-conviver_v1787736",
+      "source": "RTP Notícias",
+      "region": "Portugal",
+      "publishedAt": "2026-12-25T14:35:49+00:00",
+      "summary": "Há um presépio em cada lugar da freguesia de Laúndos, na Póvoa de Varzim.",
+      "category": "Mundo"
+    },
+    {
+      "title": "Com folha de banana. Artesão da RD Congo recria figuras do presépio",
+      "url": "https://www.rtp.pt/noticias/mundo/com-folha-de-banana-artesao-da-rd-congo-recria-figuras-do-presepio_v1787735",
+      "source": "RTP Notícias",
+      "region": "Portugal",
+      "publishedAt": "2026-12-25T14:34:49+00:00",
+      "summary": "Em Bukavu, na República Democrática do Congo, um artesão transforma folhas de bananeira em presépios repletos de simbolismo que ornamentam muitas casas nesta época de Natal.",
+      "category": "Cultura"
+    },
+    {
+      "title": "Natal em Monchique. Novo circo francês atua até 3 de janeiro",
+      "url": "https://www.rtp.pt/noticias/pais/natal-em-monchique-novo-circo-frances-atua-ate-3-de-janeiro_v1787734",
+      "source": "RTP Notícias",
+      "region": "Portugal",
+      "publishedAt": "2026-12-25T14:32:49+00:00",
+      "summary": "O novo circo, ou circo contemporâneo, é uma das atrações de Natal em vários países.",
+      "category": "Clima"
+    },
+    {
+      "title": "Brincar com as crianças pode ser o melhor presente, diz pesquisadora",
+      "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/brincar-com-criancas-pode-ser-o-melhor-presente-diz-pesquisadora",
+      "source": "Agência Brasil",
+      "region": "Brasil",
+      "publishedAt": "2026-12-25T14:01:00+00:00",
+      "summary": "Crianças de férias, mas sozinhas. Em tédio ou ansiosas diante de telas. Essas imagens não combinam com o período que deveria ser tão esperado por quem vive a pureza da infância em plena liberdade do tempo. O alerta é feito pela pesquisadora Águeda Barreto, especialista em proteção digital de crianças e adolescentes da ",
+      "category": "Ciência & Tech"
+    },
+    {
+      "title": "Saiba regras para trocar e devolver compras de Natal em lojas",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/saiba-regras-para-trocar-e-devolver-compras-de-natal-em-lojas",
+      "source": "Agência Brasil",
+      "region": "Brasil",
+      "publishedAt": "2026-12-25T13:19:00+00:00",
+      "summary": "O dia 26 de dezembro é marcado pelo retorno de muitos consumidores às lojas para a troca dos presentes de Natal. Para evitar transtornos e surpresas, é necessário estar atento às regras do Código de Defesa do Consumidor (CDC), que variam conforme o motivo da devolução e o local da compra. O consumidor também deve guard",
+      "category": "Mundo"
     },
     {
       "title": "Em pronunciamento, Lula celebra fim da escala 6x1 e das bets",
@@ -477,51 +522,6 @@
       "publishedAt": "2026-12-24T20:38:00+00:00",
       "summary": "Em 2027, o governo vai precisar de menos dias para fazer os pagamentos a todos os beneficiários do programa Bolsa Família. Em 2026, os repasses foram feitos ao longo de dez dias úteis. No ano que vem, estarão concentrados em apenas quatro dias úteis. A mudança foi anunciada na última quarta-feira (23), por meio de port",
       "category": "Política"
-    },
-    {
-      "title": "Mais 57 condenados pelos atos golpistas têm pena reduzida",
-      "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/mais-57-condenados-pelos-atos-golpistas-tem-pena-reduzida",
-      "source": "Agência Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-24T20:32:00+00:00",
-      "summary": "O ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), revisou, nesta quinta-feira (24), as penas de mais 57 condenados pelos atos golpistas de 8 de janeiro de 2023. Como relator das execuções penais, Moraes já revisou um total de 337 penas dos condenados pela invasão e depredação das sedes dos Três Poderes",
-      "category": "Política"
-    },
-    {
-      "title": "Plataforma P-79 atinge topo de produção diária de 180 mil barris",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/plataforma-p-79-atinge-topo-de-producao-180-mil-barris",
-      "source": "Agência Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-24T20:17:00+00:00",
-      "summary": "A plataforma P-79 atingiu a marca de 180 mil barris de petróleo por dia, sua capacidade nominal de produção, nesta quarta-feira (23), segundo informou a Petrobras. A unidade está instalada no campo de Búzios, na Bacia de Santos, e extrai óleo da camada pré-sal. O topo de produção foi obtido com a entrada em operação do",
-      "category": "Mundo"
-    },
-    {
-      "title": "Santarém volta a registrar fumaça e baixa qualidade do ar",
-      "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/santarem-volta-registrar-muita-fumaca-e-baixa-qualidade-do-ar",
-      "source": "Agência Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-24T20:00:00+00:00",
-      "summary": "A cidade de Santarém, no oeste do Pará, voltou a registrar alta concentração de fumaça, nesta quinta-feira (24), véspera de Natal, em decorrência dos incêndios florestais recorrentes nos últimos meses na região. De acordo com o painel de acompanhamento da qualidade do ar da Universidade Federal do Oeste do Pará (Ufopa)",
-      "category": "Clima"
-    },
-    {
-      "title": "Ondas de calor são desastres silenciosos, alerta pesquisadora",
-      "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/ondas-de-calor-sao-desastres-silenciosos-alerta-pesquisadora",
-      "source": "Agência Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-24T19:16:00+00:00",
-      "summary": "Longe da praia, o vendedor ambulante Selmir Cerqueira sente no corpo os efeitos da onda de calor extremo que atinge o Rio de Janeiro e parte do país nesta véspera de Natal (24). Em uma das esquinas do centro da cidade, ele improvisa uma lona para ter sombra ao lado da barraquinha na qual vende alguns alimentos e bebida",
-      "category": "Ciência & Tech"
-    },
-    {
-      "title": "Anvisa manda recolher alvejante, esmaltes e finalizador de cabelo",
-      "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/anvisa-manda-recolher-alvejante-esmaltes-e-finalizador-de-cabelo",
-      "source": "Agência Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-24T18:32:00+00:00",
-      "summary": "A Agência Nacional de Vigilância Sanitária (Anvisa) determinou o imediato recolhimento de todos os lotes de um alvejante, um esmalte e um finalizador para cabelos fabricados ou já distribuídos para venda. Motivadas por irregularidades sanitárias e de rotulagem, as medidas preventivas constam de três resoluções da Gerên",
-      "category": "Saúde"
     }
   ],
   "sources": [
