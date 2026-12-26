@@ -1,230 +1,482 @@
 {
-  "updatedAt": "2026-12-26T16:18:37.835647+00:00",
+  "updatedAt": "2026-12-26T20:49:56.447254+00:00",
   "items": [
     {
-      "title": "As notícias das 16h",
-      "url": "https://observador.pt/programas/noticiario/as-noticias-das-16h-2455/",
+      "title": "VÍDEOS: MG2 de sábado, 26 de dezembro de 2026",
+      "url": "https://g1.globo.com/mg/minas-gerais/videos-mg2/playlist/videos-mg2-de-sabado-26-de-dezembro-de-2026.ghtml",
+      "source": "G1",
+      "region": "Brasil",
+      "publishedAt": "2026-12-26T20:42:52+00:00",
+      "summary": "Assista aos vídeos dos telejornais com as notícias de Minas Gerais.",
+      "category": "Mundo"
+    },
+    {
+      "title": "Mais restaurantes a fechar. Maior número de insolvências dos últimos 5 anos",
+      "url": "https://www.rtp.pt/noticias/economia/mais-restaurantes-a-fechar-maior-numero-de-insolvencias-dos-ultimos-5-anos_v1787856",
+      "source": "RTP Notícias",
+      "region": "Portugal",
+      "publishedAt": "2026-12-26T20:42:49+00:00",
+      "summary": "Estão a fechar mais restaurantes. O número de falências é mesmo o mais elevado dos últimos cinco anos. Quase mil fecharam este ano.",
+      "category": "Mundo"
+    },
+    {
+      "title": "Fábrica pega fogo em Porto Feliz",
+      "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/26/fabrica-pega-fogo-em-porto-feliz.ghtml",
+      "source": "G1",
+      "region": "Brasil",
+      "publishedAt": "2026-12-26T20:42:06+00:00",
+      "summary": "Incêndio atinge fábrica de reciclagem têxtil em Porto Feliz (SP) Divulgação/João Carlos de Souza Um incêndio atingiu uma fábrica na tarde deste sábado (26), em Porto Feliz (SP). A ocorrência foi registrada na Rodovia Marechal Rondon, na altura do km 135. Equipes do Corpo de Bombeiros foram acionadas e estão no local pa",
+      "category": "Clima"
+    },
+    {
+      "title": "Grupo quebra vidro de carro para retirar cachorros deixados no calor em Santos",
+      "url": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/26/grupo-quebra-vidro-de-carro-para-retirar-cachorros-deixados-no-calor-em-santos.ghtml",
+      "source": "G1",
+      "region": "Brasil",
+      "publishedAt": "2026-12-26T20:40:12+00:00",
+      "summary": "Cães estavam no banco de trás de carro estacionado no bairro do Embaré, em Santos (SP); segundo a PM, o proprietário saiu antes da chegada da viatura. Reprodução Um grupo de pessoas quebrou o vidro de um carro para retirar dois cachorros que teriam sido deixados no banco de trás do veículo sob forte calor, neste sábado",
+      "category": "Clima"
+    },
+    {
+      "title": "Moradores de Aperibé e Frecheiras reclamam da falta de água em meio à onda de calor",
+      "url": "https://g1.globo.com/rj/norte-fluminense/noticia/2026/12/26/moradores-de-aperibe-e-frecheiras-reclamam-da-falta-de-agua-em-meio-a-onda-de-calor.ghtml",
+      "source": "G1",
+      "region": "Brasil",
+      "publishedAt": "2026-12-26T20:40:00+00:00",
+      "summary": "Nos últimos dias, problemas no fornecimento de água também foram relatados em outros municípios da região, como Itaperuna, Miracema, Santo Antônio de Pádua e Bom Jesus do Itabapoana. Blog Adilson Psiu Moradores de Aperibé e da região de Frecheiras, em Cambuci, no Noroeste Fluminense, relatam falta de água neste sábado ",
+      "category": "Clima"
+    },
+    {
+      "title": "VÍDEOS: MG1 de sábado, 26 de dezembro de 2026",
+      "url": "https://g1.globo.com/mg/minas-gerais/videos-mg1/playlist/videos-mg1-de-sabado-26-de-dezembro-de-2026.ghtml",
+      "source": "G1",
+      "region": "Brasil",
+      "publishedAt": "2026-12-26T20:39:03+00:00",
+      "summary": "Assista aos vídeos dos telejornais com as notícias de Minas Gerais.",
+      "category": "Mundo"
+    },
+    {
+      "title": "Duas mulheres sofrem fraturas após queda em cachoeira de Socorro",
+      "url": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/26/duas-mulheres-sofrem-fraturas-apos-queda-em-cachoeira-de-socorro.ghtml",
+      "source": "G1",
+      "region": "Brasil",
+      "publishedAt": "2026-12-26T20:37:53+00:00",
+      "summary": "Duas mulheres, de 25 e 30 anos, sofreram fraturas após caírem de uma cachoeira na tarde deste sábado (26), no bairro Moquém, em Socorro (SP), segundo a Guarda Civil Municipal (GCM). Defesa Civil Duas mulheres, de 25 e 30 anos, ficaram feridas após caírem de uma cachoeira na tarde deste sábado (26), no bairro Moquém, em",
+      "category": "Mundo"
+    },
+    {
+      "title": "México relata denúncias de agressão sexual contra duas mulheres detidas nos EUA",
+      "url": "https://g1.globo.com/mundo/noticia/2026/12/26/mexico-relata-denuncias-de-agressao-sexual-contra-duas-mulheres-detidas-nos-eua.ghtml",
+      "source": "G1",
+      "region": "Brasil",
+      "publishedAt": "2026-12-26T20:37:17+00:00",
+      "summary": "Oficial do ICE, o Serviço de Imigração e Algândega dos EUA AP Photo/Julia Demaree Nikhinson Duas mulheres mexicanas teriam sofrido agressões sexuais enquanto eram transferidas sob custódia das autoridades migratórias dos Estados Unidos, segundo denúncias recebidas pelo consulado do México em Atlanta. As denúncias surge",
+      "category": "Mundo"
+    },
+    {
+      "title": "Exército dos EUA reposiciona aviões-tanque na Flórida, perto de Cuba",
+      "url": "https://g1.globo.com/mundo/noticia/2026/12/26/exercito-dos-eua-cuba.ghtml",
+      "source": "G1",
+      "region": "Brasil",
+      "publishedAt": "2026-12-26T20:36:08+00:00",
+      "summary": "Boeing KC-135 Stratotanker da Força Aérea dos EUA taxiando na Base Aérea na Espanha. Modelo igual foi visto na Flórida, perto de Cuba Marcelo del Pozo/Reuters/Arquivo Nas últimas 24 horas, as Forças Armadas dos Estados Unidos deslocaram cerca de 20 aviões-tanque de diferentes regiões do país para bases na Flórida, pert",
+      "category": "Mundo"
+    },
+    {
+      "title": "Fiuk surge em clima de romance com influenciadora baiana conhecida como 'Megan Fox brasileira'",
+      "url": "https://g1.globo.com/ba/bahia/noticia/2026/12/26/fiuk-e-influenciadora-ester-muniz.ghtml",
+      "source": "G1",
+      "region": "Brasil",
+      "publishedAt": "2026-12-26T20:33:57+00:00",
+      "summary": "Fiuk surge em clima de romance com influenciadora baiana O cantor Fiuk compartilhou um vídeo em que aparece em clima de romance com a influenciadora baiana Ester Muniz, conhecida nas redes sociais como \"Megan Fox brasileira\". Na publicação, feita neste sábado (26), os dois aparecem deitados em uma cama trocando carinho",
+      "category": "Cultura"
+    },
+    {
+      "title": "Bebê nasce dentro de ambulância enquanto mãe era levada ao hospital e emociona socorristas: ‘Momento único’",
+      "url": "https://g1.globo.com/go/goias/noticia/2026/12/26/bebe-nasce-dentro-de-ambulancia-enquanto-mae-era-levada-ao-hospital-e-emociona-socorristas-momento-unico.ghtml",
+      "source": "G1",
+      "region": "Brasil",
+      "publishedAt": "2026-12-26T20:33:47+00:00",
+      "summary": "Bebê nasce dentro de ambulância enquanto mãe era levada ao hospital, em Goiás Divulgação/Samu de Porangatu Socorristas de uma ambulância passaram por um \"momento único\", de acordo com eles, ao realizarem um parto no trajeto para o hospital. O caso aconteceu com uma paciente de Porangatu, na região norte de Goiás. De ac",
+      "category": "Ciência & Tech"
+    },
+    {
+      "title": "Observatório Mulheres Assassinadas. 33 mulheres mortas, o número mais alto desde 2020",
+      "url": "https://www.rtp.pt/noticias/pais/observatorio-mulheres-assassinadas-33-mulheres-mortas-o-numero-mais-alto-desde-2020_v1787854",
+      "source": "RTP Notícias",
+      "region": "Portugal",
+      "publishedAt": "2026-12-26T20:30:48+00:00",
+      "summary": "Foram mortas 33 mulheres em 2026, mais 27 por cento do que no ano passado. Quase todos os homicídios foram cometidos no contexto de violência doméstica.",
+      "category": "Mundo"
+    },
+    {
+      "title": "Após briga com nove feridos, dois detentos morrem presídio no AP e causas são investigadas",
+      "url": "https://g1.globo.com/ap/amapa/noticia/2026/12/26/apos-briga-com-nove-feridos-dois-detentos-morrem-presidio-no-ap-e-causas-sao-investigadas.ghtml",
+      "source": "G1",
+      "region": "Brasil",
+      "publishedAt": "2026-12-26T20:29:05+00:00",
+      "summary": "Briga generalizada deixa nove detentos feridos no Iapen Sejusp/Divulgação Dois internos morreram na tarde de sábado (26) nas dependências do Instituto de Administração Penitenciária do Amapá (Iapen), após uma confusão anterior no presídio que deixou nove detentos feridos. Segundo o órgão, as causas das mortes são apura",
+      "category": "Mundo"
+    },
+    {
+      "title": "Acusado de jogar bebês gêmeas pela janela tem prisão decretada na França",
+      "url": "https://g1.globo.com/mundo/noticia/2026/12/26/acusado-de-jogar-bebes-gemeas-pela-janela-tem-prisao-decretada-na-franca.ghtml",
+      "source": "G1",
+      "region": "Brasil",
+      "publishedAt": "2026-12-26T20:28:42+00:00",
+      "summary": "Um perito da polícia forense recolhe provas num apartamento onde um homem atirou as filhas da sua ex-companheira pela janela. Simon Wohlfahrt/AFP Um homem de 48 anos acusado de jogar pela janela duas bebês gêmeas de três meses, filhas de sua ex-companheira, teve a prisão preventiva decretada neste sábado (26), após ser",
+      "category": "Mundo"
+    },
+    {
+      "title": "Hospital Amadora-Sintra. Doentes urgentes chegam a esperar 6 horas",
+      "url": "https://www.rtp.pt/noticias/pais/hospital-amadora-sintra-doentes-urgentes-chegam-a-esperar-6-horas_v1787853",
+      "source": "RTP Notícias",
+      "region": "Portugal",
+      "publishedAt": "2026-12-26T20:27:49+00:00",
+      "summary": "Nas urgências do hospital Amadora-Sintra os doentes com pulseira laranja esperam quatro horas pela avaliação e os urgentes mais de dez horas. A falta de médicos está a condicionar dezenas de serviços em todo o país.",
+      "category": "Saúde"
+    },
+    {
+      "title": "Alvo do Benfica, Arroyo fala sobre futuro no Cruzeiro: “Ainda sou jogador”",
+      "url": "https://www.cnnbrasil.com.br/esportes/futebol/cruzeiro/alvo-do-benfica-arroyo-fala-sobre-futuro-no-cruzeiro-ainda-sou-jogador/",
+      "source": "CNN Brasil",
+      "region": "Brasil",
+      "publishedAt": "2026-12-26T20:27:15+00:00",
+      "summary": "Atacante equatoriano de 20 anos comentou rumores de transferência e deixou as negociações nas mãos de seu empresário e de sua família; Roma também estaria interessada",
+      "category": "Mundo"
+    },
+    {
+      "title": "Operações de Natal. Onze mortos nas estradas na primeira semana",
+      "url": "https://www.rtp.pt/noticias/pais/operacoes-de-natal-onze-mortos-nas-estradas-na-primeira-semana_v1787851",
+      "source": "RTP Notícias",
+      "region": "Portugal",
+      "publishedAt": "2026-12-26T20:24:49+00:00",
+      "summary": "Morreram 11 pessoas nas estradas portuguesas, nos últimos dias. Até ao fim da noite de Natal foram registados mais de três mil acidentes.",
+      "category": "Mundo"
+    },
+    {
+      "title": "Eisenkot denuncia planos de assassinato ligados à oposição",
+      "url": "https://observador.pt/2026/12/26/eisenkot-alerta-que-mentiras-sobre-governo-israelita-estao-a-gerar-planos-de-assassinato/",
       "source": "Observador",
       "region": "Portugal",
-      "publishedAt": "2026-12-26T16:13:40+00:00",
+      "publishedAt": "2026-12-26T20:23:35+00:00",
+      "summary": "O primeiro-ministro israelita convocou uma reunião de emergência do Conselho de Segurança para domingo, após detenções de suspeitos de planear assassínios de responsáveis eleitos.",
+      "category": "Política"
+    },
+    {
+      "title": "Calor não dá trégua: São Paulo registra 37,2°C e bate novo recorde em 2026",
+      "url": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/calor-nao-da-tregua-sao-paulo-registra-372c-e-bate-novo-recorde-em-2026/",
+      "source": "CNN Brasil",
+      "region": "Brasil",
+      "publishedAt": "2026-12-26T20:21:21+00:00",
+      "summary": "Capital paulista acumula marcas históricas desde terça-feira (22), e temperaturas elevadas devem persistir; até o final do ano ainda há previsão de novos recordes de temperatura máxima, em função do predomínio da massa de ar quente sobre a região Sudeste do Brasil",
+      "category": "Clima"
+    },
+    {
+      "title": "Novos filhotes de ararinha-azul nascem no Zoológico de São Paulo e finalizam 2026 como nova esperança para a espécie",
+      "url": "https://www.cnnbrasil.com.br/ciencia/novos-filhotes-de-ararinha-azul-nascem-no-zoologico-de-sao-paulo-e-finalizam-2026-como-nova-esperanca-para-a-especie/",
+      "source": "CNN Brasil",
+      "region": "Brasil",
+      "publishedAt": "2026-12-26T20:19:29+00:00",
+      "summary": "Zoológico de São Paulo celebra chegada dos filhotes em meio a desafios reprodutivos e terminam 2026 com três novos filhotes da espécie considerada extinta",
+      "category": "Mundo"
+    },
+    {
+      "title": "Benfica negocia contratação de Wallace, zagueiro destaque do Grêmio",
+      "url": "https://www.cnnbrasil.com.br/esportes/futebol/gremio/benfica-negocia-contratacao-de-wallace-zagueiro-destaque-do-gremio/",
+      "source": "CNN Brasil",
+      "region": "Brasil",
+      "publishedAt": "2026-12-26T20:17:30+00:00",
+      "summary": "Clube português se reuniu com empresário do defensor de 22 anos; equipe gaúcha ainda não recebeu proposta e pede 20 milhões de euros para liberar o jogador imediatamente",
+      "category": "Economia"
+    },
+    {
+      "title": "Futuro ministro das Cidades, Kassab vai de Tarcísio a Lula em menos de um ano",
+      "url": "https://www.cnnbrasil.com.br/politica/futuro-ministro-das-cidades-kassab-vai-de-tarcisio-a-lula-em-menos-de-um-ano/",
+      "source": "CNN Brasil",
+      "region": "Brasil",
+      "publishedAt": "2026-12-26T20:11:55+00:00",
+      "summary": "Presidente do PSD também acumula passagens pela gestão de Dilma Rousseff e Michel Temer, além de ter sido vice-presidente na chapa presidencial encabeçada por Ronaldo Caiado nas eleições deste ano",
+      "category": "Política"
+    },
+    {
+      "title": "As notícias das 20h",
+      "url": "https://observador.pt/programas/noticiario/as-noticias-das-20h-2119/",
+      "source": "Observador",
+      "region": "Portugal",
+      "publishedAt": "2026-12-26T20:10:44+00:00",
       "summary": "As notícias na Rádio Observador. Aconteça o que acontecer.",
       "category": "Mundo"
     },
     {
-      "title": "Homem desaparece em represa após salvar filha de afogamento em Cosmópolis",
-      "url": "https://g1.globo.com/sp/piracicaba-regiao/noticia/2026/12/26/homem-desaparece-em-represa-apos-salvar-filha-de-afogamento-em-cosmopolis.ghtml",
-      "source": "G1",
+      "title": "USDA amplia combate à mosca-varejeira e prevê unidade para dispersar 50 milhões de insetos estéreis por semana",
+      "url": "https://www.cnnbrasil.com.br/agro/usda-amplia-combate-a-mosca-varejeira-e-preve-unidade-para-dispersar-50-milhoes-de-insetos-estereis-por-semana/",
+      "source": "CNN Brasil",
       "region": "Brasil",
-      "publishedAt": "2026-12-26T16:12:37+00:00",
-      "summary": "Homem desaparece em represa após salvar filha de afogamento em Cosmópolis Guarda Municipal/Divulgação Um homem desapareceu nesta sexta-feira (25) após entrar em uma represa para salvar a filha de um afogamento, na zona rural de Cosmópolis (SP). De acordo com a Guarda Municipal, ele conseguiu resgatar a menina da água c",
+      "publishedAt": "2026-12-26T20:04:16+00:00",
+      "summary": "Nova estrutura será instalada no Arizona, nos Estados Unidos, com conclusão prevista para a primavera de 2027. Projeto busca reforçar a proteção do rebanho, da vida selvagem e dos animais domésticos contra a praga",
       "category": "Mundo"
     },
     {
-      "title": "VÍDEOS: EPTV 1 Sul de Minas de sábado, 26 de dezembro de 2026",
-      "url": "https://g1.globo.com/mg/sul-de-minas/edicao/2026/12/26/videos-eptv-1-sul-de-minas-de-sabado-26-de-dezembro-de-2026.ghtml",
-      "source": "G1",
+      "title": "Incêndio em Castelo Branco faz três feridos",
+      "url": "https://observador.pt/2026/12/26/incendio-em-predio-de-castelo-branco-provoca-tres-feridos-e-quatro-assistidos/",
+      "source": "Observador",
+      "region": "Portugal",
+      "publishedAt": "2026-12-26T20:04:04+00:00",
+      "summary": "O fogo deflagrou pelas 17h15 numa sala do segundo andar de um edifício da Quinta do Amieiro de Cima. As vítimas, duas mulheres e um homem, foram transportadas para o hospital local.",
+      "category": "Saúde"
+    },
+    {
+      "title": "Santarém tem ar péssimo e quase 1.200 atendimentos por intoxicação",
+      "url": "https://www.cnnbrasil.com.br/nacional/norte/pa/santarem-tem-ar-pessimo-e-quase-1-200-atendimentos-por-intoxicacao/",
+      "source": "CNN Brasil",
       "region": "Brasil",
-      "publishedAt": "2026-12-26T16:11:48+00:00",
+      "publishedAt": "2026-12-26T20:02:01+00:00",
+      "summary": "Município contabiliza 1.189 atendimentos de saúde relacionados à intoxicação por fumaça somente em 2026. Boletim também aponta 64 focos de queimadas na região",
+      "category": "Saúde"
+    },
+    {
+      "title": "Oito mortos em ataque terrorista na noite de Natal",
+      "url": "https://observador.pt/2026/12/26/pelo-menos-oito-mortos-em-mocambique-num-ataque-terrorista-em-muidumbe/",
+      "source": "Observador",
+      "region": "Portugal",
+      "publishedAt": "2026-12-26T19:55:58+00:00",
+      "summary": "O ataque ao mercado de Namacande, em Cabo Delgado, gerou pânico e levou moradores a abandonar a aldeia. Dias antes, 32 pessoas morreram num ataque em Niassa.",
+      "category": "Economia"
+    },
+    {
+      "title": "Cheias ameaçam norte de Moçambique",
+      "url": "https://observador.pt/2026/12/26/autoridades-mocambicanas-alertam-para-risco-de-inundacoes-no-norte-do-pais/",
+      "source": "Observador",
+      "region": "Portugal",
+      "publishedAt": "2026-12-26T19:54:04+00:00",
+      "summary": "Chuvas persistentes nas bacias do Rovuma, Messalo e Monapo preocupam as autoridades. As comunidades ribeirinhas foram aconselhadas a evitar atravessar leitos de rios e redobrar cuidados.",
+      "category": "Clima"
+    },
+    {
+      "title": "Bruno Pinheiro suspenso um jogo por protestos ao árbitro",
+      "url": "https://observador.pt/2026/12/26/treinador-do-academico-de-viseu-punido-com-um-jogo-de-castigo/",
+      "source": "Observador",
+      "region": "Portugal",
+      "publishedAt": "2026-12-26T19:51:30+00:00",
+      "summary": "O Conselho de Disciplina da FPF puniu o treinador do Académico de Viseu pela expulsão por protestos contra um penálti no jogo da 15.ª jornada, perdido por 3-2 ante o Braga.",
+      "category": "Esportes"
+    },
+    {
+      "title": "Liverpool sai na frente, mas cede empate ao Hull City e tropeça no Boxing Day da Premier League",
+      "url": "https://www.cnnbrasil.com.br/esportes/futebol/futebol-internacional/futebol-ingles/liverpool-sai-na-frente-mas-cede-empate-ao-hull-city-e-tropeca-no-boxing-day-da-premier-league/",
+      "source": "CNN Brasil",
+      "region": "Brasil",
+      "publishedAt": "2026-12-26T19:46:05+00:00",
+      "summary": "Reds abriram o placar com Mac Allister, mas sofreram gol de John Egan no segundo tempo",
+      "category": "Esportes"
+    },
+    {
+      "title": "Espaço aéreo da Polónia violado por drone russo",
+      "url": "https://www.rtp.pt/noticias/mundo/espaco-aereo-da-polonia-violado-por-drone-russo_n1787850",
+      "source": "RTP Notícias",
+      "region": "Portugal",
+      "publishedAt": "2026-12-26T19:44:05+00:00",
+      "summary": "O espaço aéreo da Polónia foi violado por um drone russo este sábado, denunciou o exército polaco.",
+      "category": "Ciência & Tech"
+    },
+    {
+      "title": "Treinador do Académico de Viseu punido com um jogo de castigo",
+      "url": "https://www.rtp.pt/noticias/futebol-nacional/treinador-do-academico-de-viseu-punido-com-um-jogo-de-castigo_d1787849",
+      "source": "RTP Notícias",
+      "region": "Portugal",
+      "publishedAt": "2026-12-26T19:36:41+00:00",
+      "summary": "O treinador do Académico de Viseu, Bruno Pinheiro, foi punido com um jogo de castigo pelo Conselho de Disciplina da Federação Portuguesa de Futebol, face à expulsão, por protestos, no encontro frente ao Sporting de Braga.",
+      "category": "Esportes"
+    },
+    {
+      "title": "Brighton goleia Fulham e assume vice-liderança provisória da Premier League",
+      "url": "https://www.cnnbrasil.com.br/esportes/futebol/futebol-internacional/futebol-ingles/brighton-goleia-fulham-e-assume-vice-lideranca-provisoria-da-premier-league/",
+      "source": "CNN Brasil",
+      "region": "Brasil",
+      "publishedAt": "2026-12-26T19:33:16+00:00",
+      "summary": "Com dois gols de Jack Hinshelwood e outros dois marcados por Kostoulas e Ayari, equipe chega aos 33 pontos e fica provisoriamente a quatro do líder Arsenal",
+      "category": "Esportes"
+    },
+    {
+      "title": "Wolves de Peixoto aproxima-se da liderança apesar do terceiro jogo seguido sem vencer",
+      "url": "https://www.rtp.pt/noticias/futebol-internacional/wolves-de-peixoto-aproxima-se-da-lideranca-apesar-do-terceiro-jogo-seguido-sem-vencer_d1787848",
+      "source": "RTP Notícias",
+      "region": "Portugal",
+      "publishedAt": "2026-12-26T19:32:31+00:00",
+      "summary": "O treinador português César Peixoto, ao comando do Wolverhampton, aproximou-se da liderança do Championship, o segundo escalão do futebol inglês, apesar do empate caseiro (2-2) frente aos galeses do Swansea City.",
+      "category": "Esportes"
+    },
+    {
+      "title": "Comitê aprova medidas para ampliar uso de Itaipu e Belo Monte nos horários de pico",
+      "url": "https://www.cnnbrasil.com.br/infra/comite-aprova-medidas-para-ampliar-uso-de-itaipu-e-belo-monte-nos-horarios-de-pico/",
+      "source": "CNN Brasil",
+      "region": "Brasil",
+      "publishedAt": "2026-12-26T19:31:22+00:00",
+      "summary": "Grupo terá um ano para propor alternativas para a usina binacional; no Xingu, diretrizes buscam conciliar geração, proteção ambiental e usos da água",
+      "category": "Mundo"
+    },
+    {
+      "title": "Pelo menos 21 pessoas morrem esmagadas na Nigéria",
+      "url": "https://observador.pt/2026/12/26/pelo-menos-21-pessoas-morrem-esmagadas-na-nigeria-em-evento-para-receber-comida-e-presentes-de-natal/",
+      "source": "Observador",
+      "region": "Portugal",
+      "publishedAt": "2026-12-26T19:27:53+00:00",
+      "summary": "Elementos da comunidade cristã estavam reunidos para receber presentes e comida de Natal, numa iniciativa para incentivar a harmonia religiosa.",
+      "category": "Mundo"
+    },
+    {
+      "title": "Diogo Santos e Portugal nomeados pela Futsal Planet",
+      "url": "https://observador.pt/2026/12/26/selecao-portuguesa-de-futsal-e-diogo-santos-entre-os-nomeados-a-melhor-do-mundo/",
+      "source": "Observador",
+      "region": "Portugal",
+      "publishedAt": "2026-12-26T19:18:57+00:00",
+      "summary": "A seleção nacional e o ala do Sporting Diogo Santos, de 24 anos, estão entre os candidatos da Futsal Planet. Os vencedores serão conhecidos a 7 de janeiro de 2027.",
+      "category": "Esportes"
+    },
+    {
+      "title": "Harry Potter é fã de Maradona? Nova série revela admiração pelo craque argentino",
+      "url": "https://www.cnnbrasil.com.br/esportes/futebol/futebol-internacional/harry-potter-e-fa-de-maradona-nova-serie-revela-admiracao-pelo-craque-argentino/",
+      "source": "CNN Brasil",
+      "region": "Brasil",
+      "publishedAt": "2026-12-26T19:17:23+00:00",
+      "summary": "Cena da nova produção mostra foto do craque argentino com camisa da Argentina de 1990 na parede do quarto do protagonista",
+      "category": "Mundo"
+    },
+    {
+      "title": "Buscas por jovem no mar da Póvoa pausadas até domingo",
+      "url": "https://observador.pt/2026/12/26/buscas-pelo-jovem-desaparecido-no-mar-da-povoa-de-varzim-interrompidas-ao-final-da-tarde/",
+      "source": "Observador",
+      "region": "Portugal",
+      "publishedAt": "2026-12-26T19:15:30+00:00",
+      "summary": "O jovem de 23 anos desapareceu na praia das Pedras Negras no dia de Natal após entrar em dificuldades na água. Um amigo foi resgatado. As operações mobilizaram 26 operacionais e um helicóptero.",
+      "category": "Mundo"
+    },
+    {
+      "title": "19h Onze mortos em Gaza",
+      "url": "https://www.rtp.pt/noticias/noticiario-antena1/19h-onze-mortos-em-gaza_a1_1787846",
+      "source": "RTP Notícias",
+      "region": "Portugal",
+      "publishedAt": "2026-12-26T19:15:03+00:00",
       "summary": "",
       "category": "Mundo"
     },
     {
-      "title": "Lula confirma Fátima Bezerra no Ministério da Mulheres",
-      "url": "https://www.cnnbrasil.com.br/politica/lula-confirma-fatima-bezerra-no-ministerio-da-mulheres/",
-      "source": "CNN Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-26T16:11:36+00:00",
-      "summary": "Futura ministra é atual governadora do Rio Grande do Norte",
-      "category": "Mundo"
-    },
-    {
-      "title": "Lula anuncia Fátima Bezerra como ministra das Mulheres",
-      "url": "https://g1.globo.com/politica/noticia/2026/12/26/lula-anuncia-fatima-bezerra-como-ministra-das-mulheres.ghtml",
-      "source": "G1",
-      "region": "Brasil",
-      "publishedAt": "2026-12-26T16:11:07+00:00",
-      "summary": "Lula ao lado da governadora Fátima Bezerra durante evento no Rio Grande do Norte. Ricardo Stuckert/PR O presidente Luiz Inácio Lula da Silva (PT) anunciou neste sábado (26) a ex-governadora Fátima Bezerra para o Ministério das Mulheres. Segundo o presidente, a atual ministra, Márcia Lopes, já foi avisada da troca a par",
+      "title": "19h. JPP critica mensagem de Natal do Primeiro-Ministro",
+      "url": "https://observador.pt/programas/noticiario/as-noticias-das-19h-2259/",
+      "source": "Observador",
+      "region": "Portugal",
+      "publishedAt": "2026-12-26T19:13:17+00:00",
+      "summary": "O deputado único do JPP considera preocupante que Luis Montenegro apelida de populistas as propostas da oposição. E ainda, Dois caças polacos intercetaram avião Russo no mar Báltico.",
       "category": "Política"
     },
     {
-      "title": "Hezbollah interrompe trégua e bloqueia aeroporto de Beirute",
-      "url": "https://observador.pt/2026/12/26/hezbollah-interrompe-tregua-de-natal-e-bloqueia-aeroporto-de-beirute/",
+      "title": "Falha no motor de arranque põe dois milhões de BMW em risco",
+      "url": "https://observador.pt/2026/12/26/bmw-vai-ter-de-chamar-ate-dois-milhoes-de-veiculos-a-oficina-devido-a-problema-tecnico/",
       "source": "Observador",
       "region": "Portugal",
-      "publishedAt": "2026-12-26T16:10:24+00:00",
-      "summary": "O Hezbollah bloqueou as vias de acesso ao aeroporto de Beirute, no Líbano. O cenário inclui pneus em chamas, ruas cobertas de destroços e viajantes a pé.",
-      "category": "Mundo"
+      "publishedAt": "2026-12-26T19:08:45+00:00",
+      "summary": "Clientes da BMW são aconselhados a estacionar os carros só ao ar livre e longe de edifícios. O problema, ligado a um componente da Valeo, já levou a recolhas em 2025 e ao longo de 2026.",
+      "category": "Esportes"
     },
     {
-      "title": "Ônibus de São Paulo passam a circular sem cobradores a partir deste sábado por conta da escala 5×2",
-      "url": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/onibus-de-sao-paulo-passam-a-circular-sem-cobradores-a-partir-deste-sabado-por-conta-da-escala-5x2/",
-      "source": "CNN Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-26T16:09:56+00:00",
-      "summary": "Medida vale para 340 linhas aos sábados e para toda a frota aos domingos. A SPTrans afirma que não haverá demissões de funcionários por conta da mudança",
-      "category": "Mundo"
-    },
-    {
-      "title": "Loja é invadida e roubada no Dia de Natal, no Centro de Campina Grande; VÍDEO",
-      "url": "https://g1.globo.com/pb/paraiba/noticia/2026/12/26/loja-e-invadida-e-roubada-no-dia-de-natal-no-centro-de-campina-grande-video.ghtml",
-      "source": "G1",
-      "region": "Brasil",
-      "publishedAt": "2026-12-26T16:09:19+00:00",
-      "summary": "Loja é invadida e roubada no Dia de Natal, em Campina Grande Um homem entrou em um terreno abandonado e invadiu uma loja de consignados na tarde desta sexta-feira (25), feriado de Natal, em 13 de Maio. ✅ Clique aqui para seguir o canal do g1 PB no WhatsApp Imagens de câmeras de segurança registraram a ação. O suspeito ",
-      "category": "Mundo"
-    },
-    {
-      "title": "Diego Lopes sobre “xingamento”: “Se ofendeu, a carapuça serviu”",
-      "url": "https://www.cnnbrasil.com.br/esportes/lutas/diego-lopes-sobre-xingamento-se-ofendeu-a-carapuca-serviu/",
-      "source": "CNN Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-26T16:08:31+00:00",
-      "summary": "Lutador brasileiro afirma que fala foi direcionada a quem duvidou de sua trajetória e potencial no UFC, não aos torcedores de Charles 'do Bronxs'",
-      "category": "Mundo"
-    },
-    {
-      "title": "Aposentado morre após ser atropelado por carro na BR-174, em Boa Vista",
-      "url": "https://g1.globo.com/rr/roraima/noticia/2026/12/26/aposentado-morre-apos-ser-atropelado-por-carro-na-br-174-em-boa-vista.ghtml",
-      "source": "G1",
-      "region": "Brasil",
-      "publishedAt": "2026-12-26T16:07:07+00:00",
-      "summary": "O acidente ocorreu próximo ao km 496, após o viaduto do bairro Raiar do Sol, na região do bairro Bela Vista Arquivo pessoal O aposentado guianense, Justin Alfred, de 73 anos, morreu após ser atropelado por um carro na noite desta quinta-feira (25), na BR-174. O acidente ocorreu próximo ao km 496, no bairro Bela Vista, ",
-      "category": "Mundo"
-    },
-    {
-      "title": "Assista ao Gazeta Meio Dia - edição regional",
-      "url": "https://g1.globo.com/es/espirito-santo/ao-vivo/ao-vivo-assista-ao-gazeta-meio-dia-edicao-regional.ghtml",
-      "source": "G1",
-      "region": "Brasil",
-      "publishedAt": "2026-12-26T16:05:35+00:00",
-      "summary": "Assista ao Gazeta Meio Dia - edição regional Fique bem informado com o seu jornal da hora do almoço.",
-      "category": "Mundo"
-    },
-    {
-      "title": "Assista ao Gazeta Meio Dia",
-      "url": "https://g1.globo.com/es/espirito-santo/ao-vivo/ao-vivo-assista-gazeta-meio-dia.ghtml",
-      "source": "G1",
-      "region": "Brasil",
-      "publishedAt": "2026-12-26T16:05:13+00:00",
-      "summary": "Assista ao Gazeta Meio Dia Fique bem informado com o seu jornal da hora do almoço.",
-      "category": "Mundo"
-    },
-    {
-      "title": "AO VIVO: assista à programação da NSC TV",
-      "url": "https://g1.globo.com/sc/santa-catarina/ao-vivo/assista-ao-vivo-aos-telejornais-da-nsc.ghtml",
-      "source": "G1",
-      "region": "Brasil",
-      "publishedAt": "2026-12-26T16:04:17+00:00",
-      "summary": "AO VIVO: assista à programação da NSC TV Saiba telefones, endereços e sites das reportagens exibidas",
-      "category": "Mundo"
-    },
-    {
-      "title": "Ferrari: “Demitiria Leclerc para ter Hamilton”, diz campeão de F1",
-      "url": "https://www.cnnbrasil.com.br/esportes/automobilismo/ferrari-demitiria-leclerc-para-ter-hamilton-diz-campeao-de-f1/",
-      "source": "CNN Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-26T16:03:53+00:00",
-      "summary": "Campeão mundial de 1979, Jody Scheckter analisou disputas entre Hamilton e Leclerc e não hesitaria em dispensar um deles",
-      "category": "Mundo"
-    },
-    {
-      "title": "Operação da Polícia Militar tem reforço aéreo e apreende granadas em Volta Redonda",
-      "url": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/26/operacao-da-policia-militar-tem-reforco-aereo-e-apreende-granadas-em-volta-redonda.ghtml",
-      "source": "G1",
-      "region": "Brasil",
-      "publishedAt": "2026-12-26T16:03:21+00:00",
-      "summary": "Operação da Polícia Militar tem reforço aéreo e apreende granadas em Volta Redonda Divulgação/Prefeitura de Volta Redonda A operação da Polícia Militar, em Volta Redonda (RJ), ganhou reforço áereo no início da tarde deste sábado (26). Um helicóptero equipado com tecnologia de rastreamento chegou ao munícipio para atuar",
-      "category": "Ciência & Tech"
-    },
-    {
-      "title": "Onda de calor acende alerta para a saúde em Itaperuna",
-      "url": "https://g1.globo.com/rj/norte-fluminense/noticia/2026/12/26/onda-de-calor-acende-alerta-para-a-saude-em-itaperuna-upa-registra-144-casos-em-dezembro.ghtml",
-      "source": "G1",
-      "region": "Brasil",
-      "publishedAt": "2026-12-26T16:02:49+00:00",
-      "summary": "O número de casos representa 11,8% dos registros de diagnósticos classificados pela Classificação Internacional de Doenças (CID). Diego Varsi A onda de calor que atinge municípios do Noroeste Fluminense acende um alerta para a saúde da população. Unidades de saúde da região registraram atendimentos por doenças e sintom",
-      "category": "Saúde"
-    },
-    {
-      "title": "Wellina Gondim, psicóloga que morreu aos 45 anos, teve carreira de mais de 20 anos; 'ausência será sentida pela categoria'",
-      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/26/psicologa-morreu-trajetoria.ghtml",
-      "source": "G1",
-      "region": "Brasil",
-      "publishedAt": "2026-12-26T16:02:42+00:00",
-      "summary": "Wellina Gondim de Oliveira Nolleto Reprodução/Instagram A psicóloga Wellina Gondim de Oliveira Nolleto, que morreu aos 45 anos, na quinta-feira (24), tinha mais de 20 anos de carreira. Em nota de pesar, o Conselho Regional de Psicologia da 21ª Região (CRP-21) lamentou a morte precoce da profissional e destacou sua cont",
-      "category": "Mundo"
-    },
-    {
-      "title": "Harry Potter e uma questão filosofal: será isto para sempre?",
-      "url": "https://observador.pt/especiais/harry-potter-e-uma-questao-filosofal-e-possivel-viver-neste-feitico-para-sempre/",
+      "title": "Foto mostra Milei a rir-se de Lula durante encontro?",
+      "url": "https://observador.pt/factchecks/fact-check-fotografia-mostra-o-presidente-argentino-a-rir-se-de-lula-da-silva-durante-encontro-do-mercosul/",
       "source": "Observador",
       "region": "Portugal",
-      "publishedAt": "2026-12-26T16:02:31+00:00",
-      "summary": "O primeiro livro está prestes a fazer 30 anos e uma nova série que o adapta estreia-se na HBO. O encanto permanece, os novos fãs aparecem e os adultos que cresceram com Harry não o largam. Porquê?",
+      "publishedAt": "2026-12-26T19:04:10+00:00",
+      "summary": "Milei \"ri e zomba\" de Lula em fotografia que está a circular nas redes sociais. Presidente argentino teria ridicularizado homólogo brasileiro durante última cimeira do Mercosul. Imagem será \"real\"?",
+      "category": "Política"
+    },
+    {
+      "title": "Palmeirenses Gómez e Flaco disputam Rei da America com Messi e Paredes",
+      "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/palmeirenses-gomez-e-flaco-disputam-rei-da-america-com-messi-e-paredes",
+      "source": "Agência Brasil",
+      "region": "Brasil",
+      "publishedAt": "2026-12-26T19:04:00+00:00",
+      "summary": "Campeões da Libertadores e da Copa do Brasil em 2026, o zagueiro Gustavo Gómez e o atacante Flaco López, do Palmeiras, estão na final do prêmio Rei da América de 2026 . A premiação é uma realização do jornal El País , do Uruguai. Os atletas do time paulista disputam a honraria com os argentinos Lionel Messi, do Inter M",
+      "category": "Esportes"
+    },
+    {
+      "title": "Bets não regulamentadas serão proibidas de patrocinar equipes da Premier League",
+      "url": "https://www.cnnbrasil.com.br/esportes/futebol/futebol-internacional/futebol-ingles/bets-nao-regulamentadas-serao-proibidas-de-patrocinar-equipes-da-premier-league/",
+      "source": "CNN Brasil",
+      "region": "Brasil",
+      "publishedAt": "2026-12-26T19:03:05+00:00",
+      "summary": "Proibição afetará uniformes, estádios e anúncios, impactando grandes clubes ingleses a partir de 2027",
+      "category": "Mundo"
+    },
+    {
+      "title": "Brighton goleia Fulham e é vice à espera da entrada em campo do City",
+      "url": "https://www.rtp.pt/noticias/futebol-internacional/brighton-goleia-fulham-e-e-vice-a-espera-da-entrada-em-campo-do-city_d1787845",
+      "source": "RTP Notícias",
+      "region": "Portugal",
+      "publishedAt": "2026-12-26T19:00:53+00:00",
+      "summary": "O Brighton teve sábado uma vitória categórica na visita ao Fulham (4-0), na 17.ª jornada da Liga inglesa de futebol, numa tarde de ‘boxing day’ em que Mateus Fernandes, do Tottenham, bateu António Silva, no Bournemouth.",
+      "category": "Esportes"
+    },
+    {
+      "title": "Quatro feridos em colisão entre autocarro sem passageiros e dois ligeiros na EN398 em Olhão",
+      "url": "https://www.rtp.pt/noticias/pais/quatro-feridos-em-colisao-entre-autocarro-sem-passageiros-e-dois-ligeiros-na-en398-em-olhao_n1787842",
+      "source": "RTP Notícias",
+      "region": "Portugal",
+      "publishedAt": "2026-12-26T18:50:10+00:00",
+      "summary": "Um acidente entre um autocarro, que seguia sem passageiros, e dois veículos ligeiros, provocou quatro feridos e obrigou ao corte do trânsito na Estrada Nacional 398, em Olhão, no Algarve. Um ferido em estado grave foi helitransportado para Lisboa.",
+      "category": "Mundo"
+    },
+    {
+      "title": "Caso Master: Fachin dá prazo de 5 dias para Mendonça rebater PGR",
+      "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/caso-master-fachin-da-prazo-de-5-dias-para-mendonca-rebater-pgr",
+      "source": "Agência Brasil",
+      "region": "Brasil",
+      "publishedAt": "2026-12-26T18:24:00+00:00",
+      "summary": "O presidente do Supremo Tribunal Federal (STF), ministro Edson Fachin, estabeleceu, neste sábado (26), o prazo de cinco dias corridos, a contar de 7 de janeiro, para que o ministro André Mendonça se manifeste, caso queira, sobre o pedido da Procuradoria-Geral da República (PGR) para afastá-lo da relatoria do caso Maste",
+      "category": "Política"
+    },
+    {
+      "title": "18h É preciso valorizar as queixas das vítimas de violência doméstica",
+      "url": "https://www.rtp.pt/noticias/noticiario-antena1/18h-e-preciso-valorizar-as-queixas-das-vitimas-de-violencia-domestica_a1_1787840",
+      "source": "RTP Notícias",
+      "region": "Portugal",
+      "publishedAt": "2026-12-26T18:18:02+00:00",
+      "summary": "",
+      "category": "Mundo"
+    },
+    {
+      "title": "Suspensas buscas por jovem desaparecido na praia das Pedras Negras na Póvoa de Varzim",
+      "url": "https://www.rtp.pt/noticias/pais/suspensas-buscas-por-jovem-desaparecido-na-praia-das-pedras-negras-na-povoa-de-varzim_n1787839",
+      "source": "RTP Notícias",
+      "region": "Portugal",
+      "publishedAt": "2026-12-26T18:08:18+00:00",
+      "summary": "Terminaram por hoje as buscas pelo jovem de 23 anos que desapareceu, no dia de Natal, no mar ao fim na praia das Pedras Negras, na Póvoa de Varzim.",
+      "category": "Mundo"
+    },
+    {
+      "title": "Lula anuncia Kassab em Cidades, e Fátima Bezerra na pasta de Mulheres",
+      "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-anuncia-kassab-em-cidades-e-fatima-bezerra-na-pasta-de-mulheres",
+      "source": "Agência Brasil",
+      "region": "Brasil",
+      "publishedAt": "2026-12-26T17:51:00+00:00",
+      "summary": "O presidente Luiz Inácio Lula da Silva anunciou neste sábado (26), durante live nas redes sociais, mais dois nomes que vão compor sua equipe de ministros a partir de 2027. Um deles é o presidente nacional do PSD, Gilberto Kassab, ex-prefeito de São Paulo, que ocupará o Ministério das Cidades. O outro é Fátima Bezerra (",
+      "category": "Política"
+    },
+    {
+      "title": "Programação leva público ao Museu da Imagem e do Som no Rio",
+      "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/programacao-diversa-leva-publico-ao-museu-da-imagem-e-do-som-no-rio",
+      "source": "Agência Brasil",
+      "region": "Brasil",
+      "publishedAt": "2026-12-26T17:37:00+00:00",
+      "summary": "O Museu da Imagem e do Som do Rio (MIS) continua até 31 de janeiro com a Temporada de Encontros e Memórias. Neste sábado (26), às 16h, o historiador, escritor e compositor Luiz Antônio Simas apresenta a aula aberta Brasilidades, a cultura como caminho da transformação social. A entrada é gratuita. O escritor vai aborda",
       "category": "Cultura"
     },
     {
-      "title": "Mulheres ficam ilhadas sobre carro durante enxurrada no interior de SP",
-      "url": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/26/mulheres-ficam-ilhadas-sobre-carro-durante-enxurrada-no-interior-de-sp.ghtml",
-      "source": "G1",
+      "title": "Lula lamenta incêndio em lar de idosos de SC e promete fiscalização",
+      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/lula-lamenta-incendio-em-lar-de-idosos-de-sc-e-promete-fiscalizacao",
+      "source": "Agência Brasil",
       "region": "Brasil",
-      "publishedAt": "2026-12-26T16:02:26+00:00",
-      "summary": "Mulheres ficam ilhadas sobre carro durante enxurrada em Campinas Reprodução/EPTV Duas mulheres ficaram ilhadas em cima de um carro durante a enxurrada que atingiu Campinas (SP) na noite de sexta-feira (25). A cena foi gravada e mostra uma delas sobre o teto do veículo, que ficou quase totalmente encoberto pela água. O ",
-      "category": "Mundo"
-    },
-    {
-      "title": "Lula confirma convite para Kassab comandar Ministério das Cidades",
-      "url": "https://www.cnnbrasil.com.br/politica/lula-confirma-convite-para-kassab-comandar-ministerio-das-cidades/",
-      "source": "CNN Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-26T16:00:58+00:00",
-      "summary": "Presidente afirma que dirigente do PSD \"sabe como funciona o ministério\" e \"tem o direito de ser ministro de qualquer coisa\"",
+      "publishedAt": "2026-12-26T15:44:00+00:00",
+      "summary": "O presidente Luiz Inácio Lula da Silva se manifestou nesse sábado (26) sobre o trágico incêndio em um lar de idosos no município de Porto Belo (SC), que deixou 14 mortos e outros sete feridos. A tragédia ocorreu na noite de sexta-feira (25) na casa de repouso Lírio do Campo. Notícias relacionadas: Casa de idosos em Por",
       "category": "Política"
-    },
-    {
-      "title": "Análise: JD Vance não é o sucessor de Trump que a direita dos EUA procura",
-      "url": "https://www.cnnbrasil.com.br/internacional/analise-jd-vance-nao-e-o-sucessor-de-trump-que-a-direita-dos-eua-procura/",
-      "source": "CNN Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-26T16:00:44+00:00",
-      "summary": "Vice-presidente americano não demonstrou ter perfil necessário para liderar partido republicano nas eleições presidenciais de 2028 durante suas aparições em comícios e eventos do partido",
-      "category": "Política"
-    },
-    {
-      "title": "Zelensky alerta para grande ataque russo até ao fim do ano",
-      "url": "https://observador.pt/2026/12/26/zelensky-alerta-para-ataque-russo-de-grande-escala-ate-ao-final-do-ano/",
-      "source": "Observador",
-      "region": "Portugal",
-      "publishedAt": "2026-12-26T16:00:14+00:00",
-      "summary": "Zelensky diz que \"um ataque de grande amplitude poderá acontecer alguns dias antes do ano novo\". Kiev denunciou 7.383 violações do cessar-fogo de Natal por parte da Rússia.",
-      "category": "Cultura"
-    },
-    {
-      "title": "Pelo menos 20 mortes em novo esmagamento na Nigéria",
-      "url": "https://observador.pt/2026/12/26/pelo-menos-20-mortes-em-novo-esmagamento-durante-distribuicao-de-alimentos-na-nigeria/",
-      "source": "Observador",
-      "region": "Portugal",
-      "publishedAt": "2026-12-26T15:55:59+00:00",
-      "summary": "Pelo menos 20 mulheres morreram num esmagamento durante uma distribuição de alimentos no nordeste da Nigéria.",
-      "category": "Mundo"
-    },
-    {
-      "title": "Tadeu se despede do Goiás com choro e reforça o Internacional",
-      "url": "https://www.cnnbrasil.com.br/esportes/futebol/internacional-futebol/tadeu-se-despede-do-goias-com-choro-e-reforca-o-internacional/",
-      "source": "CNN Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-26T15:55:23+00:00",
-      "summary": "Ídolo do Goiás vai às lágrimas em despedida e é reforço do Internacional para a Série B de 2027",
-      "category": "Mundo"
-    },
-    {
-      "title": "Grupo pró-iraniano no Iraque alerta para detenções",
-      "url": "https://observador.pt/2026/12/26/grupo-pro-iraniano-no-iraque-pede-a-residentes-que-se-afastem-da-embaixada-dos-eua/",
-      "source": "Observador",
-      "region": "Portugal",
-      "publishedAt": "2026-12-26T15:53:58+00:00",
-      "summary": "O Kataib Hezbollah pediu a residentes de Bagdad que vivem perto da embaixada dos EUA que se afastem, denunciando a detenção de vários membros pelas autoridades, aliadas de Washington.",
-      "category": "Mundo"
     },
     {
       "title": "Mobilidade urbana é questão de desigualdade social, diz especialista",
@@ -232,107 +484,8 @@
       "source": "Agência Brasil",
       "region": "Brasil",
       "publishedAt": "2026-12-26T15:38:00+00:00",
-      "summary": "A mobilidade urbana é questão de desigualdade social. A conclusão é da diretora-executiva do Instituto de Políticas de Transporte e Desenvolvimento (ITDP Brasil), arquiteta Clarisse Cunha Linke. A distribuição de empregos, serviços e infraestrutura de transporte pelo território têm impacto no acesso desigual da populaç",
+      "summary": "A mobilidade urbana é questão de desigualdade social. A conclusão é da diretora-executiva do Instituto de Políticas de Transporte e Desenvolvimento (ITDP Brasil), arquiteta Clarisse Cunha Linke. A distribuição de empregos, serviços e infraestrutura de transporte pelo território tem impacto no acesso desigual da populaç",
       "category": "Economia"
-    },
-    {
-      "title": "Motorista saca pistola depois de acidente na Rodovia dos Imigrantes, atira após discussão, foge para a mata e ataca policiais",
-      "url": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/motorista-saca-pistola-depois-de-acidente-na-rodovia-dos-imigrantes-atira-apos-discussao-foge-para-a-mata-e-ataca-policiais/",
-      "source": "CNN Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-26T15:33:47+00:00",
-      "summary": "Homem sacou arma após colisão envolvendo dois carros e uma carreta na manhã deste sábado (26); suspeito tem passagem pela polícia e buscas por ele seguem na mata",
-      "category": "Mundo"
-    },
-    {
-      "title": "Ministro acredita que novo sistema pode transformar ensino",
-      "url": "https://observador.pt/2026/12/26/ministro-da-educacao-acredita-que-novo-sistema-digital-de-informacoes-pode-transformar-gestao-do-ensino-publico/",
-      "source": "Observador",
-      "region": "Portugal",
-      "publishedAt": "2026-12-26T15:32:47+00:00",
-      "summary": "Fernando Alexandre diz ao Público que novo sistema digital de recolha e análise de informação vai transformar o modo como se gerem os recursos da educação. Número de alunos sem aulas é só o princípio.",
-      "category": "Política"
-    },
-    {
-      "title": "Alckmin quer concluir formato do Ministério da Segurança Pública antes da virada do ano",
-      "url": "https://www.cnnbrasil.com.br/politica/alckmin-espera-concluir-nova-estrutura-da-seguranca-publica-na-proxima-semana/",
-      "source": "CNN Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-26T15:31:36+00:00",
-      "summary": "Vice-presidente diz estar \"ouvindo bastante\" para “errar menos” na escolha do time que atuará na nova pasta",
-      "category": "Política"
-    },
-    {
-      "title": "Navio de guerra dos EUA avistado ao largo de Cuba",
-      "url": "https://www.rtp.pt/noticias/mundo/navio-de-guerra-dos-eua-avistado-ao-largo-de-cuba_n1787829",
-      "source": "RTP Notícias",
-      "region": "Portugal",
-      "publishedAt": "2026-12-26T15:14:03+00:00",
-      "summary": "O navio de guerra da Marinha dos EUA \"Hershel \"Woody\" Williams\" foi avistado nos últimos dias ao largo da costa de Cuba por passageiros de um cruzeiro, numa altura em que o receio de um possível ataque militar norte-americano paira sobre a ilha governada pelo regime comunista.",
-      "category": "Mundo"
-    },
-    {
-      "title": "15h Aumentou o número de mulheres assassinadas",
-      "url": "https://www.rtp.pt/noticias/noticiario-antena1/15h-aumentou-o-numero-de-mulheres-assassinadas_a1_1787830",
-      "source": "RTP Notícias",
-      "region": "Portugal",
-      "publishedAt": "2026-12-26T15:14:02+00:00",
-      "summary": "",
-      "category": "Mundo"
-    },
-    {
-      "title": "15h. Kiev. Milhares de residências sem aquecimento",
-      "url": "https://observador.pt/programas/noticiario/as-noticias-das-15h-2556/",
-      "source": "Observador",
-      "region": "Portugal",
-      "publishedAt": "2026-12-26T15:13:11+00:00",
-      "summary": "Retoma dos ataques russos contra a Ucrânia, após fim da trégua de Natal, deixa mais de 3 mil habitações sem eletricidade. Isto, numa altura em que a capital ucraniana enfrenta temperaturas negativas.",
-      "category": "Mundo"
-    },
-    {
-      "title": "Lula critica formação de jogadores e elege Neymar como último craque do Brasil",
-      "url": "https://www.cnnbrasil.com.br/esportes/futebol/lula-critica-formacao-de-jogadores-e-elege-neymar-como-ultimo-craque-do-brasil/",
-      "source": "CNN Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-26T15:12:06+00:00",
-      "summary": "Presidente falou sobre o cenário atual do futebol brasileiro e mundial durante live com o deputado André Janones e fez comparação com décadas anteriores",
-      "category": "Política"
-    },
-    {
-      "title": "Barcos da Previdência fazem mais de 58 mil atendimentos em 2026",
-      "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/barcos-da-previdencia-fazem-mais-de-58-mil-atendimentos-em-2026/",
-      "source": "CNN Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-26T15:09:32+00:00",
-      "summary": "Embarcações levaram serviços previdenciários a 105 municípios; Amazonas concentrou a maior parcela dos atendimentos",
-      "category": "Mundo"
-    },
-    {
-      "title": "José é um dos últimos sopradores de vidro científico",
-      "url": "https://observador.pt/especiais/nao-ha-mais-ninguem-os-sopradores-de-vidro-cientifico-estao-a-extinguir-se-e-jose-luis-e-um-dos-ultimos-em-portugal/",
-      "source": "Observador",
-      "region": "Portugal",
-      "publishedAt": "2026-12-26T15:01:27+00:00",
-      "summary": "O homem de 65 anos produz material de laboratório há quase 40 anos e ainda tem muito trabalho. Porém, não tem ninguém que lhe suceda.",
-      "category": "Ciência & Tech"
-    },
-    {
-      "title": "Especialista diz que um “vírus coríntio” se espalhou por Washington no governo Trump; entenda",
-      "url": "https://www.cnnbrasil.com.br/internacional/especialista-diz-que-um-virus-corintio-se-espalhou-por-washington-no-governo-trump-entenda/",
-      "source": "CNN Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-26T15:00:08+00:00",
-      "summary": "Colunas desta arquitetura da Grécia antiga viraram uma marca da administração do atual presidente, que inclui os pilares na grande maioria dos seus projetos arquitetônicos",
-      "category": "Política"
-    },
-    {
-      "title": "Arábia Saudita. Dois mortos e 24 feridos após interceção de míssil houthi",
-      "url": "https://www.rtp.pt/noticias/mundo/arabia-saudita-dois-mortos-e-24-feridos-apos-intercecao-de-missil-houthi_n1787823",
-      "source": "RTP Notícias",
-      "region": "Portugal",
-      "publishedAt": "2026-12-26T15:00:03+00:00",
-      "summary": "Pelo menos duas pessoas morreram e outras 24 ficaram após a queda de estilhaços de um míssil de cruzeiro lançado pelos Houthis, indicaram as autoridades sauditas.",
-      "category": "Mundo"
     },
     {
       "title": "Com temperatura elevada, Rio entra no quarto dia com nível de Calor 5",
@@ -344,51 +497,6 @@
       "category": "Clima"
     },
     {
-      "title": "\"Os Guerreiros do Inverno\". Policial de Olivier Norek baseia-se em história real",
-      "url": "https://www.rtp.pt/noticias/cultura/os-guerreiros-do-inverno-policial-de-olivier-norek-baseia-se-em-historia-real_v1787827",
-      "source": "RTP Notícias",
-      "region": "Portugal",
-      "publishedAt": "2026-12-26T14:54:48+00:00",
-      "summary": "É um policial inspirado na história que, por estes dias, ameaça repetir-se. \"Os Guerreiros do Inverno\", do francês Olivier Norek, lembra a resistência finlandesa contra a invasão soviética de 1939.",
-      "category": "Mundo"
-    },
-    {
-      "title": "Associação Renovar a Mouraria promove aulas de português",
-      "url": "https://www.rtp.pt/noticias/pais/associacao-renovar-a-mouraria-promove-aulas-de-portugues_v1787826",
-      "source": "RTP Notícias",
-      "region": "Portugal",
-      "publishedAt": "2026-12-26T14:52:49+00:00",
-      "summary": "O bairro da Mouraria, em Lisboa, é uma das zonas multiculturais da capital. Para ajudar a acolher os imigrantes, uma associação tem apostado nas aulas de português, com turmas só de mulheres.",
-      "category": "Cultura"
-    },
-    {
-      "title": "Kit Via Azul. Um modelo de assistência pré-hospitalar para o autismo",
-      "url": "https://www.rtp.pt/noticias/pais/kit-via-azul-um-modelo-de-assistencia-pre-hospitalar-para-o-autismo_v1787825",
-      "source": "RTP Notícias",
-      "region": "Portugal",
-      "publishedAt": "2026-12-26T14:51:49+00:00",
-      "summary": "Os bombeiros de Izeda, em Bragança, desenvolveram uma resposta eficaz para lidar com crianças e adultos que estão no espetro do autismo.",
-      "category": "Saúde"
-    },
-    {
-      "title": "Porto do Funchal com mais movimento desde o início do ano",
-      "url": "https://observador.pt/2026/12/26/porto-do-funchal-com-mais-movimento-desde-o-inicio-do-ano-apesar-de-forte-quebra-em-novembro/",
-      "source": "Observador",
-      "region": "Portugal",
-      "publishedAt": "2026-12-26T14:47:12+00:00",
-      "summary": "O Porto do Funchal recebeu mais de 637 mil passageiros de navios de cruzeiro desde o início do ano. Em novembro houve uma forte queda de movimento devido ao mau tempo.",
-      "category": "Clima"
-    },
-    {
-      "title": "Paraguai. Cidade de 7500 habitantes evacuada devido a cheias",
-      "url": "https://observador.pt/2026/12/26/cidade-de-7-500-habitantes-evacuada-no-paraguai-devido-a-cheias-provocadas-pelo-el-nino/",
-      "source": "Observador",
-      "region": "Portugal",
-      "publishedAt": "2026-12-26T14:40:34+00:00",
-      "summary": "Cidade de Alberdi, no Paraguai, está \"virtualmente rodeada de água e, com apenas um ponto de acesso terrestre, corre o risco de ficar completamente isolada\".",
-      "category": "Mundo"
-    },
-    {
       "title": "Casa de idosos em Porto Belo estava com alvará regular, diz prefeitura",
       "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/casa-de-idosos-em-porto-belo-estava-com-alvara-regular-diz-prefeitura",
       "source": "Agência Brasil",
@@ -396,33 +504,6 @@
       "publishedAt": "2026-12-26T14:31:00+00:00",
       "summary": "A Prefeitura de Porto Belo (SC) e o Corpo de Bombeiros afirmaram, em coletiva de imprensa neste sábado (26), que a Casa de Repouso Lírio do Campo estava com todos os alvarás regulares. O local funcionava há 13 anos e tinha capacidade autorizada para até 30 pessoas. Catorze idosos morreram no incêndio no local na sexta-",
       "category": "Clima"
-    },
-    {
-      "title": "Missão do Comité Paralímpico. O desporto como ferramenta de inclusão",
-      "url": "https://www.rtp.pt/noticias/desporto/missao-do-comite-paralimpico-o-desporto-como-ferramenta-de-inclusao_v1787822",
-      "source": "RTP Notícias",
-      "region": "Portugal",
-      "publishedAt": "2026-12-26T14:27:49+00:00",
-      "summary": "Andrew Parsons elogia o trabalho do Comité Paralímpico português, ele que é o presidente do comité internacional.",
-      "category": "Política"
-    },
-    {
-      "title": "\"Papa-medalhas\". Fernando Pimenta já soma 188 em toda a carreira",
-      "url": "https://www.rtp.pt/noticias/desporto/papa-medalhas-fernando-pimenta-ja-soma-188-em-toda-a-carreira_v1787821",
-      "source": "RTP Notícias",
-      "region": "Portugal",
-      "publishedAt": "2026-12-26T14:26:49+00:00",
-      "summary": "Ganhou medalhas e repetiu títulos de campeão da Europa e do Mundo. Falta-lhe o ouro olímpico.",
-      "category": "Economia"
-    },
-    {
-      "title": "Medicamentos em proximidade. Programa ainda só chega a nove mil doentes",
-      "url": "https://www.rtp.pt/noticias/pais/medicamentos-em-proximidade-programa-ainda-so-chega-a-nove-mil-doentes_v1787820",
-      "source": "RTP Notícias",
-      "region": "Portugal",
-      "publishedAt": "2026-12-26T14:24:49+00:00",
-      "summary": "Há dois anos que os medicamentos só dispensados em hospitais passaram a chegar aos doentes nas farmácias e nos centros de saúde.",
-      "category": "Saúde"
     },
     {
       "title": "Vizinho de casa de repouso salvou cinco idosos em Porto Belo",
@@ -434,42 +515,6 @@
       "category": "Clima"
     },
     {
-      "title": "Finlândia. Rússia volta a violar espaço aéreo com avião",
-      "url": "https://www.rtp.pt/noticias/pais/finlandia-russia-volta-a-violar-espaco-aereo-com-aviao_v1787819",
-      "source": "RTP Notícias",
-      "region": "Portugal",
-      "publishedAt": "2026-12-26T14:19:49+00:00",
-      "summary": "Depois do míssil abatido, a Finlândia suspeita de uma nova violação russa do espaço aéreo do país, desta vez com um avião militar ao serviço de Moscovo.",
-      "category": "Ciência & Tech"
-    },
-    {
-      "title": "Ryanair. Sitava denuncia ilegalidades nos serviços mínimos",
-      "url": "https://observador.pt/2026/12/26/sitava-acusa-ryanair-de-conviver-mal-com-lei-e-denuncia-ilegalidades-nos-servicos-minimos/",
-      "source": "Observador",
-      "region": "Portugal",
-      "publishedAt": "2026-12-26T14:17:50+00:00",
-      "summary": "O Sitava diz que as convocatórias da empresa para assegurar os serviços mínimos \"não são válidas e violam várias dimensões dos direitos dos trabalhadores\".",
-      "category": "Economia"
-    },
-    {
-      "title": "Mensagem do primeiro-ministro. As reações dos partidos",
-      "url": "https://www.rtp.pt/noticias/politica/mensagem-do-primeiro-ministro-as-reacoes-dos-partidos_v1787818",
-      "source": "RTP Notícias",
-      "region": "Portugal",
-      "publishedAt": "2026-12-26T14:17:49+00:00",
-      "summary": "Os partidos da oposição garantem que, na mensagem de Natal, o primeiro-ministro não apresentou respostas nem soluções para os problemas do país.<br />",
-      "category": "Política"
-    },
-    {
-      "title": "Greve na recolha do lixo. Cinco concelhos afetados no distrito de Bragança",
-      "url": "https://www.rtp.pt/noticias/pais/greve-na-recolha-do-lixo-cinco-concelhos-afetados-no-distrito-de-braganca_v1787816",
-      "source": "RTP Notícias",
-      "region": "Portugal",
-      "publishedAt": "2026-12-26T14:13:48+00:00",
-      "summary": "Ao início da manhã de sábado, já era bem visível o impacto da greve na cidade de Mirandela.",
-      "category": "Mundo"
-    },
-    {
       "title": "Incêndio em lar de idosos deixa 14 mortos em Porto Belo (SC)",
       "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/incendio-em-lar-de-idosos-deixa-14-mortos-em-porto-belo-sc",
       "source": "Agência Brasil",
@@ -477,51 +522,6 @@
       "publishedAt": "2026-12-26T13:25:00+00:00",
       "summary": "Catorze pessoas morreram após incêndio na casa de repouso Lírio do Campo, na noite de sexta (25), em Porto Belo (SC), no litoral norte de Santa Catarina. Outras sete foram conduzidas para hospitais da região. A remoção do último corpo ocorreu por volta das 2h30 da manhã deste sábado (26), com o auxílio do Corpo de Bomb",
       "category": "Clima"
-    },
-    {
-      "title": "Justiça manda restabelecer energia a consumidores no Rio",
-      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/acao-manda-restabelecer-fornecimento-de-energia-consumidores-no-rio",
-      "source": "Agência Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-26T13:02:00+00:00",
-      "summary": "A Defensoria Pública do Rio de Janeiro (DPRJ) obteve, na sexta-feira (25), devido ao calor extremo em nível de calor 5, no município do Rio, liminar que determina à concessionária Light o restabelecimento do fornecimento de energia elétrica em até 24 horas. A decisão é resultado de uma ação civil pública ajuizada pelo ",
-      "category": "Clima"
-    },
-    {
-      "title": "Capital paulista tem Natal mais quente desde 1943",
-      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/capital-paulista-registra-natal-mais-quente-desde-1943",
-      "source": "Agência Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-26T12:24:00+00:00",
-      "summary": "A capital paulista registrou, nesta sexta-feira (25), a maior temperatura em um dia de Natal desde o início das medições meteorológicas na estação do Mirante de Santana, zona norte da cidade, em 1943. Até às 15h, os termômetros chegaram a 36,6 °C, superando o recorde anterior para a data, de 35,9 °C, registrado na esta",
-      "category": "Mundo"
-    },
-    {
-      "title": "Exposição no Rio traz a história de quilombos do Pará e do Maranhão",
-      "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/exposicao-no-rio-traz-historia-de-quilombos-do-para-e-do-maranhao",
-      "source": "Agência Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-25T20:24:00+00:00",
-      "summary": "A exposição Entre Mares, Rios e Florestas: Ofícios Quilombolas no Pará e no Maranhão , dá ao visitante a oportunidade de conhecer e observar uma história cultural ancestral, que pela resiliência de seus representantes permanece para futuras gerações, apesar de sofrer uma série de ameaças. Disponível na Galeria Mestre V",
-      "category": "Cultura"
-    },
-    {
-      "title": "Perdão de dívidas do MEI: entenda quais débitos serão zerados em 2027",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/perdao-de-dividas-do-mei-entenda-quais-debitos-serao-zerados-em-2027",
-      "source": "Agência Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-25T20:05:00+00:00",
-      "summary": "O perdão das dívidas previdenciárias dos microempreendedores individuais (MEIs) no ano que vem será automático e gratuito, sem a necessidade de solicitação. O cancelamento começará em 1º de janeiro de 2027 e beneficiará cerca de 4 milhões de contribuintes , segundo a Procuradoria-Geral da Fazenda Nacional (PGFN). Notíc",
-      "category": "Mundo"
-    },
-    {
-      "title": "Arborização ajuda a reduzir calor extremo nas cidades em até 8°C",
-      "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/arborizacao-ajuda-reduzir-calor-extremo-nas-cidades-em-ate-8degc",
-      "source": "Agência Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-25T19:31:00+00:00",
-      "summary": "Nesta quarta-feira (24), o Rio de Janeiro entrou, pela primeira vez na história, no nível 5 de calor, o estágio mais elevado do protocolo da prefeitura da capital. Mas o impacto não é igual para todo mundo. Uma análise da organização de pesquisa WRI Brasil, feita em mais de 60 cidades pelo mundo, mostra que muitas área",
-      "category": "Ciência & Tech"
     }
   ],
   "sources": [
