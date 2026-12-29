@@ -1,527 +1,419 @@
 {
-  "updatedAt": "2026-12-29T08:16:58.439836+00:00",
+  "updatedAt": "2026-12-29T16:34:13.726850+00:00",
   "items": [
     {
-      "title": "As notícias das 8h",
-      "url": "https://observador.pt/programas/noticiario/as-noticias-das-8h-2622/",
-      "source": "Observador",
-      "region": "Portugal",
-      "publishedAt": "2026-12-29T08:12:22+00:00",
-      "summary": "As notícias na Rádio Observador. Aconteça o que acontecer.",
-      "category": "Mundo"
-    },
-    {
-      "title": "Tecnologia para proteger café do calor ganha espaço diante do risco de El Niño",
-      "url": "https://www.cnnbrasil.com.br/agro/tecnologia-para-proteger-cafe-do-calor-ganha-espaco-diante-do-risco-de-el-nino/",
-      "source": "CNN Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-29T08:08:54+00:00",
-      "summary": "Compostos inorgânicos capazes de filtrar a radiação ultravioleta são incorporados a uma película que adere às folhas dos cafeeiros",
-      "category": "Ciência & Tech"
-    },
-    {
-      "title": "Reveladas pistas sobre dieta de primatas do Plistocénico",
-      "url": "https://observador.pt/2026/12/29/estudo-revela-novas-pistas-sobre-alimentacao-dos-primatas-do-plistocenico-na-etiopia/",
-      "source": "Observador",
-      "region": "Portugal",
-      "publishedAt": "2026-12-29T08:08:34+00:00",
-      "summary": "Ambos provêm de ambientes influenciados pelo antigo rio Awash, embora apresentem diferenças na composição faunística e características dos seus habitats",
-      "category": "Mundo"
-    },
-    {
-      "title": "Chegada de migrantes em embarcações ao Reino Unido cai quase 40% em 2026",
-      "url": "https://www.rtp.pt/noticias/mundo/chegada-de-migrantes-em-embarcacoes-ao-reino-unido-cai-quase-40-em-2026_n1788307",
-      "source": "RTP Notícias",
-      "region": "Portugal",
-      "publishedAt": "2026-12-29T08:07:38+00:00",
-      "summary": "O número de migrantes que chegaram ao Reino Unido em embarcações diminuiu quase 40% em 2026, atingindo o nível mais baixo dos últimos cinco anos, segundo os dados oficiais mais recentes divulgados pelo Ministério do Interior britânico.",
-      "category": "Mundo"
-    },
-    {
-      "title": "EUA deportam português condenado por agressão com arma",
-      "url": "https://observador.pt/2026/12/29/eua-deportam-portugues-condenado-por-agressao-com-arma-perigosa/",
-      "source": "Observador",
-      "region": "Portugal",
-      "publishedAt": "2026-12-29T08:06:44+00:00",
-      "summary": "\"Um juiz de imigração ordenou o seu afastamento para Portugal, tendo o ICE concretizado a sua saída a 18 de dezembro\"",
-      "category": "Mundo"
-    },
-    {
-      "title": "Russos inscrevem-se para fuzilamento em protesto satírico",
-      "url": "https://observador.pt/2026/12/29/dezenas-de-milhares-de-russos-inscrevem-se-para-serem-fuzilados-em-protesto-satirico/",
-      "source": "Observador",
-      "region": "Portugal",
-      "publishedAt": "2026-12-29T08:06:09+00:00",
-      "summary": "O principal motivo para a inscrição é, como seria de esperar, o facto de as autoridades terem cortado o acesso à Internet móvel",
-      "category": "Ciência & Tech"
-    },
-    {
-      "title": "Clínicas privadas em Moçambique proibidas de exigir caução para atender urgências",
-      "url": "https://www.rtp.pt/noticias/mundo/clinicas-privadas-em-mocambique-proibidas-de-exigir-caucao-para-atender-urgencias_n1788306",
-      "source": "RTP Notícias",
-      "region": "Portugal",
-      "publishedAt": "2026-12-29T08:05:26+00:00",
-      "summary": "As clínicas privadas em Moçambique vão ser proibidas de exigir cauções ou pagamentos antecipados para prestar assistência imediata em situações de urgência, segundo um novo regulamento que estabelece multas e outras sanções para os infratores.",
-      "category": "Mundo"
-    },
-    {
-      "title": "Mais de 61 mil viajantes atravessaram fronteiras moçambicanas no Natal",
-      "url": "https://www.rtp.pt/noticias/mundo/mais-de-61-mil-viajantes-atravessaram-fronteiras-mocambicanas-no-natal_n1788305",
-      "source": "RTP Notícias",
-      "region": "Portugal",
-      "publishedAt": "2026-12-29T08:04:57+00:00",
-      "summary": "As fronteiras moçambicanas registaram a passagem de 61.051 viajantes durante o fim de semana do Natal, dos quais mais de 30 mil atravessaram o posto de Ressano Garcia, na fronteira com a África do Sul.",
-      "category": "Mundo"
-    },
-    {
-      "title": "Papa Leão XIV e o seu novo amigo de quatro patas",
-      "url": "https://observador.pt/programas/no-se-fala-de-outra-coisa/papa-leao-xiv-e-o-seu-novo-amigo-de-quatro-patas/",
-      "source": "Observador",
-      "region": "Portugal",
-      "publishedAt": "2026-12-29T08:01:46+00:00",
-      "summary": "O Papa Leão XIV tem um novo parceiro: Max, o chow chow que foi oferecido ao líder da igreja. E ainda, os presentes dos políticos portugueses.",
-      "category": "Mundo"
-    },
-    {
-      "title": "Ataques russos causam sete mortos antes de nova trégua de Ano Novo",
-      "url": "https://www.rtp.pt/noticias/guerra-na-ucrania/ataques-russos-causam-sete-mortos-antes-de-nova-tregua-de-ano-novo_n1788304",
-      "source": "RTP Notícias",
-      "region": "Portugal",
-      "publishedAt": "2026-12-29T08:01:18+00:00",
-      "summary": "Pelo menos sete pessoas morreram na segunda-feira em ataques russos no nordeste da Ucrânia, numa altura em que Kiev receia uma ofensiva de grande dimensão contra infraestruturas energéticas antes da entrada em vigor de uma nova trégua de Ano Novo.",
-      "category": "Mundo"
-    },
-    {
-      "title": "Vai para o litoral nas férias? Veja a importância de checar a balneabilidade das praias",
-      "url": "https://www.cnnbrasil.com.br/saude/vai-para-o-litoral-nas-ferias-veja-a-importancia-de-checar-a-balneabilidade-das-praias/",
-      "source": "CNN Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-29T08:00:52+00:00",
-      "summary": "Contato com água contaminada pode provocar problemas gastrointestinais e infecções; chuvas intensas e despejo de esgoto estão entre os fatores que comprometem a qualidade do mar",
-      "category": "Clima"
-    },
-    {
-      "title": "Produtores de alho projetam nova redução da área plantada em 2027 se medidas comerciais não entrarem em vigor",
-      "url": "https://www.cnnbrasil.com.br/agro/produtores-de-alho-projetam-nova-reducao-da-area-plantada-em-2027-se-medidas-comerciais-nao-entrarem-em-vigor/",
-      "source": "CNN Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-29T08:00:50+00:00",
-      "summary": "Concorrência com produto importado, especialmente da China, pressiona rentabilidade e ameaça reduzir participação nacional no abastecimento; Anapa cobra revisão de mecanismos antidumping pelo governo",
-      "category": "Política"
-    },
-    {
-      "title": "O que o inédito ataque direto dos EUA a Cuba representa para o Brasil e a América Latina",
-      "url": "https://g1.globo.com/mundo/noticia/2026/12/29/o-que-o-inedito-ataque-direto-dos-eua-a-cuba-representa-para-o-brasil-e-a-america-latina.ghtml",
+      "title": "Homem que teve 82% do corpo queimado em acidente com UTV morre em RO",
+      "url": "https://g1.globo.com/ro/rondonia/noticia/2026/12/29/homem-morre-apos-acidente-com-utv-em-ro.ghtml",
       "source": "G1",
       "region": "Brasil",
-      "publishedAt": "2026-12-29T08:00:23+00:00",
-      "summary": "Departamento de Estado divulga alertas para embaixadas americanas por causa de protestos contra ataque a Cuba nos próximos dias Ao anunciar, nesta segunda-feira (28), que os Estados Unidos lançaram um ataque militar contra Cuba, o presidente Donald Trump deu um passo que seus antecessores na Casa Branca evitaram por qu",
-      "category": "Política"
-    },
-    {
-      "title": "Briga por celular terminou com homem morto a facadas no Natal no Rio, relatam testemunhas",
-      "url": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/29/briga-celular-morto-facadas-natal.ghtml",
-      "source": "G1",
-      "region": "Brasil",
-      "publishedAt": "2026-12-29T08:00:01+00:00",
-      "summary": "Marcos Paulo foi assassinado ao defender mulher que estava sendo agredida pelo marido Reprodução Uma discussão entre um casal por causa de um celular terminou com um homem morto a facadas durante uma confraternização de Natal em Guaratiba, na Zona Oeste do Rio. Segundo testemunhas, Marcos Paulo Andrade da Silva, de 37 ",
-      "category": "Mundo"
-    },
-    {
-      "title": "Trump pode atacar Cuba sem autorização do Congresso? Entenda o que diz a lei nos EUA",
-      "url": "https://g1.globo.com/mundo/noticia/2026/12/29/trump-pode-atacar-cuba-sem-autorizacao-do-congresso-entenda-o-que-diz-a-lei-nos-eua.ghtml",
-      "source": "G1",
-      "region": "Brasil",
-      "publishedAt": "2026-12-29T08:00:00+00:00",
-      "summary": "Ataque à Cuba: parlamentares democratas e republicanos se uniram em críticas a Trump De acordo com a separação de Poderes prevista na Constituição dos EUA, é o Congresso — e não a Casa Branca — que tem o poder de declarar guerra contra uma força inimiga. ✅ Siga o canal de notícias internacionais do g1 no WhatsApp Isso ",
-      "category": "Política"
-    },
-    {
-      "title": "Réveillon no Litoral Norte de SP terá shows e queima de fogos em praias; veja a programação por cidade",
-      "url": "https://g1.globo.com/sp/vale-do-paraiba-regiao/verao/noticia/2026/12/29/reveillon-no-litoral-norte-de-sp-tera-shows-e-queima-de-fogos-em-praias-veja-a-programacao-por-cidade.ghtml",
-      "source": "G1",
-      "region": "Brasil",
-      "publishedAt": "2026-12-29T08:00:00+00:00",
-      "summary": "Queima de fogos em Caraguatatuba Divulgação/Prefeitura de Caraguatatuba O Litoral Norte de São Paulo deve receber cerca de 2 milhões de turistas durante a temporada de verão. Para celebrar a chegada de 2027, Caraguatatuba, São Sebastião, Ubatuba e Ilhabela prepararam programações com queima de fogos, shows e apresentaç",
-      "category": "Clima"
-    },
-    {
-      "title": "Retrospectiva 2026: veja os fatos que marcaram o ano no Tocantins",
-      "url": "https://g1.globo.com/to/tocantins/noticia/2026/12/29/retrospectiva-2026-veja-os-fatos-que-marcaram-o-ano-no-tocantins.ghtml",
-      "source": "G1",
-      "region": "Brasil",
-      "publishedAt": "2026-12-29T08:00:00+00:00",
-      "summary": "Confira os fatos que marcaram o ano de 2026 Montagem g1 O ano de 2026 no Tocantins ficou marcado por histórias de superação e recomeços, mortes trágicas, polêmicas na saúde pública de Palmas e pela partida inesperada do cantor tocantinense Rick, da dupla com Renner, morto em um acidente de helicóptero em Santa Catarina",
+      "publishedAt": "2026-12-29T16:32:07+00:00",
+      "summary": "Guilherme Anderson morre após ficar com 82% do corpo queimado. Reprodução Guilherme Anderson morreu na madrugada desta terça-feira (29), no Hospital Regional de Vilhena (RO), após sofrer um acidente com um veículo utilitário multitarefas (UTV), na zona rural do município. Ele estava internado na Unidade de Terapia Inte",
       "category": "Saúde"
     },
     {
-      "title": "Transplantes: Unicamp capta um órgão por dia, em média, e supera marca de 2025",
-      "url": "https://g1.globo.com/sp/campinas-regiao/foca-e-pronto/noticia/2026/12/29/transplantes-unicamp-capta-um-orgao-por-dia-em-media-e-supera-marca-de-2025.ghtml",
-      "source": "G1",
-      "region": "Brasil",
-      "publishedAt": "2026-12-29T08:00:00+00:00",
-      "summary": "Transplantes: Unicamp capta um órgão por dia, em média, e supera marca de 2025 A Organização de Procura de Órgãos (OPO) do Hospital de Clínicas (HC) da Unicamp foi responsável por captar 313 órgãos entre janeiro e outubro de 2026. Em média, isso representa um por dia. O número de órgãos captados pelo serviço no período",
-      "category": "Saúde"
-    },
-    {
-      "title": "Sou jovem, devo me preocupar com a doença de Alzheimer?",
-      "url": "https://g1.globo.com/saude/noticia/2026/12/29/sou-jovem-devo-me-preocupar-com-a-doenca-de-alzheimer.ghtml",
-      "source": "G1",
-      "region": "Brasil",
-      "publishedAt": "2026-12-29T08:00:00+00:00",
-      "summary": "Reprodução/TV Globo Embora a doença de Alzheimer geralmente seja diagnosticada clinicamente em pessoas com mais de 60 anos, o início dessa doença neurodegenerativa ocorre muito antes. Mais especificamente, estudos em famílias com formas hereditárias indicam que as primeiras alterações no cérebro ocorrem entre 15 e 25 a",
-      "category": "Economia"
-    },
-    {
-      "title": "Deputados do Amazonas indicaram R$ 538,7 milhões em emendas em 2026; parte dos recursos foi para cidades administradas por familiares e aliados",
-      "url": "https://g1.globo.com/am/amazonas/noticia/2026/12/29/deputados-do-amazonas-indicaram-r-5387-milhoes-em-emendas-em-2026-parte-dos-recursos-foi-para-cidades-administradas-por-familiares-e-aliados.ghtml",
-      "source": "G1",
-      "region": "Brasil",
-      "publishedAt": "2026-12-29T08:00:00+00:00",
-      "summary": "Deputados no plenário da Aleam. Matheus Rodrigues/Aleam O Governo do Amazonas pagou R$ 538,7 milhões em emendas parlamentares indicadas pelos deputados estaduais e pelas bancadas partidárias na Assembleia Legislativa do Amazonas (Aleam) entre janeiro e dezembro de 2026. Parte dos recursos foi para cidades administradas",
-      "category": "Política"
-    },
-    {
-      "title": "Youtubers de games se unem em campanha para ajudar famílias atingidas pelas chuvas no MS",
-      "url": "https://g1.globo.com/mg/triangulo-mineiro/noticia/2026/12/29/youtubers-de-games-se-unem-em-campanha-para-ajudar-familias-atingidas-pelas-chuvas-no-ms.ghtml",
-      "source": "G1",
-      "region": "Brasil",
-      "publishedAt": "2026-12-29T08:00:00+00:00",
-      "summary": "Thiago durante ação no MS Reprodução/Redes Sociais Enquanto disputam partidas de videogame diante das câmeras, jogadores de diferentes cidades do país também se mobilizam para ajudar famílias atingidas pelas chuvas no Mato Grosso do Sul. A iniciativa busca apoiar moradores que perderam bens e tiveram a rotina afetada p",
-      "category": "Clima"
-    },
-    {
-      "title": "Bombou no g1: como barragem no Rio Tietê forma 'minipantanal' paulista com área maior que Paris e rica biodiversidade",
-      "url": "https://g1.globo.com/sp/piracicaba-regiao/noticia/2026/12/29/bombou-no-g1-como-barragem-no-rio-tiete-forma-minipantanal-paulista-com-area-maior-que-paris-e-rica-biodiversidade.ghtml",
-      "source": "G1",
-      "region": "Brasil",
-      "publishedAt": "2026-12-29T08:00:00+00:00",
-      "summary": "Tanquã: como barragem no Tietê criou 'minipantanal' paulista com área maior que Paris Uma área alagada no interior de São Paulo, resultante da construção de uma barragem para a Usina Hidrelétrica de Barra Bonita na década de 1960, consolidou-se como um santuário ecológico conhecido como Tanquã ou “minipantanal paulista",
+      "title": "Faz bem comer 12 passas na passagem de ano?",
+      "url": "https://observador.pt/programas/aprender-a-comer/faz-bem-comer-12-passas-na-passagem-de-ano/",
+      "source": "Observador",
+      "region": "Portugal",
+      "publishedAt": "2026-12-29T16:32:00+00:00",
+      "summary": "Passas, sultanas, corintos ou mirtilos? A nutricionista Mariana Chaves revela as diferenças nutricionais e sugere alternativas para o ritual dos 12 desejos.",
       "category": "Mundo"
     },
     {
-      "title": "Em Curitiba, dois terços dos bairros têm menos de 30% de área arborizada",
-      "url": "https://g1.globo.com/pr/parana/noticia/2026/12/29/arborizacao-em-curitiba.ghtml",
+      "title": "Cidade do interior de SP decreta alerta de falta de água e prevê multa por desperdício",
+      "url": "https://g1.globo.com/sp/sao-carlos-regiao/noticia/2026/12/29/cidade-do-interior-de-sp-decreta-alerta-de-falta-de-agua-e-preve-multa-por-desperdicio.ghtml",
       "source": "G1",
       "region": "Brasil",
-      "publishedAt": "2026-12-29T08:00:00+00:00",
-      "summary": "Em Curitiba, dois terços dos bairros têm menos de 30% de área arborizada Dois em cada três bairros de Curitiba têm menos de 30% de cobertura arbórea. É o que revela um levantamento exclusivo do g1, feito a partir de dados públicos do Instituto de Pesquisa e Planejamento Urbano de Curitiba (IPPUC) e do Censo 2022 do IBG",
+      "publishedAt": "2026-12-29T16:31:00+00:00",
+      "summary": "A Prefeitura de Ibaté (SP) decretou estado de alerta de desabastecimento de água e estabeleceu restrições ao uso de água potável da rede pública. A medida foi oficializada na segunda-feira (28), por meio do Decreto Executivo nº 3.609, assinado pelo prefeito Ronaldo Rodrigo Venturi, e tem validade inicial de 90 dias. 📱 ",
+      "category": "Política"
+    },
+    {
+      "title": "Conselho de Segurança da ONU debate crise entre EUA e Cuba",
+      "url": "https://g1.globo.com/mundo/ao-vivo/operacao-militar-eua-cuba.ghtml",
+      "source": "G1",
+      "region": "Brasil",
+      "publishedAt": "2026-12-29T16:30:50+00:00",
+      "summary": "Conselho de Segurança da ONU debate crise entre EUA e Cuba Sessão extraordinária foi convocada após ataque militar americano; países como Brasil, México e Irã devem acompanhar discussões. Os Estados Unidos lançaram um ataque militar contra Cuba nesta segunda-feira (28). Fotos mostraram colunas de fumaça saindo de um ar",
+      "category": "Mundo"
+    },
+    {
+      "title": "TCE restringe uso de recursos de parcela de R$ 183 milhões do Fundef no Maranhão",
+      "url": "https://g1.globo.com/ma/maranhao/noticia/2026/12/29/tce-restringe-uso-de-recursos-de-parcela-de-r-183-milhoes-do-fundef-no-maranhao.ghtml",
+      "source": "G1",
+      "region": "Brasil",
+      "publishedAt": "2026-12-29T16:30:03+00:00",
+      "summary": "Sede do Tribunal de Contas do Estado do Maranhão (TCE-MA). Divulgação/TCE-MA O Tribunal de Contas do Estado do Maranhão (TCE-MA) determinou, nesta terça-feira (29), a suspensão temporária de parte das despesas relacionadas aos R$ 183,27 milhões que o governo estadual prevê receber com a antecipação da parcela de 2027 d",
+      "category": "Política"
+    },
+    {
+      "title": "'Te dava cinco mãozadas': suspeito de ameaçar delegado em vídeo é preso ao tentar levar moto apreendida de delegacia no PI",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/29/suspeito-tentar-levar-moto-delegacia-piaui.ghtml",
+      "source": "G1",
+      "region": "Brasil",
+      "publishedAt": "2026-12-29T16:29:34+00:00",
+      "summary": "Suspeito de ameaçar delegado em vídeo é preso ao tentar levar moto apreendida de delegacia Um homem, identificado pela polícia apenas pelas iniciais E.F.S.C, foi preso em flagrante após tentar retirar, sem autorização, uma motocicleta apreendida no Complexo de Delegacias de Parnaíba, no litoral do Piauí. Ele é suspeito",
+      "category": "Mundo"
+    },
+    {
+      "title": "Sérgio Ferreira exige reação do Alverca frente ao Estoril",
+      "url": "https://observador.pt/2026/12/29/sergio-ferreira-quer-reacao-forte-do-alverca-para-travar-o-estoril-praia/",
+      "source": "Observador",
+      "region": "Portugal",
+      "publishedAt": "2026-12-29T16:28:23+00:00",
+      "summary": "Queremos provocar algo no jogo, por isso temos de ser extremamente competitivos\", adiantou Sérgio Ferreira",
+      "category": "Esportes"
+    },
+    {
+      "title": "Câmara do Funchal reforça limpeza urbana na passagem de ano",
+      "url": "https://observador.pt/2026/12/29/camara-do-funchal-reforca-limpeza-urbana-na-passagem-de-ano/",
+      "source": "Observador",
+      "region": "Portugal",
+      "publishedAt": "2026-12-29T16:28:01+00:00",
+      "summary": "Para a noite de 31 de dezembro, a Câmara Municipal mobilizou uma equipa de 12 trabalhadores, até às 20h00",
+      "category": "Política"
+    },
+    {
+      "title": "Chaves alarga urgência pediátrica ao fim de semana",
+      "url": "https://observador.pt/2026/12/29/urgencia-do-hospital-de-chaves-passa-a-ter-atendimento-pediatrico-ao-fim-de-semana/",
+      "source": "Observador",
+      "region": "Portugal",
+      "publishedAt": "2026-12-29T16:27:46+00:00",
+      "summary": "A medida entra em vigor a partir de sexta-feira, 1 de janeiro de 2027, com o intuito de \"reforçar a capacidade de resposta assistencial da Unidade Hospitalar de Chaves",
+      "category": "Saúde"
+    },
+    {
+      "title": "Ações do Banco do Brasil sobem com expectativa de mudança no comando",
+      "url": "https://g1.globo.com/economia/noticia/2026/12/29/acoes-do-banco-do-brasil-sobem-com-expectativa-de-mudanca-no-comando.ghtml",
+      "source": "G1",
+      "region": "Brasil",
+      "publishedAt": "2026-12-29T16:27:34+00:00",
+      "summary": "Agora no g1 As ações do Banco do Brasil (BB) subiam mais de 1% nesta terça-feira (29), registrando o melhor desempenho entre os bancos que compõem o Ibovespa, principal índice da bolsa brasileira. A alta ocorre em meio à expectativa de que uma mudança no comando do banco estatal seja anunciada em breve. 📱Favorite o g1 ",
+      "category": "Economia"
+    },
+    {
+      "title": "Justiça. Detetadas ilegalidades em 27 dirigentes substitutos",
+      "url": "https://observador.pt/2026/12/29/tribunal-de-contas-detetou-ilegalidades-em-27-de-35-dirigentes-em-substituicao-em-institutos-da-justica/",
+      "source": "Observador",
+      "region": "Portugal",
+      "publishedAt": "2026-12-29T16:27:26+00:00",
+      "summary": "Em resposta ao TdC, os organismos invocaram \"um conjunto de circunstâncias relacionadas com a pandemia da covid-19, dificuldades organizacionais de vária índole\".",
+      "category": "Mundo"
+    },
+    {
+      "title": "Prefeita de Aracaju faz balanço da gestão, comenta orçamento, IPTU, crise hídrica e anuncia casas populares",
+      "url": "https://g1.globo.com/se/sergipe/noticia/2026/12/29/emilia-se1-sergipe.ghtml",
+      "source": "G1",
+      "region": "Brasil",
+      "publishedAt": "2026-12-29T16:27:01+00:00",
+      "summary": "A prefeita de Aracaju, Emília Corrêa, fez um balanço dos dois primeiros anos de gestão durante entrevista ao SE1, conduzida pelo jornalista Leonardo Barreto, nesta terça-feira (29). Na conversa, ela destacou investimentos no transporte público e na saúde, minimizou o impacto da não votação da Lei Orçamentária Anual (LO",
+      "category": "Saúde"
+    },
+    {
+      "title": "Motorista sem habilitação é preso com carro furtado durante fiscalização na LMG-626",
+      "url": "https://g1.globo.com/mg/grande-minas/noticia/2026/12/29/motorista-sem-habilitacao-e-preso-com-carro-furtado-durante-fiscalizacao-na-lmg-626.ghtml",
+      "source": "G1",
+      "region": "Brasil",
+      "publishedAt": "2026-12-29T16:26:18+00:00",
+      "summary": "Carro foi recuperado e apreendido PMRv Um motorista inabilitado foi preso suspeito de receptação e adulteração de sinal identificador de veículo após ser abordado com um carro furtado na LMG-626, em Taiobeiras, no Norte de Minas Gerais, nessa segunda-feira (28). Segundo a Polícia Militar Rodoviária (PMRv), uma equipe f",
+      "category": "Mundo"
+    },
+    {
+      "title": "Falta de coleta de lixo afeta bairros de cidades do Alto Tietê",
+      "url": "https://g1.globo.com/sp/mogi-das-cruzes-suzano/noticia/2026/12/29/falta-de-coleta-de-lixo-afeta-bairros-de-cidades-do-alto-tiete.ghtml",
+      "source": "G1",
+      "region": "Brasil",
+      "publishedAt": "2026-12-29T16:26:17+00:00",
+      "summary": "Moradores de diferentes cidades do Alto Tietê enfrentam problemas com a coleta de lixo. Em Santa Isabel, Mogi das Cruzes, Suzano e Itaquaquecetuba, o atraso no serviço provocou acúmulo de resíduos em ruas e terrenos. A situação também gera preocupação com o mau cheiro e a presença de ratos. As prefeituras de Santa Isab",
+      "category": "Mundo"
+    },
+    {
+      "title": "Macron reage a críticas de Trump e anuncia saída?",
+      "url": "https://observador.pt/factchecks/fact-check-macron-reage-a-criticas-de-trump-e-anuncia-saida-do-cargo-em-janeiro-de-2027/",
+      "source": "Observador",
+      "region": "Portugal",
+      "publishedAt": "2026-12-29T16:25:23+00:00",
+      "summary": "Publicações virais nas redes sociais incluem áudio e vídeo adulterados com IA para simular um anúncio de demissão de Macron. Mas mandato do presidente francês termina apenas em maio de 2027.",
+      "category": "Política"
+    },
+    {
+      "title": "Pablo Escobar de Goiás: Justiça ordena que traficante deixe presídio federal e volte a Goiás",
+      "url": "https://g1.globo.com/go/goias/noticia/2026/12/29/pablo-escobar-de-goias-justica-ordena-que-traficante-deixe-presidio-federal-e-volte-a-goias.ghtml",
+      "source": "G1",
+      "region": "Brasil",
+      "publishedAt": "2026-12-29T16:24:08+00:00",
+      "summary": "'Pablo Escobar de Goiás' embarca de volta ao Brasil após invasão armada a hospital Reprodução/TV Anhanguera Engri Júnior de Almeida Maia, conhecido como Pablo Escobar de Goiás, deve voltar à Goiás e sair da Penitenciária Federal de Brasília após uma decisão da Justiça. Engri foi expulso da Bolívia após uma tentativa de",
+      "category": "Saúde"
+    },
+    {
+      "title": "Na contramão de ranking nacional, 'bailão' desbanca sertanejo em lista das músicas mais tocadas nas rádios do RS",
+      "url": "https://g1.globo.com/rs/rio-grande-do-sul/blog/reporter-farroupilha/post/2026/12/29/ranking-bailao-sertanejo-lista-musicas-mais-tocadas-radios-rs.ghtml",
+      "source": "G1",
+      "region": "Brasil",
+      "publishedAt": "2026-12-29T16:23:02+00:00",
+      "summary": "Rogério Magrão e banda Divulgação Mesmo com ampla visibilidade nacional, marketing agressivo e espaço frequente na mídia, o sertanejo não conseguiu emplacar a maioria das músicas entre as cinco mais tocadas nas rádios do Rio Grande do Sul. Embora \"Vabagundo\", de Gusttavo Lima, lidere o recorte com 39.016 execuções — se",
       "category": "Ciência & Tech"
     },
     {
-      "title": "Licença-paternidade de 10 dias começa a valer nesta sexta; veja quando chega a 20",
-      "url": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/29/licenca-paternidade-de-10-dias-comeca-a-valer-nesta-sexta-veja-quando-chega-a-20.ghtml",
+      "title": "Carreta roubada tomba e atinge carro durante perseguição policial em Arujá; motorista é preso",
+      "url": "https://g1.globo.com/sp/mogi-das-cruzes-suzano/noticia/2026/12/29/carreta-roubada-tomba-e-atinge-carro-durante-perseguicao-policial-em-aruja.ghtml",
       "source": "G1",
       "region": "Brasil",
-      "publishedAt": "2026-12-29T08:00:00+00:00",
-      "summary": "Licença-paternidade ampliada: veja o que muda A lei que amplia a licença-paternidade no Brasil, sancionada pelo presidente Luiz Inácio Lula da Silva (PT) em março, começa a valer nesta sexta-feira (1º). Com a mudança, pais de recém-nascidos, de crianças adotadas ou sob guarda judicial para fins de adoção terão direito ",
-      "category": "Política"
-    },
-    {
-      "title": "Federação apela à criação de medidas para reverter diminuição de dadores de sangue",
-      "url": "https://www.rtp.pt/noticias/pais/federacao-apela-a-criacao-de-medidas-para-reverter-diminuicao-de-dadores-de-sangue_n1788302",
-      "source": "RTP Notícias",
-      "region": "Portugal",
-      "publishedAt": "2026-12-29T07:59:20+00:00",
-      "summary": "A Federação Portuguesa de Dadores Benévolos de Sangue (FEPODABES) voltou a alertar para a diminuição de dadores em Portugal em 2026 e apelou aos responsáveis pela saúde que concretizem medidas estruturais para inverter aquela tendência.",
-      "category": "Saúde"
-    },
-    {
-      "title": "Bolsas asiáticas sobem apesar de perdas em Wall Street após ataque dos EUA",
-      "url": "https://www.rtp.pt/noticias/economia/bolsas-asiaticas-sobem-apesar-de-perdas-em-wall-street-apos-ataque-dos-eua_n1788301",
-      "source": "RTP Notícias",
-      "region": "Portugal",
-      "publishedAt": "2026-12-29T07:58:28+00:00",
-      "summary": "As bolsas asiáticas fecharam hoje maioritariamente em alta, apesar das perdas registadas pelas empresas tecnológicas em Wall Street, na sequência dos ataques norte-americanos ao programa de drones e mísseis de Cuba.",
-      "category": "Economia"
-    },
-    {
-      "title": "Diretor do cibercrime da PJ aponta vulnerabilidades aos sistemas do Estado",
-      "url": "https://www.rtp.pt/noticias/pais/diretor-do-cibercrime-da-pj-aponta-vulnerabilidades-aos-sistemas-do-estado_n1788285",
-      "source": "RTP Notícias",
-      "region": "Portugal",
-      "publishedAt": "2026-12-29T07:57:59+00:00",
-      "summary": "O diretor da Unidade Nacional de Combate ao Cibercrime e à Criminalidade Tecnológica da Polícia Judiciária defendeu que a suspensão de `sites` não deve ser uma resposta aos ciberataques e apontou vulnerabilidades aos sistemas do Estado.",
+      "publishedAt": "2026-12-29T16:22:50+00:00",
+      "summary": "Carreta roubada tomba e atinge carro durante perseguição policial em Arujá Uma carreta roubada que transportava uma perfuratriz tombou e atingiu um carro durante uma perseguição policial na Estrada dos Índios, em Arujá, nesta terça-feira (29). O motorista da carreta foi preso. Segundo informações apuradas pela TV Diári",
       "category": "Mundo"
     },
     {
-      "title": "Desastres climáticos causaram prejuízos de 127 mil milhões",
-      "url": "https://observador.pt/2026/12/29/desastres-climaticos-causaram-prejuizos-de-127-mil-milhoes-de-euros-em-2026/",
-      "source": "Observador",
-      "region": "Portugal",
-      "publishedAt": "2026-12-29T07:57:32+00:00",
-      "summary": "Os incêndios registados entre janeiro e setembro em Espanha e França ocupam o sétimo lugar mundial, com prejuízos de 5,7 mil milhões de dólares (5,3 mil milhões de euros)",
-      "category": "Economia"
-    },
-    {
-      "title": "Ataque armado no estado indiano de Manipur deixa sete mortos",
-      "url": "https://www.rtp.pt/noticias/mundo/ataque-armado-no-estado-indiano-de-manipur-deixa-sete-mortos_n1788299",
+      "title": "16h ONU teme escalada militar entre EUA e Cuba",
+      "url": "https://www.rtp.pt/noticias/noticiario-antena1/16h-onu-teme-escalada-militar-entre-eua-e-cuba_a1_1788403",
       "source": "RTP Notícias",
       "region": "Portugal",
-      "publishedAt": "2026-12-29T07:55:48+00:00",
-      "summary": "Pelo menos sete pessoas foram mortas e duas ficaram feridas numa emboscada no estado de Manipur, no nordeste da Índia, onde se têm intensificado os confrontos entre diferentes grupos étnicos, informou hoje a polícia local.",
-      "category": "Mundo"
-    },
-    {
-      "title": "A justiça decidiu as presidenciais e ninguém deu por isso?",
-      "url": "https://observador.pt/programas/ainda-bem-que-faz-essa-pergunta/a-justica-decidiu-as-presidenciais-e-ninguem-deu-por-isso/",
-      "source": "Observador",
-      "region": "Portugal",
-      "publishedAt": "2026-12-29T07:55:45+00:00",
-      "summary": "As avaliações dos políticos portugueses aos ataques a Cuba e à Ucrânia mostram dois pesos e duas medidas. E ainda, a corrida a Belém de Cotrim e Gouveia e Melo que foi arruinada por notícias.",
-      "category": "Mundo"
-    },
-    {
-      "title": "Cooperação internacional no cibercrime demora meses e prova pode perder-se",
-      "url": "https://www.rtp.pt/noticias/mundo/cooperacao-internacional-no-cibercrime-demora-meses-e-prova-pode-perder-se_n1788286",
-      "source": "RTP Notícias",
-      "region": "Portugal",
-      "publishedAt": "2026-12-29T07:54:42+00:00",
-      "summary": "Os pedidos de cooperação internacional para buscas no âmbito do cibercrime demoram, pelo menos, três meses, o que dificulta a recolha de prova, adiantou o diretor da Unidade Nacional de Combate ao Cibercrime e à Criminalidade Tecnológica da PJ.",
-      "category": "Mundo"
-    },
-    {
-      "title": "PJ criou equipas de prevenção e análise para o cibercrime e pornografia de menores",
-      "url": "https://www.rtp.pt/noticias/pais/pj-criou-equipas-de-prevencao-e-analise-para-o-cibercrime-e-pornografia-de-menores_n1788287",
-      "source": "RTP Notícias",
-      "region": "Portugal",
-      "publishedAt": "2026-12-29T07:52:14+00:00",
-      "summary": "A Unidade Nacional de Combate ao Cibercrime e à Criminalidade Tecnológica (UNC3T) da Polícia Judiciária (PJ) criou duas novas equipas de prevenção e de recolha e análise de informação direcionadas para o cibercrime e pornografia de menores.",
-      "category": "Mundo"
-    },
-    {
-      "title": "7h Conselho de Segurança da ONU reúne-se após ataque a Cuba",
-      "url": "https://www.rtp.pt/noticias/noticiario-antena1/7h-conselho-de-seguranca-da-onu-reune-se-apos-ataque-a-cuba_a1_1788303",
-      "source": "RTP Notícias",
-      "region": "Portugal",
-      "publishedAt": "2026-12-29T07:50:03+00:00",
+      "publishedAt": "2026-12-29T16:19:03+00:00",
       "summary": "",
       "category": "Mundo"
     },
     {
-      "title": "Bangladesh acusa Índia de facilitar tentativa de regresso de ex-primeira-ministra",
-      "url": "https://www.rtp.pt/noticias/mundo/bangladesh-acusa-india-de-facilitar-tentativa-de-regresso-de-ex-primeira-ministra_n1788297",
-      "source": "RTP Notícias",
+      "title": "16h. ONU volta a condenar intervenção dos EUA em Cuba",
+      "url": "https://observador.pt/programas/noticiario/as-noticias-das-16h-2458/",
+      "source": "Observador",
       "region": "Portugal",
-      "publishedAt": "2026-12-29T07:49:01+00:00",
-      "summary": "O Bangladesh acusou hoje a Índia de ter facilitado a presença da antiga primeira-ministra, Sheikh Hasina, na fronteira entre os dois países, denunciando uma operação \"cuidadosamente encenada\" que agravou as tensões bilaterais.",
+      "publishedAt": "2026-12-29T16:15:55+00:00",
+      "summary": "Na ONU, o embaixador russo acusou os EUA de tratarem a América Latina como território americano. Ainda, a Repsol confirma um ataque informático que expôs dados de clientes.",
       "category": "Mundo"
     },
     {
-      "title": "Vórtex. PS suspende militância de Miguel Reis",
-      "url": "https://observador.pt/liveblogs/vortex-ps-suspende-militancia-de-ex-autarca-de-espinho-miguel-reis-psd-em-silencio-sobre-pinto-moreira/",
+      "title": "Trump adormeceu durante intervenção de Javier Milei no G20?",
+      "url": "https://observador.pt/factchecks/fact-check-donald-trump-adormeceu-durante-uma-intervencao-de-javier-milei-no-g20/",
       "source": "Observador",
       "region": "Portugal",
-      "publishedAt": "2026-12-29T07:42:43+00:00",
-      "summary": "PS suspendeu a militância do ex-autarca de Espinho Miguel Reis, que foi condenado por corrupção na Operação Vórtex. PSD não explica se tomou medidas quanto a Pinto Moreira, condenado no mesmo caso.",
-      "category": "Mundo"
-    },
-    {
-      "title": "Cuba. \"Ataque é violação grosseira do direito internacional\"",
-      "url": "https://observador.pt/programas/gabinete-de-guerra/cuba-ataque-e-violacao-grosseira-do-direito-internacional/",
-      "source": "Observador",
-      "region": "Portugal",
-      "publishedAt": "2026-12-29T07:36:04+00:00",
-      "summary": "Além do direito internacional, Francisco Pereira Coutinho fala em violação da própria Constituição dos EUA. O especialista em Direito Internacional antecipa debate sobre destituição de Trump em 2027.",
-      "category": "Mundo"
-    },
-    {
-      "title": "7h. PJ cria equipas contra cibercrime e pornografia",
-      "url": "https://observador.pt/programas/noticiario/as-noticias-das-7h-2607/",
-      "source": "Observador",
-      "region": "Portugal",
-      "publishedAt": "2026-12-29T07:16:27+00:00",
-      "summary": "As duas equipas começaram a trabalhar há poucas semanas com o objetivo de reduzir o tempo de atuação da PJ. Ainda, Repsol e Instituto dos Registos e do Notariado sofrem ataques informáticos.",
-      "category": "Clima"
-    },
-    {
-      "title": "Magalhães X Cadete. Quem precisa mais da vitória no derby?",
-      "url": "https://observador.pt/programas/resposta-pronta/magalhaes-slb-x-cadete-scp-quem-precisa-mais-da-vitoria/",
-      "source": "Observador",
-      "region": "Portugal",
-      "publishedAt": "2026-12-29T07:14:57+00:00",
-      "summary": "Antigo do Benfica garante que encarnados são favoritos mas alerta para erros defensivos. Ex-jogador do Sporting deixa elogios a Paulo Fonseca e indica que mau momento pode ser revertido no derby.",
-      "category": "Mundo"
-    },
-    {
-      "title": "Chefe da diplomacia chinesa condena uso da força pelos EUA",
-      "url": "https://observador.pt/liveblogs/chefe-da-diplomacia-chinesa-condena-uso-da-forca-pelos-eua-em-cuba/",
-      "source": "Observador",
-      "region": "Portugal",
-      "publishedAt": "2026-12-29T06:54:05+00:00",
-      "summary": "O ministro dos Negócios Estrangeiros chinês condenou o recurso à força por parte dos EUA contra Cuba e expressou apoio à ilha. Manifestantes contra e a favor do ataque dos EUA confrontam-se em Miami.",
+      "publishedAt": "2026-12-29T16:12:55+00:00",
+      "summary": "É falso que o Presidente dos EUA tenha adormecido durante uma intervenção do aliado político Javier Milei no G20. Donald Trump fechou os olhos por várias vezes quando discursa outro convidado.",
       "category": "Política"
     },
     {
-      "title": "Juros apertam caixa e reforçam cenário de risco ao varejo em 2027; analistas alertam para recuperações e fechamento de operações",
-      "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/juros-apertam-caixa-e-reforcam-cenario-de-risco-ao-varejo-em-2027-analistas-alertam-para-recuperacoes-e-fechamento-de-operacoes/",
-      "source": "CNN Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-29T06:48:55+00:00",
-      "summary": "Especialistas ouvidos pelo CNN Money destacam necessidade de manter olhar atento sobre geração de caixa das empresas para reconhecer quais possuem resiliência para enfrentar período adverso",
-      "category": "Economia"
-    },
-    {
-      "title": "Novo ‘simulador de disparos’ deve reforçar perícia no Paraná; equipamento ajuda a identificar arma usada em crimes",
-      "url": "https://www.cnnbrasil.com.br/nacional/sul/pr/novo-simulador-de-disparos-deve-reforcar-pericia-no-parana-equipamento-ajuda-a-identificar-arma-usada-em-crimes/",
-      "source": "CNN Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-29T06:37:53+00:00",
-      "summary": "Tanque balístico consegue identificar arma para investigação de disparos criminosos; cidade também terá exames para combater a violência sexual e identificar autores",
+      "title": "Guterres condena ataque a Cuba",
+      "url": "https://www.rtp.pt/noticias/mundo/ja-comecou-reuniao-do-conselho-de-seguranca-da-onu_e1788298",
+      "source": "RTP Notícias",
+      "region": "Portugal",
+      "publishedAt": "2026-12-29T16:10:06+00:00",
+      "summary": "O secretário-geral das Nações Unidas, António Guterres, apelou à moderação, ao diálogo e ao respeito pela Carta da ONU, depois de os Estados Unidos terem atacado alvos militares em Cuba. O Conselho de Segurança da ONU está reunido de emergência para debater o ataque dos EUA a Cuba. Acompanhamos aqui ao minuto a situaçã",
       "category": "Mundo"
     },
     {
-      "title": "Antes dos dinossauros dominarem a Terra, predador de dentes afiados já caçava à noite há 236 milhões de anos",
-      "url": "https://www.cnnbrasil.com.br/ciencia/antes-dos-dinossauros-dominarem-a-terra-predador-de-dentes-afiados-ja-cacava-a-noite-ha-236-milhoes-de-anos/",
-      "source": "CNN Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-29T06:33:19+00:00",
-      "summary": "Análise de fósseis de 236 milhões de anos aponta que o grupo pode ter começado com caçadores carnívoros ao invés de animais herbívoros",
-      "category": "Mundo"
+      "title": "Peixe antevê dérbi \"de tripla\" mas avisa que o Benfica \"tem sido demolidor\"",
+      "url": "https://www.rtp.pt/noticias/sporting/peixe-anteve-derbi-de-tripla-mas-avisa-que-o-benfica-tem-sido-demolidor_d1788393",
+      "source": "RTP Notícias",
+      "region": "Portugal",
+      "publishedAt": "2026-12-29T15:57:48+00:00",
+      "summary": "Antigo médio, que jogou nos três grandes, vê uma águia com \"identidade muito forte\" e um leão em recuperação.",
+      "category": "Esportes"
     },
     {
-      "title": "Em apoio a Cuba, Brasil deve participar de reunião de emergência do Conselho de Segurança da ONU nesta terça (29)",
-      "url": "https://www.cnnbrasil.com.br/politica/em-apoio-a-cuba-brasil-deve-participar-de-reuniao-de-emergencia-do-conselho-de-seguranca-da-onu-nesta-terca-29/",
-      "source": "CNN Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-29T06:30:57+00:00",
-      "summary": "Itamaraty pediu participação na sessão das Nações Unidas; embora atualmente não integre o colegiado, o Brasil pode ser convidado a participar das discussões, sem direito a voto, conforme decisão da cúpula",
-      "category": "Mundo"
-    },
-    {
-      "title": "EUA orientam americanos a reconsiderar viagens a Cuba devido à instabilidade",
-      "url": "https://www.cnnbrasil.com.br/internacional/eua-orientam-americanos-a-reconsiderar-viagens-a-cuba-devido-a-instabilidade/",
-      "source": "CNN Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-29T05:46:35+00:00",
-      "summary": "Em meio ao ataque, Departamento de Estado americano elevou o nível de alerta em relação às visitas ao país para o nível três, o segundo mais alto",
-      "category": "Mundo"
-    },
-    {
-      "title": "Vídeo: Câmeras de segurança registram momento dos ataques dos EUA a Cuba; veja",
-      "url": "https://www.cnnbrasil.com.br/internacional/video-cameras-de-seguranca-registram-momento-dos-ataques-dos-eua-a-cuba-veja/",
-      "source": "CNN Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-29T05:06:21+00:00",
-      "summary": "Equipamentos de uma academia próximo ao Porto de Havana captaram o som e as imagens das explosões após a ofensiva americana na madrugada de segunda-feira (28)",
-      "category": "Mundo"
-    },
-    {
-      "title": "À CNN, filha de Fidel Castro diz que ataques dos EUA trazem “esperança” de derrubar o regime de Cuba",
-      "url": "https://www.cnnbrasil.com.br/internacional/a-cnn-filha-de-fidel-castro-diz-que-ataques-dos-eua-trazem-esperanca-de-derrubar-o-regime-de-cuba/",
-      "source": "CNN Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-29T03:51:50+00:00",
-      "summary": "Crítica da administração cubana e exilada do país desde 1993, Alina Fernández afirmou que a ofensiva americana é \"ajuda para acabar com a tirania\"",
-      "category": "Mundo"
-    },
-    {
-      "title": "Entenda como a imigração cubana pode se tornar mais complicada para os EUA após ataques militares",
-      "url": "https://www.cnnbrasil.com.br/internacional/entenda-como-a-imigracao-cubana-pode-se-tornar-mais-complicada-para-os-eua-apos-ataques-militares/",
-      "source": "CNN Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-29T02:20:13+00:00",
-      "summary": "Donald Trump está adotando uma postura rigorosa diante da possibilidade de aumento da ida de cubanos para o país",
-      "category": "Mundo"
-    },
-    {
-      "title": "Onda de calor causa apagão no Rio e deixa mais de 35 mil imóveis sem energia; fenômeno eleva alerta da cidade ao nível máximo",
-      "url": "https://www.cnnbrasil.com.br/nacional/sudeste/rj/onda-de-calor-no-rio-causa-falhas-na-rede-eletrica-e-de-agua-fenomeno-climatico-elevou-alerta-da-defesa-civil-pela-1o-vez/",
-      "source": "CNN Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-29T01:49:17+00:00",
-      "summary": "Interrupções na rede elétrica afetam idosos e pessoas com problemas de saúde em regiões como Copacabana e Benfica, nas zonas sul e norte da capital fluminense",
-      "category": "Saúde"
-    },
-    {
-      "title": "Ataque dos EUA agrava danos à saúde pública de Cuba, alertam entidades",
-      "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/ataque-dos-eua-agrava-danos-saude-publica-de-cuba-alertam-entidades",
-      "source": "Agência Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-29T00:24:00+00:00",
-      "summary": "A Academia Brasileira de Ciências (ABC) e a Sociedade Brasileira para o Progresso da Ciência (SBPC) repudiaram nesta segunda-feira (28), em nota conjunta, o bombardeio dos Estados Unidos à Cuba, ocorrido na última noite. “A ação constitui flagrante violação do direito internacional e da Carta das Nações Unidas, cujo Ar",
+      "title": "NAV Portugal reforça programa de cibersegurança iniciado em 2019",
+      "url": "https://www.rtp.pt/noticias/economia/nav-portugal-reforca-programa-de-ciberseguranca-iniciado-em-2019_n1788396",
+      "source": "RTP Notícias",
+      "region": "Portugal",
+      "publishedAt": "2026-12-29T15:57:01+00:00",
+      "summary": "A NAV Portugal tem vindo a reforçar o programa de cibersegurança que desenvolve desde 2019, num contexto de crescente digitalização e de ameaças informáticas cada vez mais sofisticadas.",
       "category": "Ciência & Tech"
     },
     {
-      "title": "Lula pede reunião do Conselho de Segurança da ONU para tratar de Cuba",
-      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/lula-pede-reuniao-do-conselho-de-seguranca-da-onu-para-tratar-de-cuba",
-      "source": "Agência Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-29T00:23:00+00:00",
-      "summary": "O presidente Luiz Inácio Lula da Silva fez um apelo aos membros do Conselho de Segurança das Nações Unidas (ONU) para que intervenham na busca pela paz e pelo multilateralismo. A declaração ocorre após os ataques dos Estados Unidos contra Cuba na manhã desta segunda-feira (28). Em uma carta aberta endereçada aos membro",
+      "title": "PR cabo-verdiano apela à serenidade após abertura de investigação ao PM",
+      "url": "https://www.rtp.pt/noticias/mundo/pr-cabo-verdiano-apela-a-serenidade-apos-abertura-de-investigacao-ao-pm_n1788395",
+      "source": "RTP Notícias",
+      "region": "Portugal",
+      "publishedAt": "2026-12-29T15:53:37+00:00",
+      "summary": "O Presidente cabo-verdiano considerou hoje que a abertura de uma investigação da Procuradoria-Geral da República (PGR) ao primeiro-ministro não constitui uma crise institucional, defendendo que a instituição cumpriu o seu dever.",
       "category": "Política"
     },
     {
-      "title": "Moraes nega visita de Silas Malafaia a Bolsonaro em prisão domiciliar",
-      "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/moraes-nega-visita-de-silas-malafaia-bolsonaro-em-prisao-domiciliar",
-      "source": "Agência Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-28T23:32:00+00:00",
-      "summary": "O ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), negou nesta segunda-feira (28) pedido do pastor Silas Malafaia (foto) para visitar o ex-presidente Jair Bolsonaro na prisão domiciliar. O ministro decidiu vetar a visita por entender que o encontro teria “finalidade política”. Notícias relacionadas: Mor",
-      "category": "Política"
-    },
-    {
-      "title": "Entidades de comunicação do Brasil condenam ataques dos EUA a Cuba",
-      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/entidades-de-comunicacao-do-brasil-condenam-ataques-dos-eua-cuba",
-      "source": "Agência Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-28T23:30:00+00:00",
-      "summary": "Entidades de jornalismo e de comunicação brasileiras condenaram, nesta segunda-feira (28), o ataque feito pelos Estados Unidos à Cuba, na última noite. A Associação Brasileira de Imprensa (ABI) classificou a agressão como “ação covarde e injustificável”. Notícias relacionadas: Embaixador apela para países deterem guerr",
+      "title": "\"Trump tem o guião, mas falta-lhe o ator principal\"",
+      "url": "https://observador.pt/programas/gabinete-de-guerra/trump-tem-o-guiao-mas-falta-lhe-o-ator-principal/",
+      "source": "Observador",
+      "region": "Portugal",
+      "publishedAt": "2026-12-29T15:52:15+00:00",
+      "summary": "Moscovo e Pequim defendem Cuba “como um quintal alheio” enquanto Jorge Rodrigues avisa que Trump tem o “guião” em Havana, mas falta-lhe encontrar o “ator principal”.",
       "category": "Mundo"
     },
     {
-      "title": "Embaixador apela para países deterem guerra de Trump contra Cuba",
-      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/embaixador-apela-para-paises-deterem-guerra-de-trump-contra-cuba",
-      "source": "Agência Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-28T23:15:00+00:00",
-      "summary": "O embaixador de Cuba no Brasil, Víctor Manuel Cairo Palomo, apelou, nesta segunda-feira (28), para que a Organização das Nações Unidas (ONU) e os países mais influentes do mundo atuem para deter a guerra do presidente dos Estados Unidos (EUA), Donald Trump, contra Cuba. “A comunidade internacional tem o dever de pôr fi",
-      "category": "Política"
-    },
-    {
-      "title": "Governo propõe avaliação de R$ 547 bilhões em benefícios tributários",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-propoe-avaliacao-de-r-547-bilhoes-em-beneficios-tributarios",
-      "source": "Agência Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-28T22:58:00+00:00",
-      "summary": "O governo federal pretende submeter os benefícios tributários a um sistema de monitoramento e avaliação periódica de resultados. A proposta consta de relatório divulgado nesta segunda-feira (28) por um grupo de trabalho dos ministérios da Fazenda e do Planejamento e Orçamento. Em 2024, esses benefícios representaram R$",
-      "category": "Política"
-    },
-    {
-      "title": "Cubanos fazem ato em Havana contra ataques dos Estados Unidos",
-      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/cubanos-fazem-ato-em-havana-contra-ataques-dos-estados-unidos",
-      "source": "Agência Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-28T22:50:00+00:00",
-      "summary": "Milhares de cubanos se reuniram na noite desta segunda-feira (28) na praça da Dignidade, em Havana, em protesto contra os ataques dos Estados Unidos à ilha. Durante o ato, grupos de trabalhadores, estudantes e aposentados levantaram a bandeira do país e cartazes com frases como “Aqui ninguém se rende”. E caminharam em ",
+      "title": "Repsol confirma acesso não autorizado a dados pessoais de clientes de eletricidade e gás",
+      "url": "https://www.rtp.pt/noticias/economia/repsol-confirma-acesso-nao-autorizado-a-dados-pessoais-de-clientes-de-eletricidade-e-gas_n1788394",
+      "source": "RTP Notícias",
+      "region": "Portugal",
+      "publishedAt": "2026-12-29T15:49:07+00:00",
+      "summary": "A Repsol confirmou que uma plataforma externa gerida por um prestador de serviços foi alvo de um acesso não autorizado que resultou na extração de dados pessoais de clientes e potenciais clientes de eletricidade e gás.",
       "category": "Mundo"
     },
     {
-      "title": "Ato no Rio cobra estátua em memória a precursor da festa de Réveillon",
-      "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/ato-no-rio-cobra-estatua-em-memoria-precursor-da-festa-de-reveillon",
-      "source": "Agência Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-28T22:04:00+00:00",
-      "summary": "A presença de praticantes de religiões de matriz africana vestindo branco e de oferendas a Iemanjá faz parte da história do Réveillon de Copacabana, no Rio de Janeiro. A tradição ganhou força a partir da década de 1950, com a mobilização de terreiros liderada pelo sacerdote umbandista Tatá Tancredo, nome religioso de T",
-      "category": "Cultura"
-    },
-    {
-      "title": "Aeroporto Campo de Marte retoma voos comerciais após 90 anos",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/aeroporto-campo-de-marte-retoma-voos-comerciais-apos-90-anos",
-      "source": "Agência Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-28T21:44:00+00:00",
-      "summary": "Após 90 anos operando apenas voos da aviação particular, o Aeroporto Campo de Marte, localizado na zona norte da capital paulista, retomou sua operação para atender também a voos comerciais. O Campo de Marte foi o primeiro aeroporto de São Paulo, inaugurado em 1929. A retomada no Campo de Marte começou com voos ofereci",
-      "category": "Cultura"
-    },
-    {
-      "title": "Banco Central amplia proteção ao consumidor em empréstimos pelo Pix",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/banco-central-amplia-protecao-ao-consumidor-em-emprestimos-pelo-pix",
-      "source": "Agência Brasil",
-      "region": "Brasil",
-      "publishedAt": "2026-12-28T21:08:00+00:00",
-      "summary": "A oferta de empréstimos durante pagamentos por Pix terá novas regras para ampliar a transparência, a segurança e a proteção ao consumidor. As instituições financeiras deverão informar claramente os custos e as condições do crédito, evitar estímulos à contratação por impulso e assegurar que o cliente saiba que está assu",
+      "title": "Fact Check. Olena Zelenska inaugura centro em Israel?",
+      "url": "https://observador.pt/factchecks/fact-check-olena-zelenska-inaugurou-em-israel-um-centro-de-reabilitacao-em-nome-do-marido/",
+      "source": "Observador",
+      "region": "Portugal",
+      "publishedAt": "2026-12-29T15:40:10+00:00",
+      "summary": "Publicação online apresenta uma suposta edição do jornal Haaretz que dá conta da inauguração pela primeira dama ucraniana de centro de reabilitação em Israel com o nome de Zelensky. Mas será verdade?",
       "category": "Mundo"
+    },
+    {
+      "title": "Governo criou cinco equipas para combater deposição ilegal de lamas de ETAR",
+      "url": "https://www.rtp.pt/noticias/pais/governo-criou-cinco-equipas-para-combater-deposicao-ilegal-de-lamas-de-etar_n1788389",
+      "source": "RTP Notícias",
+      "region": "Portugal",
+      "publishedAt": "2026-12-29T15:39:55+00:00",
+      "summary": "O Governo criou cinco equipas regionais para combater a deposição ilegal nos solos de lamas de Estações de Tratamento de Águas Residuais (ETAR), e alargar o futuro o modelo de fiscalização a outras áreas.",
+      "category": "Política"
+    },
+    {
+      "title": "O amor também se serve à mesa",
+      "url": "https://observador.pt/programas/poe-tudo-em-cima-da-mesa/o-amor-tambem-se-serve-a-mesa-2/",
+      "source": "Observador",
+      "region": "Portugal",
+      "publishedAt": "2026-12-29T15:37:15+00:00",
+      "summary": "Entre receitas, memórias e pequenos gestos, Marta Andrino e Frederico Amaral revelam como a cumplicidade se constrói à mesa e como a comida também pode ser uma forma de amar.",
+      "category": "Mundo"
+    },
+    {
+      "title": "15h Putin falou ao telefone com o presidente de Cuba",
+      "url": "https://www.rtp.pt/noticias/noticiario-antena1/15h-putin-falou-ao-telefone-com-o-presidente-de-cuba_a1_1788392",
+      "source": "RTP Notícias",
+      "region": "Portugal",
+      "publishedAt": "2026-12-29T15:37:04+00:00",
+      "summary": "",
+      "category": "Política"
+    },
+    {
+      "title": "O amor também se serve à mesa",
+      "url": "https://observador.pt/programas/poe-tudo-em-cima-da-mesa/o-amor-tambem-se-serve-a-mesa/",
+      "source": "Observador",
+      "region": "Portugal",
+      "publishedAt": "2026-12-29T15:35:14+00:00",
+      "summary": "Entre receitas, memórias e pequenos gestos, Marta Andrino e Frederico Amaral revelam como a cumplicidade se constrói à mesa e como a comida também pode ser uma forma de amar.",
+      "category": "Mundo"
+    },
+    {
+      "title": "Sonhava chegar à Europa, acabou a combater pela Rússia na Ucrânia",
+      "url": "https://www.rtp.pt/noticias/mundo/sonhava-chegar-a-europa-acabou-a-combater-pela-russia-na-ucrania_v1788390",
+      "source": "RTP Notícias",
+      "region": "Portugal",
+      "publishedAt": "2026-12-29T15:28:49+00:00",
+      "summary": "Num campo de prisioneiros de guerra no oeste ucraniano, vários homens aguardam por liberdade.<br />O cidadão zimbabueano Daniel Pomo é um deles.",
+      "category": "Economia"
+    },
+    {
+      "title": "Passagem de Ano. Câmara de Lisboa quer reforço da Carris para minimizar impactos da greve do Metro e da CP",
+      "url": "https://www.rtp.pt/noticias/pais/passagem-de-ano-camara-de-lisboa-quer-reforco-da-carris-para-minimizar-impactos-da-greve-do-metro-e-da-cp_n1788388",
+      "source": "RTP Notícias",
+      "region": "Portugal",
+      "publishedAt": "2026-12-29T15:26:34+00:00",
+      "summary": "A Câmara de Lisboa vai fazer um reforço de autocarros e elétricos da Carris no acesso ao Terreiro do Paço na noite de passagem de ano. Com a greve da CP e do Metro, Rodrigo Mello Gonçalves, o vereador da proteção Civil vê necessidade de o fazer e diz que está a ser avaliada a melhor forma de o concretizar.",
+      "category": "Política"
+    },
+    {
+      "title": "TCDF: Gilmar Mendes pede explicação sobre pagamento de penduricalhos",
+      "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/tcdf-gilmar-mendes-pede-explicacao-sobre-pagamento-de-penduricalhos",
+      "source": "Agência Brasil",
+      "region": "Brasil",
+      "publishedAt": "2026-12-29T15:23:00+00:00",
+      "summary": "O ministro Gilmar Mendes, do Supremo Tribunal Federal (STF), deu prazo de 15 dias para que o Tribunal de Contas do Distrito Federal (TCDF) e o Ministério Público de Contas do DF (MPCDF) expliquem o pagamento de gratificações que podem ir contra a decisão que limita o pagamento dos chamados penduricalhos . O decano do S",
+      "category": "Política"
+    },
+    {
+      "title": "Gabaritos da reaplicação do Enem estão disponíveis; veja como acessar",
+      "url": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/gabaritos-da-reaplicacao-do-enem-estao-disponiveis-veja-como-acessar",
+      "source": "Agência Brasil",
+      "region": "Brasil",
+      "publishedAt": "2026-12-29T15:09:00+00:00",
+      "summary": "Os gabaritos oficiais e os cadernos de questões da reaplicação do Exame Nacional do Ensino Médio (Enem) 2026 e da edição destinada às pessoas privadas de liberdade e aos jovens sob medida socioeducativa que inclua privação de liberdade (Enem PPL) já estão disponíveis aos participantes. O material está disponível desde ",
+      "category": "Mundo"
+    },
+    {
+      "title": "Madeira testa realidade virtual na vacinação",
+      "url": "https://www.rtp.pt/noticias/pais/madeira-testa-realidade-virtual-na-vacinacao_v1788387",
+      "source": "RTP Notícias",
+      "region": "Portugal",
+      "publishedAt": "2026-12-29T15:01:50+00:00",
+      "summary": "A vacinação é administrada enquanto as crianças jogam com óculos virtuais.",
+      "category": "Ciência & Tech"
+    },
+    {
+      "title": "Passagem do ano. Esperadas 75 mil pessoas no Terreiro do Paço",
+      "url": "https://www.rtp.pt/noticias/pais/passagem-do-ano-esperadas-75-mil-pessoas-no-terreiro-do-paco_v1788386",
+      "source": "RTP Notícias",
+      "region": "Portugal",
+      "publishedAt": "2026-12-29T14:54:49+00:00",
+      "summary": "Está definido o Plano de Segurança que prevê em Lisboa cortes no trânsito e restrições no acesso ao recinto.<br />",
+      "category": "Mundo"
+    },
+    {
+      "title": "ONU alerta para aumento de ataques contra pessoas LGBTQIA+ no mundo",
+      "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/onu-alerta-para-aumento-de-ataques-contra-pessoas-lgbtq-no-mundo",
+      "source": "Agência Brasil",
+      "region": "Brasil",
+      "publishedAt": "2026-12-29T14:23:00+00:00",
+      "summary": "O alto comissário das Nações Unidas para os Direitos Humanos, Volker Türk, alertou para a crescente perseguição a pessoas LGBTQIA+ no mundo, diante da escalada de ataques e campanhas de ódio. Segundo Türk, relatórios e estudos recebidos pela ONU mostram que a violência e o assédio continuam elevados. Em 94 países, 49% ",
+      "category": "Mundo"
+    },
+    {
+      "title": "Ministério reforça combate em áreas que levam fumaça a Santarém",
+      "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/ministerio-reforca-combate-em-areas-que-levam-fumaca-santarem",
+      "source": "Agência Brasil",
+      "region": "Brasil",
+      "publishedAt": "2026-12-29T14:20:00+00:00",
+      "summary": "A partir desta terça-feira (29), seis aviões Air Tractor, usados no lançamento de água, passam a atuar no combate aos incêndios na Reserva Extrativista (Resex) Verde para Sempre, em Porto de Moz (PA), uma das principais origens da fumaça que chega a Santarém . Outras duas aeronaves permanecem em Santarém. Em nota, o Mi",
+      "category": "Clima"
+    },
+    {
+      "title": "Anvisa determina recolhimento de lote de água Indaiá",
+      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/anvisa-determina-recolhimento-de-lote-de-agua-indaia",
+      "source": "Agência Brasil",
+      "region": "Brasil",
+      "publishedAt": "2026-12-29T13:52:00+00:00",
+      "summary": "A Agência Nacional de Vigilância Sanitária (Anvisa) determinou o recolhimento do lote 260718 da água mineral natural sem gás da marca Indaiá. A resolução foi publicada nesta terça-feira (29) no Diário Oficial da União . Em nota, a Anvisa informou que um laudo do Laboratório Central de Saúde Pública do Distrito Federal ",
+      "category": "Saúde"
+    },
+    {
+      "title": "Deputada eleita Anielle Franco denuncia ameaça de morte à PF",
+      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/deputada-eleita-anielle-franco-denuncia-ameaca-de-morte-pf",
+      "source": "Agência Brasil",
+      "region": "Brasil",
+      "publishedAt": "2026-12-29T13:46:00+00:00",
+      "summary": "A deputada federal eleita Anielle Franco (PT-RJ) acionou a Polícia Federal (PF) e a presidência da Câmara dos Deputados após receber ameaça de morte e estupro contra ela e sua filha de seis anos. De cunho racista, a mensagem expôs dados pessoais, como o endereço da deputada eleita e o nome de sua filha mais nova. Aniel",
+      "category": "Política"
+    },
+    {
+      "title": "Conselho de Segurança da ONU se reúne para discutir ataque a Cuba",
+      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/conselho-de-seguranca-da-onu-se-reune-para-discutir-ataque-cuba",
+      "source": "Agência Brasil",
+      "region": "Brasil",
+      "publishedAt": "2026-12-29T13:44:00+00:00",
+      "summary": "O Conselho de Segurança da Organização das Nações Unidas se reunirá nesta terça-feira (29), às 12h (horário de Brasília), após o ataque militar dos Estados Unidos a Cuba . A representação cubana na ONU solicitou a reunião de emergência em uma carta em que descreve o ataque como uma violação do direito internacional e d",
+      "category": "Mundo"
+    },
+    {
+      "title": "Desemprego cai para 5%, menor taxa desde 2012",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/desemprego-cai-para-5-menor-taxa-desde-2012",
+      "source": "Agência Brasil",
+      "region": "Brasil",
+      "publishedAt": "2026-12-29T13:17:00+00:00",
+      "summary": "A taxa de desemprego caiu para 5% no trimestre encerrado em novembro, a menor da série histórica, iniciada em 2012. O recuo foi de 0,3 ponto percentual (p.p.) em relação ao trimestre encerrado em agosto (5,3%). Na comparação com o mesmo trimestre de 2025 (5,2%), a taxa ficou estável. As informações são da Pesquisa Naci",
+      "category": "Economia"
+    },
+    {
+      "title": "Ataque a Cuba ameaça todos, diz Assembleia Internacional dos Povos",
+      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/ataque-cuba-ameaca-todos-diz-assembleia-internacional-dos-povos",
+      "source": "Agência Brasil",
+      "region": "Brasil",
+      "publishedAt": "2026-12-29T12:51:00+00:00",
+      "summary": "A Assembleia Internacional dos Povos (AIP) condenou “veementemente” os ataques dos Estados Unidos contra instalações militares e um estaleiro naval localizados na capital cubana, na madrugada da última segunda-feira (28) . Em nota, a entidade avaliou que Cuba “não ameaça ninguém” e que os Estados Unidos “têm sitiado a ",
+      "category": "Mundo"
+    },
+    {
+      "title": "Em carta conjunta, Brasil, Canadá e México defendem soberania cubana",
+      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/em-carta-conjunta-brasil-canada-e-mexico-defendem-soberania-cubana",
+      "source": "Agência Brasil",
+      "region": "Brasil",
+      "publishedAt": "2026-12-29T12:19:00+00:00",
+      "summary": "Em declaração conjunta, os governos do Brasil, do Canadá e do México expressaram “profunda preocupação” com a situação em Cuba após ataques dos Estados Unidos a instalações militares e a um estaleiro naval em Havana na madrugada dessa segunda-feira (28). No comunicado, os ministérios das Relações Exteriores dos três pa",
+      "category": "Política"
     }
   ],
   "sources": [
@@ -531,5 +423,10 @@
     "Observador",
     "RTP Notícias"
   ],
-  "failures": []
+  "failures": [
+    {
+      "source": "CNN Brasil",
+      "error": "HTTP Error 403: Forbidden"
+    }
+  ]
 }
